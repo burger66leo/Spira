@@ -24,12 +24,16 @@ sdk=(--package-path Packages/SpiraExtensionKit --scratch-path "$PWD/.build/contr
 swift build "${sdk[@]}" --product spira
 validator="$(swift build "${sdk[@]}" --show-bin-path)/spira"
 xcodebuild -project Spira.xcodeproj -scheme Spira -configuration Debug \
-  -destination 'platform=macOS,arch=arm64' -derivedDataPath "$derived" \
+  -destination 'generic/platform=macOS' ARCHS=arm64 ONLY_ACTIVE_ARCH=NO -derivedDataPath "$derived" \
   -onlyUsePackageVersionsFromResolvedFile "${signing[@]}" "SPIRA_CONTRIBUTOR_CLI=$validator" \
   'OTHER_SWIFT_FLAGS=$(inherited) -DSPIRA_CONTRIBUTOR_BUILD' build
 app="$derived/Build/Products/Debug/Spira.app"
 test -x "$app/Contents/Helpers/spira"
 test -x "$app/Contents/Helpers/SpiraSettings.app/Contents/MacOS/SpiraSettings"
+# The SDK validator runs on the host. All embedded binaries target Apple silicon.
+for binary in MacOS/Spira Helpers/spira Helpers/SpiraSettings.app/Contents/MacOS/SpiraSettings; do
+  xcrun lipo "$app/Contents/$binary" -verify_arch arm64
+done
 if [[ "${1:-}" == --sign ]]; then
   codesign --verify --strict --deep "$app"
 fi
