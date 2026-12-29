@@ -1,0 +1,33 @@
+{
+  "id": "volume",
+  "title": {
+    "en": "Gentle volume control",
+    "zh-Hans": "缓慢调节音量",
+    "zh-Hant": "緩慢調節音量"
+  },
+  "summary": {
+    "en": "Use longer travel to adjust volume, with optional trigger recommendations.",
+    "zh-Hans": "滑动更长距离来调节音量，可选择套用触发建议。",
+    "zh-Hant": "滑動更長距離來調節音量，可選擇套用觸發建議。"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "volume",
+    "interaction": {
+      "presentation": "rail",
+      "control": {
+        "actionID": "volume",
+        "fullRangeDistance": 2.0
+      },
+      "mode": "continuous"
+    },
+    "defaults": {
+      "armingSeconds": 0.15,
+      "regionDepth": 0.08,
+      "regionSpan": 0.2,
+      "regionCenter": 0.5,
+      "hapticEnabled": true,
+      "freezePointer": true
+    }
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://spira.app/schemas/extension-manifest.schema.json",
+  "title": "Spira extension manifest",
+  "type": "object",
+  "properties": {
+    "formatVersion": {
+      "type": "integer",
+      "enum": [
+        17
+      ]
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^(?!spira\\.)[a-z][a-z0-9-]*(\\.[a-z][a-z0-9-]*)+$(?![\\s\\S])"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(-(?:0|[1-9][0-9]*|[0-9A-Za-z-]*[A-Za-z-][0-9A-Za-z-]*)(?:\\.(?:0|[1-9][0-9]*|[0-9A-Za-z-]*[A-Za-z-][0-9A-Za-z-]*))*)?(\\+[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?$(?![\\s\\S])"
+    },
+    "apiVersion": {
+      "type": "integer",
+      "enum": [
+        17
+      ]
+    },
+    "author": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "license": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "minimumHostVersion": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(-(?:0|[1-9][0-9]*|[0-9A-Za-z-]*[A-Za-z-][0-9A-Za-z-]*)(?:\\.(?:0|[1-9][0-9]*|[0-9A-Za-z-]*[A-Za-z-][0-9A-Za-z-]*))*)?(\\+[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?$(?![\\s\\S])"
+    },
+    "operations": {
+      "type": "array",
+      "maxItems": 1024,
+      "items": {
+        "$ref": "extension-gesture.schema.json#/$defs/action"
+      }
+    },
+    "title": {
+      "type": "object",
+      "required": [
+        "en"
+      ],
+      "propertyNames": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "en"
+      ],
+      "propertyNames": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "scope": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind"
+          ],
+          "properties": {
+            "kind": {
+              "const": "universal"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "bundleIdentifiers"
+          ],
+          "properties": {
+            "kind": {
+              "const": "applications"
+            },
+            "bundleIdentifiers": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9-]*(\\.[A-Za-z0-9][A-Za-z0-9-]*)+$(?![\\s\\S])"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "guide": {
+      "type": "object",
+      "description": "Markdown usage guide in at least one language.",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "\\S"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "gestures": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(?!manifest\\.json$)(?!.*(?:^|/)\\.)(?!.*[\\\\:\\u0000])[^/]+(?:/[^/]+)*\\.json$(?![\\s\\S])"
+      },
+      "minItems": 0,
+      "maxItems": 256,
+      "uniqueItems": true
+    },
+    "configurations": {
+      "type": "array",
+      "maxItems": 64,
+      "items": {
+        "$ref": "#/$defs/configuration"
+      }
+    },
+    "icon": {
+      "$ref": "extension-gesture.schema.json#/$defs/icon"
+    },
+    "palette": {
+      "$ref": "extension-gesture.schema.json#/$defs/palette"
+    }
+  },
+  "required": [
+    "formatVersion",
+    "id",
+    "title",
+    "guide",
+    "version",
+    "apiVersion",
+    "author",
+    "license",
+    "gestures",
+    "minimumHostVersion",
+    "operations",
+    "scope"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "configuration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "summary",
+        "edges"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+        },
+        "title": {
+          "type": "object",
+          "required": [
+            "en"
+          ],
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "summary": {
+          "type": "object",
+          "required": [
+            "en"
+          ],
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "edges": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "region",
+              "gestureID"
+            ],
+            "properties": {
+              "region": {
+                "enum": [
+                  "left",
+                  "right",
+                  "top",
+                  "bottom"
+                ]
+              },
+              "gestureID": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "dialGestureID": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$(?![\\s\\S])"
+        }
+      },
+      "anyOf": [
+        {
+          "properties": {
+            "edges": {
+              "minItems": 1
+            }
+          },
+          "required": [
+            "edges"
+          ]
+        },
+        {
+          "required": [
+            "dialGestureID"
+          ]
+        }
+      ]
+    }
+  }
+}

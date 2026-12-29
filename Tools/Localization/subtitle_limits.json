@@ -1,0 +1,18 @@
+{
+  "limits": {
+    "en": 64,
+    "zh-Hans": 24,
+    "zh-Hant": 24,
+    "ja": 40,
+    "fr": 80,
+    "it": 80,
+    "de": 80,
+    "es": 80
+  },
+  "resources": {
+    "Settings": [
+      "settings.triggerMotionHelp",
+      "settings.triggerTapHelp"
+    ]
+  }
+}

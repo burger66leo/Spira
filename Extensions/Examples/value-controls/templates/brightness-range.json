@@ -1,0 +1,49 @@
+{
+  "id": "brightness-range",
+  "title": {
+    "en": "Brightness range",
+    "zh-Hans": "亮度连续调节",
+    "zh-Hant": "亮度連續調節"
+  },
+  "summary": {
+    "en": "Smoothly adjust a selected output range.",
+    "zh-Hans": "在指定范围内平滑调节亮度。",
+    "zh-Hant": "在指定範圍內平滑調節亮度。"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "brightness",
+    "axis": "vertical",
+    "interaction": {
+      "presentation": "rail",
+      "control": {
+        "actionID": "brightness",
+        "fullRangeDistance": 0.55,
+        "valueMapping": {
+          "minimum": 0.2,
+          "maximum": 0.6
+        },
+        "valueMappingPolicy": {
+          "editableFields": [
+            "range"
+          ]
+        },
+        "valueMappingPresets": [
+          {
+            "id": "quiet",
+            "title": {
+              "en": "Quiet range",
+              "zh-Hans": "较低范围",
+              "zh-Hant": "較低範圍"
+            },
+            "valueMapping": {
+              "minimum": 0.1,
+              "maximum": 0.4
+            }
+          }
+        ]
+      },
+      "mode": "continuous"
+    }
+  }
+}

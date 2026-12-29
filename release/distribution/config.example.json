@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "bundleID": "tw.com.prizm.spira",
+  "teamID": "EXAMPLE123",
+  "architectures": [
+    "arm64"
+  ],
+  "minimumSystemVersion": "26.0",
+  "developerID": "Developer ID Application: Example (EXAMPLE123)",
+  "notaryProfile": "example-notary",
+  "sparkleVersion": "2.10.0",
+  "targets": {
+    "private": {
+      "accountID": "00000000000000000000000000000000",
+      "bucket": "example-private",
+      "profile": "spira-r2",
+      "access": "private"
+    },
+    "public": {
+      "accountID": "00000000000000000000000000000000",
+      "bucket": "example-public",
+      "profile": "spira-r2-public",
+      "access": "public"
+    }
+  },
+  "sparkleKeyAccount": "example-sparkle"
+}

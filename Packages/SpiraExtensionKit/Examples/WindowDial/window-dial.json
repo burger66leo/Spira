@@ -1,0 +1,16 @@
+{
+  "definition": {
+    "operationIDs": [
+      "left",
+      "right"
+    ]
+  },
+  "id": "window-dial",
+  "summary": {
+    "en": "Dial · rotate to choose a window position, release to apply"
+  },
+  "title": {
+    "en": "Window Dial"
+  },
+  "type": "dial"
+}

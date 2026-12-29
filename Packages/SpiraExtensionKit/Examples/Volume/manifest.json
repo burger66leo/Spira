@@ -1,0 +1,50 @@
+{
+  "apiVersion": 17,
+  "minimumHostVersion": "27.4.0",
+  "author": "Your Name",
+  "guide": {
+    "en": "## Quick start\n\nAdjust system volume with a centered edge gesture."
+  },
+  "formatVersion": 17,
+  "id": "com.example.volume",
+  "license": "MIT",
+  "version": "4.0.4",
+  "operations": [
+    {
+      "configuration": {
+        "type": "volume"
+      },
+      "id": "control.volume",
+      "isEnabled": true,
+      "name": "Volume",
+      "icon": "speaker.wave.2.fill"
+    }
+  ],
+  "title": {
+    "en": "Volume",
+    "zh-Hant": "音量",
+    "zh-Hans": "音量",
+    "ja": "音量",
+    "fr": "Volume",
+    "it": "Volume",
+    "de": "Lautstärke",
+    "es": "Volumen"
+  },
+  "summary": {
+    "en": "Adjust system volume with a centered edge gesture.",
+    "zh-Hant": "從邊緣中央滑動以調整系統音量。",
+    "zh-Hans": "从边缘中央滑动以调整系统音量。",
+    "ja": "端の中央からスライドしてシステム音量を調整します。",
+    "fr": "Réglez le volume système depuis le centre du bord.",
+    "it": "Regola il volume di sistema dal centro del bordo.",
+    "de": "Passe die Systemlautstärke von der Randmitte aus an.",
+    "es": "Ajusta el volumen del sistema desde el centro del borde."
+  },
+  "scope": {
+    "kind": "universal"
+  },
+  "gestures": [
+    "volume.json"
+  ],
+  "icon": "slider.horizontal.3"
+}

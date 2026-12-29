@@ -1,0 +1,138 @@
+{
+  "apiVersion": 17,
+  "minimumHostVersion": "27.4.0",
+  "author": "Spira",
+  "guide": {
+    "en": "## What you can do\n\nRun two Raycast commands from a single edge gesture. Each direction has its own command slot.\n\n## Quick start\n\n1. Install Raycast and copy a command link for each direction. Apply **Two-way commands** to an edge, then assign the links in Spira’s gesture settings.\n2. Slide along the edge toward one of the configured directions and release to run that command.",
+    "zh-Hant": "## 可以做什麼\n\n用同一個邊緣手勢執行兩個 Raycast 指令。兩個方向各有一個指令欄位。\n\n## 快速開始\n\n1. 先安裝 Raycast 並複製兩個指令的連結。把 **雙向指令** 套用到邊緣，再到 Spira 的手勢設定為兩個方向指定連結。\n2. 沿邊緣朝其中一個已設定的方向滑動，放開就會執行對應指令。",
+    "zh-Hans": "## 可以做什么\n\n用同一个边缘手势运行两个 Raycast 命令。两个方向各有一个命令槽位。\n\n## 快速开始\n\n1. 先安装 Raycast，并复制两个命令的链接。将 **双向命令** 应用到边缘，再到 Spira 的手势设置为两个方向指定链接。\n2. 沿边缘向其中一个已设置的方向滑动，松开即可运行对应命令。",
+    "ja": "## できること\n\n1つのエッジジェスチャーで2つの Raycast コマンドを実行できます。方向ごとにコマンドを設定します。\n\n## クイックスタート\n\n1. Raycast をインストールし、各方向で使うコマンドのリンクをコピーします。**双方向コマンド** をエッジに適用し、Spira のジェスチャー設定で両方向にリンクを割り当てます。\n2. 設定した方向のどちらかへエッジに沿ってスライドし、指を離すとコマンドが実行されます。",
+    "fr": "## Fonctionnalités\n\nLancez deux commandes Raycast avec un même geste de bord. Chaque direction a son propre emplacement de commande.\n\n## Premiers pas\n\n1. Installez Raycast et copiez un lien de commande pour chaque direction. Appliquez **Commandes bidirectionnelles** à un bord, puis associez les deux liens dans les réglages des gestes de Spira.\n2. Glissez le long du bord dans l’une des directions configurées, puis relâchez pour lancer la commande correspondante.",
+    "it": "## Cosa puoi fare\n\nEsegui due comandi Raycast con un unico gesto sul bordo. Ogni direzione ha il proprio spazio per un comando.\n\n## Per iniziare\n\n1. Installa Raycast e copia un link a un comando per ogni direzione. Applica **Comandi bidirezionali** a un bordo e associa i due link nelle impostazioni dei gesti di Spira.\n2. Scorri lungo il bordo in una delle direzioni configurate e rilascia per eseguire il comando corrispondente.",
+    "de": "## Funktionen\n\nMit einer Randgeste startest du zwei Raycast-Befehle. Jede Richtung hat einen eigenen Befehlsplatz.\n\n## Erste Schritte\n\n1. Installiere Raycast und kopiere für jede Richtung einen Befehlslink. Wende **Befehle für zwei Richtungen** auf einen Rand an und weise die Links in Spiras Gesteneinstellungen zu.\n2. Wische am Rand entlang in eine der eingerichteten Richtungen und lasse los, um den zugehörigen Befehl auszuführen.",
+    "es": "## Qué puedes hacer\n\nEjecuta dos comandos de Raycast con un solo gesto de borde. Cada dirección tiene su propio espacio para un comando.\n\n## Primeros pasos\n\n1. Instala Raycast y copia un enlace de comando para cada dirección. Aplica **Comandos bidireccionales** a un borde y asigna los dos enlaces en los ajustes de gestos de Spira.\n2. Desliza por el borde en una de las direcciones configuradas y suelta para ejecutar el comando correspondiente."
+  },
+  "formatVersion": 17,
+  "id": "app.spira.raycast",
+  "license": "MIT",
+  "version": "2.0.7",
+  "operations": [
+    {
+      "configuration": {
+        "needsLocalSetup": true,
+        "type": "raycastCommand"
+      },
+      "id": "raycast.negative",
+      "isEnabled": false,
+      "name": "Left or down",
+      "slot": {
+        "capability": "oneShot",
+        "provider": "raycast",
+        "required": true,
+        "summary": {
+          "en": "In Raycast, choose Copy Deeplink for the command, then paste it here.",
+          "zh-Hans": "在 Raycast 中复制该命令的深层链接，然后粘贴到这里。",
+          "zh-Hant": "在 Raycast 中複製該指令的深層連結，然後貼到這裡。",
+          "ja": "Raycastで、コマンドのディープリンクをコピーし、それをここに貼り付けます。",
+          "fr": "Dans Raycast, choisissez Copier le lien direct pour la commande, puis collez-le ici.",
+          "it": "In Raycast, scegli Copia Deeplink per il comando, poi incollalo qui.",
+          "de": "Wählen Sie in Raycast „Copy Deeplink“ für den Befehl und fügen Sie ihn dann hier ein.",
+          "es": "En Raycast, elige Copiar enlace profundo para el comando, luego pégalo aquí."
+        },
+        "title": {
+          "en": "Left or down",
+          "zh-Hans": "向左或向下",
+          "zh-Hant": "向左或向下",
+          "ja": "左または下",
+          "fr": "Gauche ou bas",
+          "it": "Sinistra o giù",
+          "de": "Links oder unten",
+          "es": "Izquierda o abajo"
+        }
+      },
+      "title": {
+        "en": "Left or down",
+        "zh-Hant": "向左或向下",
+        "zh-Hans": "向左或向下",
+        "ja": "左または下",
+        "fr": "Gauche ou bas",
+        "it": "Sinistra o giù",
+        "de": "Links oder unten",
+        "es": "Izquierda o abajo"
+      },
+      "icon": "bolt.fill"
+    },
+    {
+      "configuration": {
+        "needsLocalSetup": true,
+        "type": "raycastCommand"
+      },
+      "id": "raycast.positive",
+      "isEnabled": false,
+      "name": "Right or up",
+      "slot": {
+        "capability": "oneShot",
+        "provider": "raycast",
+        "required": true,
+        "summary": {
+          "en": "In Raycast, choose Copy Deeplink for the command, then paste it here.",
+          "zh-Hans": "在 Raycast 中复制该命令的深层链接，然后粘贴到这里。",
+          "zh-Hant": "在 Raycast 中複製該指令的深層連結，然後貼到這裡。",
+          "ja": "Raycastで、コマンドのディープリンクをコピーし、それをここに貼り付けます。",
+          "fr": "Dans Raycast, choisissez Copier le lien direct pour la commande, puis collez-le ici.",
+          "it": "In Raycast, scegli Copia Deeplink per il comando, poi incollalo qui.",
+          "de": "Wählen Sie in Raycast „Copy Deeplink“ für den Befehl und fügen Sie ihn dann hier ein.",
+          "es": "En Raycast, elige Copiar enlace profundo para el comando, luego pégalo aquí."
+        },
+        "title": {
+          "en": "Right or up",
+          "zh-Hans": "向右或向上",
+          "zh-Hant": "向右或向上",
+          "ja": "右または上",
+          "fr": "Droite ou haut",
+          "it": "Destra o su",
+          "de": "Rechts oder oben",
+          "es": "Derecha o arriba"
+        }
+      },
+      "title": {
+        "en": "Right or up",
+        "zh-Hant": "向右或向上",
+        "zh-Hans": "向右或向上",
+        "ja": "右または上",
+        "fr": "Droite ou haut",
+        "it": "Destra o su",
+        "de": "Rechts oder oben",
+        "es": "Derecha o arriba"
+      },
+      "icon": "bolt.fill"
+    }
+  ],
+  "title": {
+    "en": "Raycast commands",
+    "zh-Hant": "Raycast 指令",
+    "zh-Hans": "Raycast 命令",
+    "ja": "Raycast コマンド",
+    "fr": "Commandes Raycast",
+    "it": "Comandi Raycast",
+    "de": "Raycast-Befehle",
+    "es": "Comandos de Raycast"
+  },
+  "summary": {
+    "en": "Connect Raycast commands to a two-way gesture.",
+    "zh-Hant": "將 Raycast 指令連接到雙向手勢。",
+    "zh-Hans": "将 Raycast 命令连接到双向手势。",
+    "ja": "双方向ジェスチャに Raycast コマンドを接続します。",
+    "fr": "Associez des commandes Raycast à un geste bidirectionnel.",
+    "it": "Collega comandi Raycast a un gesto bidirezionale.",
+    "de": "Verknüpfe Raycast-Befehle mit einer Geste für zwei Richtungen.",
+    "es": "Conecta comandos de Raycast a un gesto bidireccional."
+  },
+  "scope": {
+    "kind": "universal"
+  },
+  "gestures": [
+    "templates/tools.json"
+  ],
+  "icon": "command"
+}

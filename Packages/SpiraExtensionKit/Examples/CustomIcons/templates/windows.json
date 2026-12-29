@@ -1,0 +1,28 @@
+{
+  "id": "windows",
+  "title": {
+    "en": "Custom window icon",
+    "zh-Hans": "自定义窗口图标",
+    "zh-Hant": "自訂視窗圖示"
+  },
+  "summary": {
+    "en": "A portable PNG icon shared by two window commands.",
+    "zh-Hans": "两个窗口命令共用可携式 PNG 图标。",
+    "zh-Hant": "兩個視窗命令共用可攜式 PNG 圖示。"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "windows",
+    "axis": "horizontal",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "left",
+          "positiveActionID": "right"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

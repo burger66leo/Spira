@@ -1,0 +1,38 @@
+{
+  "id": "verticalSplit",
+  "summary": {
+    "en": "Release upward or downward to place the window in the top or bottom half.",
+    "zh-Hans": "向上或向下滑动并松开，将窗口放到上半屏或下半屏。",
+    "zh-Hant": "向上或向下滑動並放開，將視窗放到上半螢幕或下半螢幕。",
+    "ja": "上下に離すとウィンドウを上半分または下半分に配置します。",
+    "fr": "Relâchez vers le haut ou vers le bas pour placer la fenêtre dans la moitié supérieure ou inférieure.",
+    "it": "Rilascia verso l’alto o verso il basso per posizionare la finestra nella metà superiore o inferiore.",
+    "de": "Nach oben oder unten loslassen, um das Fenster in der oberen oder unteren Hälfte zu platzieren.",
+    "es": "Suelta hacia arriba o hacia abajo para colocar la ventana en la mitad superior o inferior."
+  },
+  "title": {
+    "en": "Top/bottom split",
+    "zh-Hans": "上下分割",
+    "zh-Hant": "上下分割",
+    "ja": "上下分割",
+    "fr": "Fraction supérieure/inférieure",
+    "it": "Divisione superiore/inferiore",
+    "de": "Oben/unten geteilt",
+    "es": "División superior/inferior"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "windows",
+    "axis": "vertical",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "window.bottomHalf",
+          "positiveActionID": "window.topHalf"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

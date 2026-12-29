@@ -1,0 +1,25 @@
+{
+  "id": "volume",
+  "title": {
+    "en": "Adjust volume",
+    "zh-Hans": "调节音量",
+    "zh-Hant": "調整音量"
+  },
+  "summary": {
+    "en": "Slide to adjust volume; cancellation restores the initial value.",
+    "zh-Hans": "滑动调节音量，取消时恢复原值。",
+    "zh-Hant": "滑動調整音量，取消時恢復原值。"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "volume",
+    "interaction": {
+      "presentation": "rail",
+      "control": {
+        "actionID": "volume",
+        "fullRangeDistance": 0.55
+      },
+      "mode": "continuous"
+    }
+  }
+}

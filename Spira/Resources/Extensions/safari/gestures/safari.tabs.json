@@ -1,0 +1,30 @@
+{
+  "id": "safari.tabs",
+  "type": "dial",
+  "title": {
+    "en": "Safari Tabs",
+    "zh-Hant": "Safari 分頁",
+    "zh-Hans": "Safari 标签页",
+    "ja": "Safari のタブ",
+    "fr": "Onglets Safari",
+    "it": "Schede Safari",
+    "de": "Safari-Tabs",
+    "es": "Pestañas de Safari"
+  },
+  "summary": {
+    "en": "Create and close tabs in Safari.",
+    "zh-Hant": "在 Safari 新增及關閉分頁。",
+    "zh-Hans": "在 Safari 中新建和关闭标签页。",
+    "ja": "Safari でタブを作成、閉じます。",
+    "fr": "Créez et fermez des onglets dans Safari.",
+    "it": "Crea e chiudi schede in Safari.",
+    "de": "Tabs in Safari öffnen und schließen.",
+    "es": "Crea y cierra pestañas en Safari."
+  },
+  "definition": {
+    "operationIDs": [
+      "safari.newTab",
+      "safari.closeTab"
+    ]
+  }
+}

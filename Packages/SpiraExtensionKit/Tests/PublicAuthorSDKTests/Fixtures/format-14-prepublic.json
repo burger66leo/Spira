@@ -1,0 +1,97 @@
+{
+  "manifest": {
+    "formatVersion": 14,
+    "id": "com.example.window-halves",
+    "version": "1.0.0",
+    "apiVersion": 14,
+    "minimumHostVersion": "27.1.0",
+    "author": "Your Name",
+    "license": "MIT",
+    "templates": [
+      "window-halves.json"
+    ],
+    "title": {
+      "en": "Window Halves"
+    },
+    "operations": [
+      {
+        "id": "left",
+        "name": "Left Half",
+        "icon": "rectangle.lefthalf.filled",
+        "isEnabled": true,
+        "configuration": {
+          "type": "windowCommand",
+          "command": "left-half"
+        }
+      },
+      {
+        "id": "right",
+        "name": "Right Half",
+        "icon": "rectangle.righthalf.filled",
+        "isEnabled": true,
+        "configuration": {
+          "type": "windowCommand",
+          "command": "right-half"
+        }
+      }
+    ],
+    "gestureKits": [
+      {
+        "id": "finder-workspace",
+        "version": 1,
+        "title": {
+          "en": "Finder Workspace",
+          "zh-Hant": "Finder 工作配置",
+          "zh-Hans": "Finder 工作配置"
+        },
+        "summary": {
+          "en": "Window placement on the top edge and Command Dial.",
+          "zh-Hant": "使用頂端邊緣與指令轉盤排列視窗。",
+          "zh-Hans": "使用顶部边缘与指令转盘排列窗口。"
+        },
+        "edges": [
+          {
+            "region": "top",
+            "templateID": "window-halves"
+          }
+        ],
+        "dialOperationIDs": [
+          "left",
+          "right"
+        ]
+      }
+    ],
+    "scope": {
+      "kind": "universal"
+    }
+  },
+  "templates": [
+    {
+      "id": "window-halves",
+      "version": 1,
+      "category": "windows",
+      "axis": "horizontal",
+      "title": {
+        "en": "Window Halves",
+        "zh-Hans": "窗口分屏",
+        "zh-Hant": "視窗分割"
+      },
+      "summary": {
+        "en": "Swipe left or right and release to place the window in that half of the screen.",
+        "zh-Hans": "向左或向右滑动，松开后将窗口放到屏幕的对应半边。",
+        "zh-Hant": "向左或向右滑動，放開後將視窗移到螢幕的對應半邊。"
+      },
+      "interaction": {
+        "presentation": "regions",
+        "stages": [
+          {
+            "threshold": 0.1,
+            "negativeActionID": "left",
+            "positiveActionID": "right"
+          }
+        ],
+        "mode": "staged"
+      }
+    }
+  ]
+}

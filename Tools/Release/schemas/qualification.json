@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "enum": [
+        1
+      ]
+    },
+    "candidate": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "[a-f0-9]{64}"
+    },
+    "sourceVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "targetVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "machine": {
+      "type": "string",
+      "minLength": 1
+    },
+    "os": {
+      "type": "string",
+      "minLength": 1
+    },
+    "observedAt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scenarios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "scenario": {
+            "type": "string",
+            "minLength": 1
+          },
+          "result": {
+            "type": "string",
+            "enum": [
+              "passed",
+              "failed",
+              "not-tested"
+            ]
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "scenario",
+          "result",
+          "evidence"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "sourceBuild": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "targetBuild": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "sourceSHA256": {
+      "type": "string",
+      "pattern": "[a-f0-9]{64}"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "candidate",
+    "sha256",
+    "sourceVersion",
+    "targetVersion",
+    "machine",
+    "os",
+    "observedAt",
+    "scenarios",
+    "sourceBuild",
+    "targetBuild"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,224 @@
+{
+  "manifest": {
+    "apiVersion": 11,
+    "author": "Leo",
+    "formatVersion": 11,
+    "id": "com.prizm.caldays",
+    "license": "MIT",
+    "minimumHostVersion": "27.1.0",
+    "templates": [
+      "calendar-days.json"
+    ],
+    "version": "1.1.1",
+    "operations": [
+      {
+        "configuration": {
+          "type": "localCommand",
+          "executable": "/usr/bin/defaults",
+          "arguments": [
+            "write",
+            "com.apple.iCal",
+            "n days of week",
+            "2"
+          ]
+        },
+        "icon": "2.square",
+        "id": "days-2",
+        "isEnabled": true,
+        "name": "2 Days"
+      },
+      {
+        "configuration": {
+          "type": "localCommand",
+          "executable": "/usr/bin/defaults",
+          "arguments": [
+            "write",
+            "com.apple.iCal",
+            "n days of week",
+            "3"
+          ]
+        },
+        "icon": "3.square",
+        "id": "days-3",
+        "isEnabled": true,
+        "name": "3 Days"
+      },
+      {
+        "configuration": {
+          "type": "localCommand",
+          "executable": "/usr/bin/defaults",
+          "arguments": [
+            "write",
+            "com.apple.iCal",
+            "n days of week",
+            "4"
+          ]
+        },
+        "icon": "4.square",
+        "id": "days-4",
+        "isEnabled": true,
+        "name": "4 Days"
+      },
+      {
+        "configuration": {
+          "type": "localCommand",
+          "executable": "/usr/bin/defaults",
+          "arguments": [
+            "write",
+            "com.apple.iCal",
+            "n days of week",
+            "5"
+          ]
+        },
+        "icon": "5.square",
+        "id": "days-5",
+        "isEnabled": true,
+        "name": "5 Days"
+      },
+      {
+        "configuration": {
+          "type": "localCommand",
+          "executable": "/usr/bin/defaults",
+          "arguments": [
+            "write",
+            "com.apple.iCal",
+            "n days of week",
+            "6"
+          ]
+        },
+        "icon": "6.square",
+        "id": "days-6",
+        "isEnabled": true,
+        "name": "6 Days"
+      },
+      {
+        "configuration": {
+          "type": "localCommand",
+          "executable": "/usr/bin/defaults",
+          "arguments": [
+            "write",
+            "com.apple.iCal",
+            "n days of week",
+            "7"
+          ]
+        },
+        "icon": "7.square",
+        "id": "days-7",
+        "isEnabled": true,
+        "name": "7 Days"
+      }
+    ],
+    "gestureKits": [
+      {
+        "id": "calendar-days",
+        "version": 2,
+        "title": {
+          "en": "Calendar Day Count",
+          "zh-Hant": "日曆顯示天數",
+          "zh-Hans": "日历显示天数",
+          "ja": "カレンダーの表示日数",
+          "fr": "Nombre de jours du calendrier",
+          "it": "Numero di giorni del calendario",
+          "de": "Anzahl der Kalendertage",
+          "es": "Número de días del calendario"
+        },
+        "summary": {
+          "en": "Dial: 2, 3, 4, 5 or 7 days. Top edge: all six choices, applied on release.",
+          "zh-Hant": "轉盤選擇 2／3／4／5／7 天；頂端邊緣選擇完整六種天數，放開套用。",
+          "zh-Hans": "转盘选择 2／3／4／5／7 天；顶部边缘选择完整六种天数，松手应用。",
+          "ja": "Dialで2／3／4／5／7日、上端ジェスチャーで全6種類の日数を選び、指を離すと適用します。",
+          "fr": "Dial : 2, 3, 4, 5 ou 7 jours. Bord supérieur : les six choix, appliqués au relâchement.",
+          "it": "Dial: 2, 3, 4, 5 o 7 giorni. Bordo superiore: tutte e sei le opzioni, applicate al rilascio.",
+          "de": "Dial: 2, 3, 4, 5 oder 7 Tage. Obere Kante: alle sechs Optionen, angewendet beim Loslassen.",
+          "es": "Dial: 2, 3, 4, 5 o 7 días. Borde superior: las seis opciones, aplicadas al soltar."
+        },
+        "target": {
+          "bundleIdentifier": "com.apple.iCal",
+          "applicationName": "Calendar"
+        },
+        "edges": [
+          {
+            "region": "top",
+            "templateID": "calendar-days"
+          }
+        ],
+        "dialOperationIDs": [
+          "days-2",
+          "days-3",
+          "days-4",
+          "days-5",
+          "days-7"
+        ]
+      }
+    ],
+    "title": {
+      "en": "CalDays",
+      "zh-Hant": "CalDays",
+      "zh-Hans": "CalDays",
+      "ja": "CalDays",
+      "fr": "CalDays",
+      "it": "CalDays",
+      "de": "CalDays",
+      "es": "CalDays"
+    },
+    "summary": {
+      "en": "Switch the number of days displayed in Apple Calendar.",
+      "zh-Hant": "切換 Apple Calendar 顯示的天數。",
+      "zh-Hans": "切换 Apple Calendar 显示的天数。",
+      "ja": "Appleカレンダーに表示する日数を切り替えます。",
+      "fr": "Modifiez le nombre de jours affichés dans Calendrier Apple.",
+      "it": "Cambia il numero di giorni visualizzati in Calendario Apple.",
+      "de": "Ändere die Anzahl der in Apple Kalender angezeigten Tage.",
+      "es": "Cambia el número de días que muestra Calendario de Apple."
+    }
+  },
+  "templates": [
+    {
+      "axis": "horizontal",
+      "category": "automation",
+      "id": "calendar-days",
+      "interaction": {
+        "presentation": "regions",
+        "stages": [
+          {
+            "negativeActionID": "days-2",
+            "positiveActionID": "days-5",
+            "threshold": 0.1
+          },
+          {
+            "negativeActionID": "days-3",
+            "positiveActionID": "days-6",
+            "threshold": 0.25
+          },
+          {
+            "negativeActionID": "days-4",
+            "positiveActionID": "days-7",
+            "threshold": 0.4
+          }
+        ],
+        "mode": "staged"
+      },
+      "summary": {
+        "de": "Links nah/mittel/weit: 2/3/4 Tage. Rechts: 5/6/7 Tage. Loslassen zum Anwenden; in der Mitte oder beim Abbrechen bleibt alles unverändert.",
+        "en": "Left near/middle/far: 2/3/4 days. Right: 5/6/7 days. Release to apply; neutral or cancellation does nothing.",
+        "es": "Izquierda cerca/medio/lejos: 2/3/4 días. Derecha: 5/6/7 días. Suelta para aplicar; en el centro o al cancelar no cambia nada.",
+        "fr": "À gauche, près/milieu/loin : 2/3/4 jours. À droite : 5/6/7 jours. Relâchez pour appliquer ; au centre ou en cas d’annulation, rien ne change.",
+        "it": "A sinistra, vicino/medio/lontano: 2/3/4 giorni. A destra: 5/6/7 giorni. Rilascia per applicare; al centro o annullando non cambia nulla.",
+        "ja": "左側の近／中／遠で2／3／4日、右側で5／6／7日を選びます。指を離すと適用し、中央またはキャンセル時は変更しません。",
+        "zh-Hans": "左滑近／中／远为 2／3／4 天，右滑为 5／6／7 天。松手应用，中央或取消不更改。",
+        "zh-Hant": "左滑近／中／遠為 2／3／4 天，右滑為 5／6／7 天。放開套用，中央或取消不變更。"
+      },
+      "title": {
+        "de": "Anzahl der Kalendertage",
+        "en": "Calendar Day Count",
+        "es": "Número de días del calendario",
+        "fr": "Nombre de jours du calendrier",
+        "it": "Numero di giorni del calendario",
+        "ja": "カレンダーの表示日数",
+        "zh-Hans": "日历显示天数",
+        "zh-Hant": "日曆顯示天數"
+      },
+      "version": 2
+    }
+  ]
+}

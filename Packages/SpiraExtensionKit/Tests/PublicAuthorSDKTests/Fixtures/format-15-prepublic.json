@@ -1,0 +1,126 @@
+{
+  "gestures" : [
+    {
+      "definition" : {
+        "axis" : "horizontal",
+        "category" : "windows",
+        "interaction" : {
+          "mode" : "staged",
+          "presentation" : "regions",
+          "stages" : [
+            {
+              "negativeActionID" : "left",
+              "positiveActionID" : "right",
+              "threshold" : 0.1
+            }
+          ]
+        }
+      },
+      "id" : "windows",
+      "summary" : {
+        "en" : "A portable PNG icon shared by two window commands.",
+        "zh-Hans" : "两个窗口命令共用可携式 PNG 图标。",
+        "zh-Hant" : "兩個視窗命令共用可攜式 PNG 圖示。"
+      },
+      "title" : {
+        "en" : "Custom window icon",
+        "zh-Hans" : "自定义窗口图标",
+        "zh-Hant" : "自訂視窗圖示"
+      },
+      "type" : "edge"
+    }
+  ],
+  "manifest" : {
+    "apiVersion" : 15,
+    "author" : "Example",
+    "formatVersion" : 15,
+    "gestures" : [
+      "templates/windows.json"
+    ],
+    "id" : "com.example.custom-icons",
+    "license" : "MIT",
+    "minimumHostVersion" : "27.2.0",
+    "operations" : [
+      {
+        "appearance" : {
+          "icon" : {
+            "data" : "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAhklEQVR4nO3UsQ2AMAxE0QxGx17sQMuM7ABVikgkvjOxA5FPcv1f5ZRif9y5LVe+9diLcwvXACaQp7AE6AZpxRHAK4QURwEqBBJnABQCjbMAGDEUwMQ1ABExFMDGtYAqIgABCIAGMdcj0iC6xz8BYBAmcQZhFkcRpnEEYR6XIC7hFsQ1POVu91yLkYn9h8AAAAAASUVORK5CYII=",
+            "rendering" : "original",
+            "type" : "png"
+          }
+        },
+        "configuration" : {
+          "command" : "left-half",
+          "type" : "windowCommand"
+        },
+        "id" : "left",
+        "isEnabled" : true,
+        "name" : "Left"
+      },
+      {
+        "appearance" : {
+          "icon" : {
+            "data" : "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAhklEQVR4nO3UsQ2AMAxE0QxGx17sQMuM7ABVikgkvjOxA5FPcv1f5ZRif9y5LVe+9diLcwvXACaQp7AE6AZpxRHAK4QURwEqBBJnABQCjbMAGDEUwMQ1ABExFMDGtYAqIgABCIAGMdcj0iC6xz8BYBAmcQZhFkcRpnEEYR6XIC7hFsQ1POVu91yLkYn9h8AAAAAASUVORK5CYII=",
+            "rendering" : "template",
+            "type" : "png"
+          }
+        },
+        "configuration" : {
+          "command" : "right-half",
+          "type" : "windowCommand"
+        },
+        "id" : "right",
+        "isEnabled" : true,
+        "name" : "Right"
+      },
+      {
+        "appearance" : {
+          "icon" : {
+            "data" : "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAhklEQVR4nO3UsQ2AMAxE0QxGx17sQMuM7ABVikgkvjOxA5FPcv1f5ZRif9y5LVe+9diLcwvXACaQp7AE6AZpxRHAK4QURwEqBBJnABQCjbMAGDEUwMQ1ABExFMDGtYAqIgABCIAGMdcj0iC6xz8BYBAmcQZhFkcRpnEEYR6XIC7hFsQ1POVu91yLkYn9h8AAAAAASUVORK5CYII=",
+            "rendering" : "original",
+            "type" : "png"
+          }
+        },
+        "configuration" : {
+          "type" : "openURL",
+          "url" : "https://example.com"
+        },
+        "id" : "documentation",
+        "isEnabled" : true,
+        "name" : "Documentation"
+      },
+      {
+        "appearance" : {
+          "icon" : "doc.on.doc"
+        },
+        "configuration" : {
+          "shortcut" : {
+            "display" : "⌘C",
+            "keyCode" : 8,
+            "modifiers" : [
+              "command"
+            ]
+          },
+          "type" : "keyboardShortcut"
+        },
+        "id" : "copy",
+        "isEnabled" : true,
+        "name" : "Copy"
+      }
+    ],
+    "scope" : {
+      "kind" : "universal"
+    },
+    "summary" : {
+      "en" : "Symbols and embedded PNG resources, presented automatically by Spira.",
+      "zh-Hans" : "系统符号与内嵌 PNG 资源，由 Spira 自动呈现。",
+      "zh-Hant" : "系統符號與內嵌 PNG 資源，由 Spira 自動呈現。"
+    },
+    "title" : {
+      "en" : "Authored operation icons",
+      "zh-Hans" : "作者定义的操作图标",
+      "zh-Hant" : "作者定義的操作圖示"
+    },
+    "version" : "1.1.2"
+  }
+}

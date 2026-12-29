@@ -1,0 +1,1186 @@
+{
+  "edgeTriggerSize" : {
+    "depth" : 0.08,
+    "length" : 0.2
+  },
+  "kind" : "configuration",
+  "profiles" : [
+    {
+      "dial" : {
+        "mode" : "custom",
+        "settings" : {
+          "definition" : {
+            "actionIDs" : [
+              "default.finder",
+              "default.terminal",
+              "default.screenshot"
+            ],
+            "mode" : "rotary",
+            "presentation" : "ring"
+          },
+          "hapticEnabled" : true,
+          "localActions" : [
+            {
+              "configuration" : {
+                "bundleIdentifier" : "com.apple.finder",
+                "type" : "launchApplication"
+              },
+              "icon" : "folder.fill",
+              "id" : "default.finder",
+              "isEnabled" : true,
+              "name" : "Open Finder",
+              "origin" : {
+                "contentID" : "default.finder",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.starter",
+                "packageVersion" : "1.0.1"
+              },
+              "scope" : {
+                "kind" : "universal"
+              },
+              "title" : {
+                "de" : "Finder öffnen",
+                "en" : "Open Finder",
+                "es" : "Abrir Finder",
+                "fr" : "Ouvrir Finder",
+                "it" : "Apri Finder",
+                "ja" : "Finder を開く",
+                "zh-Hans" : "打开 Finder",
+                "zh-Hant" : "開啟 Finder"
+              }
+            },
+            {
+              "configuration" : {
+                "bundleIdentifier" : "com.apple.Terminal",
+                "type" : "launchApplication"
+              },
+              "icon" : "terminal.fill",
+              "id" : "default.terminal",
+              "isEnabled" : true,
+              "name" : "Open Terminal",
+              "origin" : {
+                "contentID" : "default.terminal",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.starter",
+                "packageVersion" : "1.0.1"
+              },
+              "scope" : {
+                "kind" : "universal"
+              },
+              "title" : {
+                "de" : "Terminal öffnen",
+                "en" : "Open Terminal",
+                "es" : "Abrir Terminal",
+                "fr" : "Ouvrir Terminal",
+                "it" : "Apri Terminal",
+                "ja" : "Terminal を開く",
+                "zh-Hans" : "打开终端",
+                "zh-Hant" : "開啟終端機"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘⇧5",
+                  "keyCode" : 23,
+                  "modifiers" : [
+                    "command",
+                    "shift"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "camera.viewfinder",
+              "id" : "default.screenshot",
+              "isEnabled" : true,
+              "name" : "Screenshot",
+              "origin" : {
+                "contentID" : "default.screenshot",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.starter",
+                "packageVersion" : "1.0.1"
+              },
+              "scope" : {
+                "kind" : "universal"
+              },
+              "title" : {
+                "de" : "Bildschirmfoto",
+                "en" : "Screenshot",
+                "es" : "Captura de pantalla",
+                "fr" : "Capture d'écran",
+                "it" : "Screenshot",
+                "ja" : "スクリーンショット",
+                "zh-Hans" : "截屏",
+                "zh-Hant" : "截圖"
+              }
+            }
+          ]
+        }
+      },
+      "edges" : {
+        "bottom" : {
+          "mode" : "custom",
+          "settings" : {
+            "armingSeconds" : 0,
+            "axis" : "horizontal",
+            "editingPolicy" : {
+              "actionRequirements" : {
+                "default.bottom.window.leftHalf" : {
+                  "command" : "left-half",
+                  "type" : "windowCommand"
+                },
+                "default.bottom.window.leftThird" : {
+                  "command" : "left-third",
+                  "type" : "windowCommand"
+                },
+                "default.bottom.window.leftTwoThirds" : {
+                  "command" : "left-two-thirds",
+                  "type" : "windowCommand"
+                },
+                "default.bottom.window.rightHalf" : {
+                  "command" : "right-half",
+                  "type" : "windowCommand"
+                },
+                "default.bottom.window.rightThird" : {
+                  "command" : "right-third",
+                  "type" : "windowCommand"
+                },
+                "default.bottom.window.rightTwoThirds" : {
+                  "command" : "right-two-thirds",
+                  "type" : "windowCommand"
+                }
+              },
+              "allowsStructuralChanges" : false
+            },
+            "fingerCount" : 1,
+            "freezePointer" : true,
+            "hapticEnabled" : true,
+            "id" : "bottom",
+            "interaction" : {
+              "mode" : "staged",
+              "presentation" : "regions",
+              "stages" : [
+                {
+                  "negativeActionID" : "default.bottom.window.leftTwoThirds",
+                  "positiveActionID" : "default.bottom.window.rightTwoThirds",
+                  "threshold" : 0.1
+                },
+                {
+                  "negativeActionID" : "default.bottom.window.leftHalf",
+                  "positiveActionID" : "default.bottom.window.rightHalf",
+                  "threshold" : 0.23333333333333334
+                },
+                {
+                  "negativeActionID" : "default.bottom.window.leftThird",
+                  "positiveActionID" : "default.bottom.window.rightThird",
+                  "threshold" : 0.3666666666666667
+                }
+              ]
+            },
+            "localActions" : [
+              {
+                "configuration" : {
+                  "command" : "left-two-thirds",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "default.bottom.window.leftTwoThirds",
+                "isEnabled" : true,
+                "name" : "Left Two Thirds",
+                "origin" : {
+                  "contentID" : "window.leftTwoThirds",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Linke zwei Drittel",
+                  "en" : "Left Two Thirds",
+                  "es" : "Dos tercios izquierdos",
+                  "fr" : "Deux tiers gauche",
+                  "it" : "Due terzi a sinistra",
+                  "ja" : "左三分の二",
+                  "zh-Hans" : "左侧三分之二",
+                  "zh-Hant" : "左側三分之二"
+                }
+              },
+              {
+                "configuration" : {
+                  "command" : "left-half",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "default.bottom.window.leftHalf",
+                "isEnabled" : true,
+                "name" : "Left Half",
+                "origin" : {
+                  "contentID" : "window.leftHalf",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Linke Hälfte",
+                  "en" : "Left Half",
+                  "es" : "Mitad izquierda",
+                  "fr" : "Moitié gauche",
+                  "it" : "Metà sinistra",
+                  "ja" : "左半分",
+                  "zh-Hans" : "左半屏",
+                  "zh-Hant" : "左半部"
+                }
+              },
+              {
+                "configuration" : {
+                  "command" : "left-third",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "default.bottom.window.leftThird",
+                "isEnabled" : true,
+                "name" : "Left Third",
+                "origin" : {
+                  "contentID" : "window.leftThird",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Linkes Drittel",
+                  "en" : "Left Third",
+                  "es" : "Un tercio izquierdo",
+                  "fr" : "Tiers gauche",
+                  "it" : "Terzo sinistro",
+                  "ja" : "左三分の一",
+                  "zh-Hans" : "左侧三分之一",
+                  "zh-Hant" : "左側三分之一"
+                }
+              },
+              {
+                "configuration" : {
+                  "command" : "right-two-thirds",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "default.bottom.window.rightTwoThirds",
+                "isEnabled" : true,
+                "name" : "Right Two Thirds",
+                "origin" : {
+                  "contentID" : "window.rightTwoThirds",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Rechte zwei Drittel",
+                  "en" : "Right Two Thirds",
+                  "es" : "Dos tercios derecho",
+                  "fr" : "Deux tiers droit",
+                  "it" : "Due terzi destri",
+                  "ja" : "右三分の二",
+                  "zh-Hans" : "右侧三分之二",
+                  "zh-Hant" : "右側三分之二"
+                }
+              },
+              {
+                "configuration" : {
+                  "command" : "right-half",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "default.bottom.window.rightHalf",
+                "isEnabled" : true,
+                "name" : "Right Half",
+                "origin" : {
+                  "contentID" : "window.rightHalf",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Rechte Hälfte",
+                  "en" : "Right Half",
+                  "es" : "Mitad derecha",
+                  "fr" : "Moitié droite",
+                  "it" : "Metà destra",
+                  "ja" : "右半分",
+                  "zh-Hans" : "右半屏",
+                  "zh-Hant" : "右半部"
+                }
+              },
+              {
+                "configuration" : {
+                  "command" : "right-third",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "default.bottom.window.rightThird",
+                "isEnabled" : true,
+                "name" : "Right Third",
+                "origin" : {
+                  "contentID" : "window.rightThird",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Rechtes Drittel",
+                  "en" : "Right Third",
+                  "es" : "Tercio derecho",
+                  "fr" : "Tiers droit",
+                  "it" : "Terzo destro",
+                  "ja" : "右三分の一",
+                  "zh-Hans" : "右侧三分之一",
+                  "zh-Hant" : "右側三分之一"
+                }
+              }
+            ],
+            "neutralDistance" : 0.03,
+            "origin" : {
+              "contentID" : "split",
+              "contentKind" : "template",
+              "definitionVersion" : 2,
+              "packageID" : "app.spira.windows",
+              "packageVersion" : "1.4.1"
+            },
+            "scope" : {
+              "kind" : "universal"
+            },
+            "startRect" : {
+              "height" : 0.08,
+              "width" : 0.2,
+              "x" : 0.4,
+              "y" : 0
+            },
+            "startRegion" : "bottom"
+          }
+        },
+        "left" : {
+          "mode" : "custom",
+          "settings" : {
+            "armingSeconds" : 0,
+            "axis" : "vertical",
+            "editingPolicy" : {
+              "actionRequirements" : {
+                "window.fill" : {
+                  "command" : "maximize",
+                  "type" : "windowCommand"
+                },
+                "window.restore" : {
+                  "command" : "restore",
+                  "type" : "windowCommand"
+                }
+              },
+              "allowsStructuralChanges" : false
+            },
+            "fingerCount" : 1,
+            "freezePointer" : true,
+            "hapticEnabled" : true,
+            "id" : "left",
+            "interaction" : {
+              "mode" : "staged",
+              "presentation" : "regions",
+              "stages" : [
+                {
+                  "negativeActionID" : "window.restore",
+                  "positiveActionID" : "window.fill",
+                  "threshold" : 0.1
+                }
+              ]
+            },
+            "localActions" : [
+              {
+                "configuration" : {
+                  "command" : "restore",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "window.restore",
+                "isEnabled" : true,
+                "name" : "Restore",
+                "origin" : {
+                  "contentID" : "window.restore",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Wiederherstellen",
+                  "en" : "Restore",
+                  "es" : "Restaurar",
+                  "fr" : "Restaurer",
+                  "it" : "Ripristina",
+                  "ja" : "復元",
+                  "zh-Hans" : "恢复",
+                  "zh-Hant" : "還原"
+                }
+              },
+              {
+                "configuration" : {
+                  "command" : "maximize",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "window.fill",
+                "isEnabled" : true,
+                "name" : "Fill Screen",
+                "origin" : {
+                  "contentID" : "window.fill",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Arbeitsbereich füllen",
+                  "en" : "Fill Work Area",
+                  "es" : "Rellenar área de trabajo",
+                  "fr" : "Remplir la zone de travail",
+                  "it" : "Riempi area di lavoro",
+                  "ja" : "作業エリアを埋める",
+                  "zh-Hans" : "填满工作区",
+                  "zh-Hant" : "填滿工作區"
+                }
+              }
+            ],
+            "neutralDistance" : 0.03,
+            "origin" : {
+              "contentID" : "size",
+              "contentKind" : "template",
+              "definitionVersion" : 2,
+              "packageID" : "app.spira.windows",
+              "packageVersion" : "1.4.1"
+            },
+            "scope" : {
+              "kind" : "universal"
+            },
+            "startRect" : {
+              "height" : 0.2,
+              "width" : 0.08,
+              "x" : 0,
+              "y" : 0.4
+            },
+            "startRegion" : "left"
+          }
+        },
+        "right" : {
+          "mode" : "custom",
+          "settings" : {
+            "armingSeconds" : 0,
+            "axis" : "vertical",
+            "editingPolicy" : {
+              "actionRequirements" : {
+                "default.right.window.fill" : {
+                  "command" : "maximize",
+                  "type" : "windowCommand"
+                },
+                "default.right.window.restore" : {
+                  "command" : "restore",
+                  "type" : "windowCommand"
+                }
+              },
+              "allowsStructuralChanges" : false
+            },
+            "fingerCount" : 1,
+            "freezePointer" : true,
+            "hapticEnabled" : true,
+            "id" : "right",
+            "interaction" : {
+              "mode" : "staged",
+              "presentation" : "regions",
+              "stages" : [
+                {
+                  "negativeActionID" : "default.right.window.restore",
+                  "positiveActionID" : "default.right.window.fill",
+                  "threshold" : 0.1
+                }
+              ]
+            },
+            "localActions" : [
+              {
+                "configuration" : {
+                  "command" : "restore",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "default.right.window.restore",
+                "isEnabled" : true,
+                "name" : "Restore",
+                "origin" : {
+                  "contentID" : "window.restore",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Wiederherstellen",
+                  "en" : "Restore",
+                  "es" : "Restaurar",
+                  "fr" : "Restaurer",
+                  "it" : "Ripristina",
+                  "ja" : "復元",
+                  "zh-Hans" : "恢复",
+                  "zh-Hant" : "還原"
+                }
+              },
+              {
+                "configuration" : {
+                  "command" : "maximize",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "default.right.window.fill",
+                "isEnabled" : true,
+                "name" : "Fill Screen",
+                "origin" : {
+                  "contentID" : "window.fill",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Arbeitsbereich füllen",
+                  "en" : "Fill Work Area",
+                  "es" : "Rellenar área de trabajo",
+                  "fr" : "Remplir la zone de travail",
+                  "it" : "Riempi area di lavoro",
+                  "ja" : "作業エリアを埋める",
+                  "zh-Hans" : "填满工作区",
+                  "zh-Hant" : "填滿工作區"
+                }
+              }
+            ],
+            "neutralDistance" : 0.03,
+            "origin" : {
+              "contentID" : "size",
+              "contentKind" : "template",
+              "definitionVersion" : 2,
+              "packageID" : "app.spira.windows",
+              "packageVersion" : "1.4.1"
+            },
+            "scope" : {
+              "kind" : "universal"
+            },
+            "startRect" : {
+              "height" : 0.2,
+              "width" : 0.08,
+              "x" : 0.92,
+              "y" : 0.4
+            },
+            "startRegion" : "right"
+          }
+        },
+        "top" : {
+          "mode" : "custom",
+          "settings" : {
+            "armingSeconds" : 0,
+            "axis" : "horizontal",
+            "editingPolicy" : {
+              "actionRequirements" : {
+                "window.leftHalf" : {
+                  "command" : "left-half",
+                  "type" : "windowCommand"
+                },
+                "window.leftThird" : {
+                  "command" : "left-third",
+                  "type" : "windowCommand"
+                },
+                "window.leftTwoThirds" : {
+                  "command" : "left-two-thirds",
+                  "type" : "windowCommand"
+                },
+                "window.rightHalf" : {
+                  "command" : "right-half",
+                  "type" : "windowCommand"
+                },
+                "window.rightThird" : {
+                  "command" : "right-third",
+                  "type" : "windowCommand"
+                },
+                "window.rightTwoThirds" : {
+                  "command" : "right-two-thirds",
+                  "type" : "windowCommand"
+                }
+              },
+              "allowsStructuralChanges" : false
+            },
+            "fingerCount" : 1,
+            "freezePointer" : true,
+            "hapticEnabled" : true,
+            "id" : "top",
+            "interaction" : {
+              "mode" : "staged",
+              "presentation" : "regions",
+              "stages" : [
+                {
+                  "negativeActionID" : "window.leftTwoThirds",
+                  "positiveActionID" : "window.rightTwoThirds",
+                  "threshold" : 0.1
+                },
+                {
+                  "negativeActionID" : "window.leftHalf",
+                  "positiveActionID" : "window.rightHalf",
+                  "threshold" : 0.23333333333333334
+                },
+                {
+                  "negativeActionID" : "window.leftThird",
+                  "positiveActionID" : "window.rightThird",
+                  "threshold" : 0.3666666666666667
+                }
+              ]
+            },
+            "localActions" : [
+              {
+                "configuration" : {
+                  "command" : "left-two-thirds",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "window.leftTwoThirds",
+                "isEnabled" : true,
+                "name" : "Left Two Thirds",
+                "origin" : {
+                  "contentID" : "window.leftTwoThirds",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Linke zwei Drittel",
+                  "en" : "Left Two Thirds",
+                  "es" : "Dos tercios izquierdos",
+                  "fr" : "Deux tiers gauche",
+                  "it" : "Due terzi a sinistra",
+                  "ja" : "左三分の二",
+                  "zh-Hans" : "左侧三分之二",
+                  "zh-Hant" : "左側三分之二"
+                }
+              },
+              {
+                "configuration" : {
+                  "command" : "left-half",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "window.leftHalf",
+                "isEnabled" : true,
+                "name" : "Left Half",
+                "origin" : {
+                  "contentID" : "window.leftHalf",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Linke Hälfte",
+                  "en" : "Left Half",
+                  "es" : "Mitad izquierda",
+                  "fr" : "Moitié gauche",
+                  "it" : "Metà sinistra",
+                  "ja" : "左半分",
+                  "zh-Hans" : "左半屏",
+                  "zh-Hant" : "左半部"
+                }
+              },
+              {
+                "configuration" : {
+                  "command" : "left-third",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "window.leftThird",
+                "isEnabled" : true,
+                "name" : "Left Third",
+                "origin" : {
+                  "contentID" : "window.leftThird",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Linkes Drittel",
+                  "en" : "Left Third",
+                  "es" : "Un tercio izquierdo",
+                  "fr" : "Tiers gauche",
+                  "it" : "Terzo sinistro",
+                  "ja" : "左三分の一",
+                  "zh-Hans" : "左侧三分之一",
+                  "zh-Hant" : "左側三分之一"
+                }
+              },
+              {
+                "configuration" : {
+                  "command" : "right-two-thirds",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "window.rightTwoThirds",
+                "isEnabled" : true,
+                "name" : "Right Two Thirds",
+                "origin" : {
+                  "contentID" : "window.rightTwoThirds",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Rechte zwei Drittel",
+                  "en" : "Right Two Thirds",
+                  "es" : "Dos tercios derecho",
+                  "fr" : "Deux tiers droit",
+                  "it" : "Due terzi destri",
+                  "ja" : "右三分の二",
+                  "zh-Hans" : "右侧三分之二",
+                  "zh-Hant" : "右側三分之二"
+                }
+              },
+              {
+                "configuration" : {
+                  "command" : "right-half",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "window.rightHalf",
+                "isEnabled" : true,
+                "name" : "Right Half",
+                "origin" : {
+                  "contentID" : "window.rightHalf",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Rechte Hälfte",
+                  "en" : "Right Half",
+                  "es" : "Mitad derecha",
+                  "fr" : "Moitié droite",
+                  "it" : "Metà destra",
+                  "ja" : "右半分",
+                  "zh-Hans" : "右半屏",
+                  "zh-Hant" : "右半部"
+                }
+              },
+              {
+                "configuration" : {
+                  "command" : "right-third",
+                  "type" : "windowCommand"
+                },
+                "icon" : "macwindow",
+                "id" : "window.rightThird",
+                "isEnabled" : true,
+                "name" : "Right Third",
+                "origin" : {
+                  "contentID" : "window.rightThird",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.1"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Rechtes Drittel",
+                  "en" : "Right Third",
+                  "es" : "Tercio derecho",
+                  "fr" : "Tiers droit",
+                  "it" : "Terzo destro",
+                  "ja" : "右三分の一",
+                  "zh-Hans" : "右侧三分之一",
+                  "zh-Hant" : "右側三分之一"
+                }
+              }
+            ],
+            "neutralDistance" : 0.03,
+            "origin" : {
+              "contentID" : "split",
+              "contentKind" : "template",
+              "definitionVersion" : 2,
+              "packageID" : "app.spira.windows",
+              "packageVersion" : "1.4.1"
+            },
+            "scope" : {
+              "kind" : "universal"
+            },
+            "startRect" : {
+              "height" : 0.08,
+              "width" : 0.2,
+              "x" : 0.4,
+              "y" : 0.92
+            },
+            "startRegion" : "top"
+          }
+        }
+      },
+      "id" : "default",
+      "isEnabled" : true
+    },
+    {
+      "bundleIdentifier" : "com.apple.Safari",
+      "dial" : {
+        "mode" : "custom",
+        "settings" : {
+          "definition" : {
+            "actionIDs" : [
+              "safari.newTab",
+              "safari.closeTab"
+            ],
+            "mode" : "rotary",
+            "presentation" : "ring"
+          },
+          "hapticEnabled" : true,
+          "localActions" : [
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘T",
+                  "keyCode" : 17,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "plus.square.on.square",
+              "id" : "safari.newTab",
+              "isEnabled" : true,
+              "name" : "New Tab",
+              "origin" : {
+                "contentID" : "safari.newTab",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.safari",
+                "packageVersion" : "1.0.1"
+              },
+              "scope" : {
+                "bundleIdentifier" : "com.apple.Safari",
+                "kind" : "application"
+              },
+              "title" : {
+                "de" : "Neuer Tab",
+                "en" : "New Tab",
+                "es" : "Nueva pestaña",
+                "fr" : "Nouvel onglet",
+                "it" : "Nuova Scheda",
+                "ja" : "新しいタブ",
+                "zh-Hans" : "新建标签页",
+                "zh-Hant" : "新增分頁"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘W",
+                  "keyCode" : 13,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "xmark.square",
+              "id" : "safari.closeTab",
+              "isEnabled" : true,
+              "name" : "Close Tab",
+              "origin" : {
+                "contentID" : "safari.closeTab",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.safari",
+                "packageVersion" : "1.0.1"
+              },
+              "scope" : {
+                "bundleIdentifier" : "com.apple.Safari",
+                "kind" : "application"
+              },
+              "title" : {
+                "de" : "Tab schließen",
+                "en" : "Close Tab",
+                "es" : "Cerrar Pestaña",
+                "fr" : "Fermer l'onglet",
+                "it" : "Chiudi scheda",
+                "ja" : "タブを閉じる",
+                "zh-Hans" : "关闭标签页",
+                "zh-Hant" : "關閉分頁"
+              }
+            }
+          ]
+        }
+      },
+      "edges" : {
+        "bottom" : {
+          "mode" : "inherit"
+        },
+        "left" : {
+          "mode" : "inherit"
+        },
+        "right" : {
+          "mode" : "inherit"
+        },
+        "top" : {
+          "mode" : "inherit"
+        }
+      },
+      "id" : "safari",
+      "isEnabled" : true
+    },
+    {
+      "bundleIdentifier" : "com.apple.finder",
+      "dial" : {
+        "mode" : "custom",
+        "settings" : {
+          "definition" : {
+            "actionIDs" : [
+              "finder.dial.1",
+              "finder.dial.2",
+              "finder.dial.3",
+              "finder.dial.4",
+              "finder.dial.5"
+            ],
+            "mode" : "rotary",
+            "presentation" : "ring"
+          },
+          "hapticEnabled" : true,
+          "localActions" : [
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘[",
+                  "keyCode" : 33,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "arrow.left",
+              "id" : "finder.dial.1",
+              "isEnabled" : true,
+              "name" : "Back",
+              "origin" : {
+                "contentID" : "back",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.finder",
+                "packageVersion" : "1.1.1"
+              },
+              "scope" : {
+                "bundleIdentifier" : "com.apple.finder",
+                "kind" : "application"
+              },
+              "title" : {
+                "de" : "Zurück",
+                "en" : "Back",
+                "es" : "Atrás",
+                "fr" : "Retour",
+                "it" : "Indietro",
+                "ja" : "戻る",
+                "zh-Hans" : "返回",
+                "zh-Hant" : "返回"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘]",
+                  "keyCode" : 30,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "arrow.right",
+              "id" : "finder.dial.2",
+              "isEnabled" : true,
+              "name" : "Forward",
+              "origin" : {
+                "contentID" : "forward",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.finder",
+                "packageVersion" : "1.1.1"
+              },
+              "scope" : {
+                "bundleIdentifier" : "com.apple.finder",
+                "kind" : "application"
+              },
+              "title" : {
+                "de" : "Vorwärts",
+                "en" : "Forward",
+                "es" : "Adelante",
+                "fr" : "Suivant",
+                "it" : "Avanti",
+                "ja" : "進む",
+                "zh-Hans" : "前进",
+                "zh-Hant" : "前進"
+              }
+            },
+            {
+              "configuration" : {
+                "needsLocalSetup" : true,
+                "type" : "localCommand"
+              },
+              "icon" : "terminal",
+              "id" : "finder.dial.3",
+              "isEnabled" : false,
+              "name" : "Open Terminal Here",
+              "origin" : {
+                "contentID" : "open-terminal",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.finder",
+                "packageVersion" : "1.1.1"
+              },
+              "scope" : {
+                "bundleIdentifier" : "com.apple.finder",
+                "kind" : "application"
+              },
+              "title" : {
+                "de" : "Terminal hier öffnen",
+                "en" : "Open Terminal Here",
+                "es" : "Abrir Terminal aquí",
+                "fr" : "Ouvrir Terminal ici",
+                "it" : "Apri Terminale qui",
+                "ja" : "ここでターミナルを開く",
+                "zh-Hans" : "在此打开终端",
+                "zh-Hant" : "在此開啟終端機"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌥⌘C",
+                  "keyCode" : 8,
+                  "modifiers" : [
+                    "command",
+                    "option"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "doc.on.clipboard",
+              "id" : "finder.dial.4",
+              "isEnabled" : true,
+              "name" : "Copy Path",
+              "origin" : {
+                "contentID" : "copy-path",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.finder",
+                "packageVersion" : "1.1.1"
+              },
+              "scope" : {
+                "bundleIdentifier" : "com.apple.finder",
+                "kind" : "application"
+              },
+              "title" : {
+                "de" : "Pfad kopieren",
+                "en" : "Copy Path",
+                "es" : "Copiar ruta",
+                "fr" : "Copier le chemin",
+                "it" : "Copia percorso",
+                "ja" : "パスをコピー",
+                "zh-Hans" : "复制路径",
+                "zh-Hant" : "複製路徑"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘↑",
+                  "keyCode" : 126,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "arrow.up",
+              "id" : "finder.dial.5",
+              "isEnabled" : true,
+              "name" : "Enclosing Folder",
+              "origin" : {
+                "contentID" : "parent",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.finder",
+                "packageVersion" : "1.1.1"
+              },
+              "scope" : {
+                "bundleIdentifier" : "com.apple.finder",
+                "kind" : "application"
+              },
+              "title" : {
+                "de" : "Übergeordneter Ordner",
+                "en" : "Enclosing Folder",
+                "es" : "Carpeta superior",
+                "fr" : "Dossier parent",
+                "it" : "Cartella superiore",
+                "ja" : "上位フォルダ",
+                "zh-Hans" : "上一级文件夹",
+                "zh-Hant" : "上一層資料夾"
+              }
+            }
+          ]
+        }
+      },
+      "edges" : {
+        "bottom" : {
+          "mode" : "inherit"
+        },
+        "left" : {
+          "mode" : "inherit"
+        },
+        "right" : {
+          "mode" : "inherit"
+        },
+        "top" : {
+          "mode" : "inherit"
+        }
+      },
+      "id" : "finder",
+      "isEnabled" : true
+    }
+  ],
+  "savedActionPresets" : [
+
+  ],
+  "schemaVersion" : 5
+}

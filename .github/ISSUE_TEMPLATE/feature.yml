@@ -1,0 +1,15 @@
+name: Feature request
+description: Suggest a workflow or improvement
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What are you trying to do?
+      description: Describe the gesture, intended result and current workaround.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: How would you test it?
+      description: Mention affected apps, hardware, accessibility or permissions.

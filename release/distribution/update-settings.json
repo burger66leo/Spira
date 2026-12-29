@@ -1,0 +1,12 @@
+{
+  "targets": {
+    "Spira": {
+      "settings": {
+        "base": {
+          "SPIRA_UPDATE_FEED_URL": "https://downloads.prizm.com.tw/spira/feeds/appcast.xml",
+          "SPIRA_UPDATE_PUBLIC_KEY": "S10sgxpr98LKGrrJ5udiM5guOCWfS7Y/LlVzW8enaUk="
+        }
+      }
+    }
+  }
+}

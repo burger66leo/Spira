@@ -1,0 +1,31 @@
+{
+  "id": "starter.basic",
+  "type": "dial",
+  "title": {
+    "en": "Starter",
+    "zh-Hant": "入門操作",
+    "zh-Hans": "入门操作",
+    "ja": "スターター",
+    "fr": "Premiers pas",
+    "it": "Per iniziare",
+    "de": "Erste Schritte",
+    "es": "Primeros pasos"
+  },
+  "summary": {
+    "en": "Open Finder, open Terminal or take a screenshot.",
+    "zh-Hant": "開啟 Finder、終端機或擷取螢幕畫面。",
+    "zh-Hans": "打开 Finder、终端或截取屏幕。",
+    "ja": "Finder、ターミナル、スクリーンショットを開きます。",
+    "fr": "Ouvrez Finder, Terminal ou une capture d’écran.",
+    "it": "Apri Finder, Terminale o acquisisci uno screenshot.",
+    "de": "Finder oder Terminal öffnen oder ein Bildschirmfoto aufnehmen.",
+    "es": "Abre Finder, Terminal o haz una captura de pantalla."
+  },
+  "definition": {
+    "operationIDs": [
+      "default.finder",
+      "default.terminal",
+      "default.screenshot"
+    ]
+  }
+}

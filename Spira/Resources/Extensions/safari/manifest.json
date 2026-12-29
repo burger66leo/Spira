@@ -1,0 +1,103 @@
+{
+  "guide": {
+    "en": "## What you can do\n\nOpen a new Safari tab or close the current tab from a two-item Dial.\n\n## Quick start\n\n1. Apply **Safari Tabs** to Safari and bring a Safari window to the foreground.\n2. Rotate two fingers on the trackpad, highlight **New Tab** and lift to open a tab.",
+    "zh-Hant": "## 可以做什麼\n\n用只有兩個選項的轉盤，在 Safari 開啟新分頁或關閉目前分頁。\n\n## 快速開始\n\n1. 把 **Safari 分頁** 套用到 Safari，再切到 Safari 視窗。\n2. 在觸控板上用雙指旋轉，選到 **新增分頁** 再放開，就會開啟分頁。",
+    "zh-Hans": "## 可以做什么\n\n用只有两个选项的转盘，在 Safari 打开新标签页或关闭当前标签页。\n\n## 快速开始\n\n1. 将 **Safari 标签页** 应用到 Safari，再切换到 Safari 窗口。\n2. 在触控板上用双指旋转，选中 **新建标签页** 后松开，即可打开标签页。",
+    "ja": "## できること\n\n2項目のダイヤルから、Safari の新しいタブを開いたり、現在のタブを閉じたりできます。\n\n## クイックスタート\n\n1. **Safari のタブ** を Safari に適用し、Safari ウインドウを手前に表示します。\n2. トラックパッド上で2本指を回し、**新しいタブ** に合わせて指を離すとタブが開きます。",
+    "fr": "## Fonctionnalités\n\nOuvrez un onglet Safari ou fermez l’onglet actif depuis un cadran à deux choix.\n\n## Premiers pas\n\n1. Appliquez **Onglets Safari** à Safari, puis placez une fenêtre Safari au premier plan.\n2. Faites pivoter deux doigts sur le trackpad, sélectionnez **Nouvel onglet**, puis relevez les doigts pour ouvrir un onglet.",
+    "it": "## Cosa puoi fare\n\nApri una nuova scheda di Safari o chiudi quella attuale con un quadrante a due voci.\n\n## Per iniziare\n\n1. Applica **Schede Safari** a Safari e porta una finestra di Safari in primo piano.\n2. Ruota due dita sul trackpad, evidenzia **Nuova Scheda** e solleva le dita per aprire una scheda.",
+    "de": "## Funktionen\n\nMit einem Drehrad mit zwei Einträgen öffnest du in Safari einen neuen Tab oder schließt den aktuellen.\n\n## Erste Schritte\n\n1. Wende **Safari-Tabs** auf Safari an und bringe ein Safari-Fenster in den Vordergrund.\n2. Drehe zwei Finger auf dem Trackpad, markiere **Neuer Tab** und hebe die Finger an, um einen Tab zu öffnen.",
+    "es": "## Qué puedes hacer\n\nAbre una pestaña de Safari o cierra la actual desde un dial con dos opciones.\n\n## Primeros pasos\n\n1. Aplica **Pestañas de Safari** a Safari y pon una ventana de Safari en primer plano.\n2. Gira dos dedos en el trackpad, resalta **Nueva pestaña** y levanta los dedos para abrir una pestaña."
+  },
+  "formatVersion": 17,
+  "apiVersion": 17,
+  "minimumHostVersion": "27.4.0",
+  "id": "app.spira.safari",
+  "version": "1.0.6",
+  "author": "Spira",
+  "license": "MIT",
+  "title": {
+    "en": "Safari Tabs",
+    "zh-Hant": "Safari 分頁",
+    "zh-Hans": "Safari 标签页",
+    "ja": "Safari のタブ",
+    "fr": "Onglets Safari",
+    "it": "Schede Safari",
+    "de": "Safari-Tabs",
+    "es": "Pestañas de Safari"
+  },
+  "summary": {
+    "en": "Create and close tabs in Safari.",
+    "zh-Hant": "在 Safari 新增及關閉分頁。",
+    "zh-Hans": "在 Safari 中新建和关闭标签页。",
+    "ja": "Safari でタブを作成、閉じます。",
+    "fr": "Créez et fermez des onglets dans Safari.",
+    "it": "Crea e chiudi schede in Safari.",
+    "de": "Tabs in Safari öffnen und schließen.",
+    "es": "Crea y cierra pestañas en Safari."
+  },
+  "scope": {
+    "kind": "applications",
+    "bundleIdentifiers": [
+      "com.apple.Safari"
+    ]
+  },
+  "operations": [
+    {
+      "id": "safari.newTab",
+      "name": "New Tab",
+      "title": {
+        "en": "New Tab",
+        "zh-Hant": "新增分頁",
+        "zh-Hans": "新建标签页",
+        "ja": "新しいタブ",
+        "fr": "Nouvel onglet",
+        "it": "Nuova Scheda",
+        "de": "Neuer Tab",
+        "es": "Nueva pestaña"
+      },
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 17,
+          "modifiers": [
+            "command"
+          ],
+          "display": "⌘T"
+        }
+      },
+      "isEnabled": true,
+      "icon": "plus.square.on.square"
+    },
+    {
+      "id": "safari.closeTab",
+      "name": "Close Tab",
+      "title": {
+        "en": "Close Tab",
+        "zh-Hant": "關閉分頁",
+        "zh-Hans": "关闭标签页",
+        "ja": "タブを閉じる",
+        "fr": "Fermer l'onglet",
+        "it": "Chiudi scheda",
+        "de": "Tab schließen",
+        "es": "Cerrar Pestaña"
+      },
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 13,
+          "modifiers": [
+            "command"
+          ],
+          "display": "⌘W"
+        }
+      },
+      "isEnabled": true,
+      "icon": "xmark.square"
+    }
+  ],
+  "gestures": [
+    "gestures/safari.tabs.json"
+  ],
+  "icon": "safari"
+}

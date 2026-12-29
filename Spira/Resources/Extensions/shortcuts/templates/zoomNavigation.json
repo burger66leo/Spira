@@ -1,0 +1,38 @@
+{
+  "id": "zoomNavigation",
+  "title": {
+    "en": "Zoom",
+    "zh-Hans": "缩放",
+    "zh-Hant": "縮放",
+    "ja": "ズーム",
+    "fr": "Zoom",
+    "it": "Zoom",
+    "de": "Zoomen",
+    "es": "Zoom"
+  },
+  "summary": {
+    "en": "Release left to send ⌘− for zoom out, right to send ⌘⇧= for zoom in. Defaults use US key positions. The foreground app determines the effect; adjust shortcuts for your app.",
+    "zh-Hant": "向左滑動並放開送出 ⌘−（縮小），向右送出 ⌘⇧=（放大）。預設使用美式鍵盤鍵位。效果取決於前景 App，請依 App 調整快捷鍵。",
+    "zh-Hans": "向左滑动并松开发送 ⌘−（缩小），向右发送 ⌘⇧=（放大）。默认使用美式键盘键位。效果取决于前台 App，请按 App 调整快捷键。",
+    "ja": "左にスワイプして離すと縮小用の ⌘−、右なら拡大用の ⌘⇧= を送信します。初期値は米国式のキー位置です。動作は最前面のアプリによって異なります。アプリに合わせてショートカットを変更してください。",
+    "fr": "Relâchez à gauche pour envoyer ⌘− (réduire), à droite pour ⌘⇧= (agrandir). Les touches par défaut suivent le clavier US. L’effet dépend de l’app au premier plan ; adaptez les raccourcis à votre app.",
+    "it": "Rilascia a sinistra per inviare ⌘− (riduci), a destra per ⌘⇧= (ingrandisci). I tasti predefiniti seguono il layout US. L’effetto dipende dall’app in primo piano; adatta le scorciatoie alla tua app.",
+    "de": "Links loslassen sendet ⌘− (verkleinern), rechts loslassen ⌘⇧= (vergrößern). Die Vorgaben verwenden US-Tastenpositionen. Die Wirkung hängt von der App im Vordergrund ab; passe die Kurzbefehle an deine App an.",
+    "es": "Suelta a la izquierda para enviar ⌘− (alejar), a la derecha para ⌘⇧= (acercar). Las teclas predeterminadas siguen el teclado de EE. UU. El efecto depende de la app en primer plano; adapta los atajos a tu app."
+  },
+  "type": "edge",
+  "definition": {
+    "category": "automation",
+    "axis": "horizontal",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "shortcut.zoomOut",
+          "positiveActionID": "shortcut.zoomIn"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

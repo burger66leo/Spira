@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "accountID": "00000000000000000000000000000000",
+  "bucket": "spira-update-test",
+  "profile": "spira-r2-test",
+  "publicBaseURL": "https://updates-test.prizm.com.tw",
+  "zoneID": "00000000000000000000000000000000"
+}

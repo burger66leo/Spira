@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "version": "0.1.0",
+  "build": 2,
+  "notes": {
+    "en": "notes.en.html",
+    "zh-Hans": "notes.zh-Hans.html",
+    "zh-Hant": "notes.zh-Hant.html"
+  }
+}

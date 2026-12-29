@@ -1,0 +1,26 @@
+{
+  "formatVersion": 16,
+  "id": "org.example.gesture-tuning",
+  "version": "1.0.2",
+  "apiVersion": 16,
+  "minimumHostVersion": "27.3.0",
+  "author": "Spira Examples",
+  "license": "MIT",
+  "title": {
+    "en": "Gesture Tuning"
+  },
+  "operations": [
+    {
+      "id": "volume",
+      "name": "Volume",
+      "isEnabled": true,
+      "configuration": {
+        "type": "volume"
+      },
+      "icon": "speaker.wave.2"
+    }
+  ],
+  "gestures": [
+    "templates/volume.json"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "spira-companion",
+  "title": "Spira Companion",
+  "description": "Read and manage Spira profile enablement through the running app.",
+  "icon": "extension-icon.png",
+  "author": "spira",
+  "license": "MIT",
+  "platforms": [
+    "macOS"
+  ],
+  "commands": [
+    {
+      "name": "manage-profiles",
+      "title": "Manage Spira Profiles",
+      "description": "View connection status and toggle profile or dial enablement",
+      "mode": "view"
+    }
+  ],
+  "preferences": [
+    {
+      "name": "cliPath",
+      "type": "textfield",
+      "required": true,
+      "title": "Spira CLI Path",
+      "description": "Absolute path to the built spira executable. Build it from the Spira checkout before use.",
+      "placeholder": "/absolute/path/to/Spira/Packages/SpiraExtensionKit/.build/debug/spira"
+    }
+  ],
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "lint": "eslint src tests && prettier --check src tests",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test --test-reporter=tap tests/*.test.ts",
+    "format": "prettier --write src tests",
+    "lint:metadata": "ray lint"
+  },
+  "dependencies": {
+    "@raycast/api": "2.6.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "2.2.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,3232 @@
+{
+  "schemaVersion": 1,
+  "id": "spira",
+  "platforms": [
+    "macos"
+  ],
+  "entrypoint": "./dev",
+  "toolLock": "devkit-lock.json",
+  "storageDescriptor": "spira-devkit.json",
+  "hostProfile": "default",
+  "operations": {
+    "build.mac": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "build.mac",
+        "--kind",
+        "compile",
+        "--layer",
+        "compile",
+        "--platform",
+        "macos",
+        "--",
+        "bash",
+        "Tools/Development/build_mac.sh"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "dev",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Extensions/spira",
+        "Tools/Extensions/validate_bundled.sh",
+        "Tools/Extensions/sync_action_schema.py",
+        "Schemas/*.json",
+        "Tools/Development/core_boundary.py",
+        "Tools/Development/check_results.py",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/build_mac.py",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json",
+        "Tools/Development/compiler_runtime.py",
+        "Tools/Development/session_runtime.py"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    },
+    "check.test-sdk": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-sdk",
+        "--kind",
+        "test",
+        "--layer",
+        "mixed",
+        "--platform",
+        "macos",
+        "--",
+        "bash",
+        "Tools/Development/test_sdk.sh"
+      ],
+      "effect": "build",
+      "inputs": [
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "Spira/Resources/Extensions/**/*.json",
+        "Schemas/*.json",
+        "Extensions/Examples/foundational-actions/**/*.json",
+        "Tools/Development/check_results.py",
+        "Tools/Development/governance_controls.py",
+        "devkit-project.json",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json"
+      ],
+      "storageProfile": "sdk",
+      "toolchain": "apple"
+    },
+    "check.test-storage": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-storage",
+        "--kind",
+        "test",
+        "--layer",
+        "mixed",
+        "--platform",
+        "host",
+        "--",
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "Tools/Development",
+        "-p",
+        "test_adoption.py"
+      ],
+      "effect": "read",
+      "inputs": [
+        "Tools/Development/*",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Tools/Development/check_results.py",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json"
+      ]
+    },
+    "check.localization": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.localization",
+        "--kind",
+        "static",
+        "--layer",
+        "contract",
+        "--platform",
+        "host",
+        "--",
+        "zsh",
+        "Tools/Localization/extract_and_check.sh"
+      ],
+      "effect": "read",
+      "inputs": [
+        "Spira/Localization/*.swift",
+        "Spira/Resources/Localization/*",
+        "Tools/Localization/*",
+        "Tools/Development/check_results.py",
+        "Spira/Domain/Support/AppLanguageMode.swift",
+        "Spira/Resources/Extensions/**/*.json",
+        "Spira.xcodeproj/project.pbxproj",
+        "Tools/Development/governance_controls.py",
+        "devkit-project.json",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json"
+      ]
+    },
+    "check.docs": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.docs",
+        "--kind",
+        "static",
+        "--layer",
+        "static",
+        "--platform",
+        "host",
+        "--",
+        "python3",
+        "Tools/Documentation/check_links.py"
+      ],
+      "effect": "read",
+      "inputs": [
+        "docs/**/*.md",
+        "docs/media/*",
+        ".github/**/*",
+        "*.md",
+        "README.md",
+        "Tools/Documentation/*.py",
+        "Tools/Development/check_results.py",
+        "AGENTS.md",
+        "Tools/**/*.md",
+        "Assets/**/*.md",
+        ".agents/skills/**/*.md",
+        "devkit-project.json",
+        "dev",
+        "Tools/Development/validation.py",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json"
+      ]
+    },
+    "check.test-release-tools": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-release-tools",
+        "--kind",
+        "test",
+        "--layer",
+        "mixed",
+        "--platform",
+        "host",
+        "--",
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "Tools/Release/tests",
+        "-v"
+      ],
+      "effect": "read",
+      "inputs": [
+        "Tools/Release/**/*",
+        "release/distribution/**/*",
+        "project.yml",
+        "Tools/Development/check_results.py",
+        "Tools/Development/governance_controls.py",
+        "devkit-project.json",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json"
+      ]
+    },
+    "check.diagnostic-release-isolation": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.diagnostic-release-isolation",
+        "--kind",
+        "diagnostic",
+        "--layer",
+        "mixed",
+        "--platform",
+        "macos",
+        "--",
+        "bash",
+        "Tools/Development/check_release_isolation.sh"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "dev",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Extensions/spira",
+        "Tools/Extensions/validate_bundled.sh",
+        "Tools/Extensions/sync_action_schema.py",
+        "Schemas/*.json",
+        "Tools/Development/ReleaseEnvironmentProbe.swift",
+        "Tools/Release/free_client.py",
+        "Tools/Release/model.py",
+        "Packages/SpiraExtensionKit/LICENSE",
+        "Tools/Development/check_results.py",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json",
+        "Tools/Development/compiler_runtime.py",
+        "Tools/Development/session_runtime.py"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    },
+    "check.diagnostic-profile-store": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.diagnostic-profile-store",
+        "--kind",
+        "diagnostic",
+        "--layer",
+        "mixed",
+        "--platform",
+        "macos",
+        "--",
+        "bash",
+        "Tools/Development/test_profile_store.sh"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "dev",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Extensions/spira",
+        "Tools/Extensions/validate_bundled.sh",
+        "Tools/Extensions/sync_action_schema.py",
+        "Schemas/*.json",
+        "SpiraTests/**/*",
+        "Tools/Development/check_results.py",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json",
+        "Tools/Development/compiler_runtime.py",
+        "Tools/Development/session_runtime.py"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    },
+    "check.diagnostic-settings-helper": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.diagnostic-settings-helper",
+        "--kind",
+        "diagnostic",
+        "--layer",
+        "mixed",
+        "--platform",
+        "macos",
+        "--",
+        "bash",
+        "Tools/Development/check_settings_helper.sh"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "dev",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Extensions/spira",
+        "Tools/Extensions/validate_bundled.sh",
+        "Tools/Extensions/sync_action_schema.py",
+        "Schemas/*.json",
+        "Tools/SettingsIsolation/**/*",
+        "Tools/Development/check_results.py",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json",
+        "Tools/Development/compiler_runtime.py",
+        "Tools/Development/session_runtime.py"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    },
+    "check.test-settings-service": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-settings-service",
+        "--kind",
+        "test",
+        "--layer",
+        "mixed",
+        "--platform",
+        "macos",
+        "--native-results",
+        "--",
+        "bash",
+        "Tools/Development/test_settings_service.sh"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "dev",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Extensions/spira",
+        "Tools/Extensions/validate_bundled.sh",
+        "Tools/Extensions/sync_action_schema.py",
+        "Schemas/*.json",
+        "SpiraTests/**/*",
+        "Tools/Development/core_boundary.py",
+        "Tools/Development/native_tests.py",
+        "Tools/Development/check_results.py",
+        "Tools/Development/native_worker.py",
+        "Tools/Development/governance.py",
+        "Packages/SpiraExtensionKit/Tests/SpiraExtensionKitTests/**/*",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/Development/session_runtime.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json",
+        "Tools/Development/compiler_runtime.py"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    },
+    "check.test-windows": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-windows",
+        "--kind",
+        "test",
+        "--layer",
+        "mixed",
+        "--platform",
+        "macos",
+        "--native-results",
+        "--",
+        "bash",
+        "Tools/Development/test_windows.sh"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "dev",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Extensions/spira",
+        "Tools/Extensions/validate_bundled.sh",
+        "Tools/Extensions/sync_action_schema.py",
+        "Schemas/*.json",
+        "SpiraTests/**/*",
+        "Tools/WindowProbe/*.swift",
+        "Tools/Development/core_boundary.py",
+        "Tools/Development/native_tests.py",
+        "Tools/Development/check_results.py",
+        "Tools/Development/native_worker.py",
+        "Tools/Development/governance.py",
+        "Packages/SpiraExtensionKit/Tests/SpiraExtensionKitTests/**/*",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/Development/session_runtime.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json",
+        "Tools/Development/compiler_runtime.py"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    },
+    "check.diagnostic-window-ax": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.diagnostic-window-ax",
+        "--kind",
+        "diagnostic",
+        "--layer",
+        "mixed",
+        "--platform",
+        "macos",
+        "--",
+        "bash",
+        "Tools/Development/test_window_probe.sh"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "dev",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Extensions/spira",
+        "Tools/Extensions/validate_bundled.sh",
+        "Tools/Extensions/sync_action_schema.py",
+        "Schemas/*.json",
+        "SpiraTests/**/*",
+        "Tools/WindowProbe/*.swift",
+        "Tools/Development/check_results.py",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json",
+        "Tools/Development/compiler_runtime.py",
+        "Tools/Development/session_runtime.py"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    },
+    "check.core-boundary": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.core-boundary",
+        "--kind",
+        "compile",
+        "--layer",
+        "contract",
+        "--platform",
+        "macos",
+        "--",
+        "bash",
+        "Tools/Development/check_core.sh"
+      ],
+      "effect": "build",
+      "inputs": [
+        "Spira/Domain/**/*.swift",
+        "Spira/Gesture/**/*.swift",
+        "Spira/Interaction/**/*.swift",
+        "Spira/Actions/**/*.swift",
+        "Packages/SpiraExtensionKit/Sources/SpiraExtensionKit/*.swift",
+        "Tools/Development/check_core.sh",
+        "Tools/Development/core_boundary.py",
+        "Tools/Development/check_results.py",
+        "Tools/Development/governance_controls.py",
+        "devkit-project.json",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json"
+      ],
+      "storageProfile": "sdk",
+      "toolchain": "apple"
+    },
+    "check.test-native": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-native",
+        "--kind",
+        "test",
+        "--layer",
+        "mixed",
+        "--platform",
+        "macos",
+        "--native-results",
+        "--",
+        "bash",
+        "Tools/Development/test_native.sh"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "dev",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Extensions/spira",
+        "Tools/Extensions/validate_bundled.sh",
+        "Tools/Extensions/sync_action_schema.py",
+        "Schemas/*.json",
+        "SpiraTests/**/*",
+        "Tools/Development/check_results.py",
+        "Tools/Development/native_tests.py",
+        "Packages/SpiraExtensionKit/Tests/SpiraExtensionKitTests/**/*",
+        "Tools/Development/native_worker.py",
+        "Tools/Development/governance.py",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/Development/session_runtime.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json",
+        "Tools/Development/compiler_runtime.py"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    },
+    "check.edit": {
+      "argv": [
+        "python3",
+        "Tools/Development/validation.py",
+        "run",
+        "--intent",
+        "edit"
+      ],
+      "effect": "read",
+      "inputs": [
+        "Tools/**/*",
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "SpiraTests/**/*",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Schemas/*",
+        "Extensions/**/*",
+        "Assets/**/*",
+        "docs/**/*",
+        ".github/**/*",
+        "release/**/*",
+        "*.md",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "dev",
+        "devkit-project.json",
+        "devkit-lock.json",
+        "spira-devkit.json",
+        ".agents/**/*",
+        ".gitignore",
+        ".gitattributes",
+        "Tools/Development/check_results.py"
+      ]
+    },
+    "check.handoff": {
+      "argv": [
+        "python3",
+        "Tools/Development/validation.py",
+        "run",
+        "--intent",
+        "handoff"
+      ],
+      "effect": "build",
+      "inputs": [
+        "Tools/**/*",
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "SpiraTests/**/*",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Schemas/*",
+        "Extensions/**/*",
+        "Assets/**/*",
+        "docs/**/*",
+        ".github/**/*",
+        "release/**/*",
+        "*.md",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "dev",
+        "devkit-project.json",
+        "devkit-lock.json",
+        "spira-devkit.json",
+        ".agents/**/*",
+        ".gitignore",
+        ".gitattributes",
+        "Tools/Development/check_results.py"
+      ],
+      "toolchain": "apple"
+    },
+    "check.qualify": {
+      "argv": [
+        "python3",
+        "Tools/Development/validation.py",
+        "run",
+        "--intent",
+        "qualify"
+      ],
+      "effect": "build",
+      "inputs": [
+        "Tools/**/*",
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "SpiraTests/**/*",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Schemas/*",
+        "Extensions/**/*",
+        "Assets/**/*",
+        "docs/**/*",
+        ".github/**/*",
+        "release/**/*",
+        "*.md",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "dev",
+        "devkit-project.json",
+        "devkit-lock.json",
+        "spira-devkit.json",
+        ".agents/**/*",
+        ".gitignore",
+        ".gitattributes",
+        "Tools/Development/check_results.py"
+      ],
+      "toolchain": "apple"
+    },
+    "check.release": {
+      "argv": [
+        "python3",
+        "Tools/Development/validation.py",
+        "run",
+        "--intent",
+        "release"
+      ],
+      "effect": "build",
+      "inputs": [
+        "Tools/**/*",
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "SpiraTests/**/*",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Schemas/*",
+        "Extensions/**/*",
+        "Assets/**/*",
+        "docs/**/*",
+        ".github/**/*",
+        "release/**/*",
+        "*.md",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "dev",
+        "devkit-project.json",
+        "devkit-lock.json",
+        "spira-devkit.json",
+        ".agents/**/*",
+        ".gitignore",
+        ".gitattributes",
+        "Tools/Development/check_results.py"
+      ],
+      "toolchain": "apple"
+    },
+    "check.test-native-contracts": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-native-contracts",
+        "--kind",
+        "test",
+        "--layer",
+        "contracts",
+        "--platform",
+        "macos",
+        "--native-results",
+        "--",
+        "python3",
+        "Tools/Development/native_tests.py",
+        "--layer",
+        "Contracts"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "dev",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Extensions/spira",
+        "Tools/Extensions/validate_bundled.sh",
+        "Tools/Extensions/sync_action_schema.py",
+        "Schemas/*.json",
+        "SpiraTests/**/*",
+        "Tools/Development/native_tests.py",
+        "Tools/Development/check_results.py",
+        "Packages/SpiraExtensionKit/Tests/SpiraExtensionKitTests/**/*",
+        "Tools/Development/native_worker.py",
+        "Tools/Development/governance.py",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/Development/session_runtime.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json",
+        "Tools/Development/compiler_runtime.py"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    },
+    "check.test-native-core": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-native-core",
+        "--kind",
+        "test",
+        "--layer",
+        "core",
+        "--platform",
+        "macos",
+        "--native-results",
+        "--",
+        "python3",
+        "Tools/Development/native_tests.py",
+        "--layer",
+        "Core"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "dev",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Extensions/spira",
+        "Tools/Extensions/validate_bundled.sh",
+        "Tools/Extensions/sync_action_schema.py",
+        "Schemas/*.json",
+        "SpiraTests/**/*",
+        "Tools/Development/native_tests.py",
+        "Tools/Development/check_results.py",
+        "Tools/Development/native_worker.py",
+        "Tools/Development/governance.py",
+        "Packages/SpiraExtensionKit/Tests/SpiraExtensionKitTests/**/*",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/Development/session_runtime.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json",
+        "Tools/Development/compiler_runtime.py"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    },
+    "check.test-native-features": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-native-features",
+        "--kind",
+        "test",
+        "--layer",
+        "features",
+        "--platform",
+        "macos",
+        "--native-results",
+        "--",
+        "python3",
+        "Tools/Development/native_tests.py",
+        "--layer",
+        "Features"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "dev",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Extensions/spira",
+        "Tools/Extensions/validate_bundled.sh",
+        "Tools/Extensions/sync_action_schema.py",
+        "Schemas/*.json",
+        "SpiraTests/**/*",
+        "Tools/Development/native_tests.py",
+        "Tools/Development/check_results.py",
+        "Tools/Development/native_worker.py",
+        "Tools/Development/governance.py",
+        "Packages/SpiraExtensionKit/Tests/SpiraExtensionKitTests/**/*",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/Development/session_runtime.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json",
+        "Tools/Development/compiler_runtime.py"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    },
+    "check.test-native-integration": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-native-integration",
+        "--kind",
+        "test",
+        "--layer",
+        "integration",
+        "--platform",
+        "macos",
+        "--native-results",
+        "--",
+        "python3",
+        "Tools/Development/native_tests.py",
+        "--layer",
+        "Integration"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "dev",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Extensions/spira",
+        "Tools/Extensions/validate_bundled.sh",
+        "Tools/Extensions/sync_action_schema.py",
+        "Schemas/*.json",
+        "SpiraTests/**/*",
+        "Tools/Development/native_tests.py",
+        "Tools/Development/check_results.py",
+        "Tools/Development/native_worker.py",
+        "Tools/Development/governance.py",
+        "Packages/SpiraExtensionKit/Tests/SpiraExtensionKitTests/**/*",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/Development/session_runtime.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json",
+        "Tools/Development/compiler_runtime.py"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    },
+    "check.test-native-presentation": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-native-presentation",
+        "--kind",
+        "test",
+        "--layer",
+        "presentation",
+        "--platform",
+        "macos",
+        "--native-results",
+        "--",
+        "python3",
+        "Tools/Development/native_tests.py",
+        "--layer",
+        "Presentation"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "dev",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Extensions/spira",
+        "Tools/Extensions/validate_bundled.sh",
+        "Tools/Extensions/sync_action_schema.py",
+        "Schemas/*.json",
+        "SpiraTests/**/*",
+        "Tools/Development/native_tests.py",
+        "Tools/Development/check_results.py",
+        "Tools/Development/native_worker.py",
+        "Tools/Development/governance.py",
+        "Packages/SpiraExtensionKit/Tests/SpiraExtensionKitTests/**/*",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/Development/session_runtime.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json",
+        "Tools/Development/compiler_runtime.py"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    },
+    "build.raycast": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "build.raycast",
+        "--kind",
+        "compile",
+        "--layer",
+        "compile",
+        "--platform",
+        "host",
+        "--",
+        "npm",
+        "--prefix",
+        "Extensions/RaycastCompanion",
+        "run",
+        "build"
+      ],
+      "effect": "build",
+      "inputs": [
+        "Extensions/RaycastCompanion/src/**/*",
+        "Extensions/RaycastCompanion/tests/**/*",
+        "Extensions/RaycastCompanion/assets/**/*",
+        "Extensions/RaycastCompanion/package.json",
+        "Extensions/RaycastCompanion/package-lock.json",
+        "Extensions/RaycastCompanion/tsconfig.json",
+        "Extensions/RaycastCompanion/eslint.config.js",
+        "Tools/Development/check_results.py",
+        "Tools/Development/governance_controls.py",
+        "devkit-project.json",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json"
+      ]
+    },
+    "check.raycast-types": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.raycast-types",
+        "--kind",
+        "static",
+        "--layer",
+        "static",
+        "--platform",
+        "host",
+        "--",
+        "npm",
+        "--prefix",
+        "Extensions/RaycastCompanion",
+        "run",
+        "typecheck"
+      ],
+      "effect": "read",
+      "inputs": [
+        "Extensions/RaycastCompanion/src/**/*",
+        "Extensions/RaycastCompanion/tests/**/*",
+        "Extensions/RaycastCompanion/assets/**/*",
+        "Extensions/RaycastCompanion/package.json",
+        "Extensions/RaycastCompanion/package-lock.json",
+        "Extensions/RaycastCompanion/tsconfig.json",
+        "Extensions/RaycastCompanion/eslint.config.js",
+        "Tools/Development/check_results.py",
+        "Tools/Development/governance_controls.py",
+        "devkit-project.json",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json"
+      ]
+    },
+    "check.raycast-lint": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.raycast-lint",
+        "--kind",
+        "static",
+        "--layer",
+        "static",
+        "--platform",
+        "host",
+        "--",
+        "npm",
+        "--prefix",
+        "Extensions/RaycastCompanion",
+        "run",
+        "lint"
+      ],
+      "effect": "read",
+      "inputs": [
+        "Extensions/RaycastCompanion/src/**/*",
+        "Extensions/RaycastCompanion/tests/**/*",
+        "Extensions/RaycastCompanion/assets/**/*",
+        "Extensions/RaycastCompanion/package.json",
+        "Extensions/RaycastCompanion/package-lock.json",
+        "Extensions/RaycastCompanion/tsconfig.json",
+        "Extensions/RaycastCompanion/eslint.config.js",
+        "Tools/Development/check_results.py",
+        "Tools/Development/governance_controls.py",
+        "devkit-project.json",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json"
+      ]
+    },
+    "check.test-raycast": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-raycast",
+        "--kind",
+        "test",
+        "--layer",
+        "integration",
+        "--platform",
+        "host",
+        "--",
+        "npm",
+        "--prefix",
+        "Extensions/RaycastCompanion",
+        "run",
+        "test"
+      ],
+      "effect": "read",
+      "inputs": [
+        "Extensions/RaycastCompanion/src/**/*",
+        "Extensions/RaycastCompanion/tests/**/*",
+        "Extensions/RaycastCompanion/assets/**/*",
+        "Extensions/RaycastCompanion/package.json",
+        "Extensions/RaycastCompanion/package-lock.json",
+        "Extensions/RaycastCompanion/tsconfig.json",
+        "Extensions/RaycastCompanion/eslint.config.js",
+        "Tools/Development/check_results.py",
+        "Tools/Development/governance_controls.py",
+        "devkit-project.json",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json"
+      ]
+    },
+    "check.governance": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.governance",
+        "--kind",
+        "static",
+        "--layer",
+        "contract",
+        "--platform",
+        "host",
+        "--",
+        "python3",
+        "Tools/Development/governance.py"
+      ],
+      "effect": "read",
+      "inputs": [
+        "SpiraTests/**/*",
+        "Packages/*/Tests/**/*",
+        "Tools/**/*.py",
+        "Extensions/*/tests/**/*",
+        "devkit-project.json",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json"
+      ]
+    },
+    "check.boundaries": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.boundaries",
+        "--kind",
+        "static",
+        "--layer",
+        "contract",
+        "--platform",
+        "host",
+        "--",
+        "python3",
+        "Tools/Development/boundaries.py"
+      ],
+      "effect": "read",
+      "inputs": [
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira/Domain/**/*",
+        "Spira/Gesture/**/*",
+        "Spira/Interaction/**/*",
+        "Tools/Development/boundaries.py",
+        "Tools/Development/core_boundary.py",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Development/governance_controls.py",
+        "devkit-project.json",
+        "SpiraTests/**/*",
+        "Tools/Development/governance.py",
+        "Spira/UI/Settings/State/ActionEditingSession.swift",
+        "Spira/UI/Settings/State/SettingsSubmissionLifecycle.swift",
+        "Spira/Domain/Actions/SpiraAction.swift",
+        "Spira/Domain/Actions/GestureActionSlot.swift",
+        "Spira/Domain/Actions/Windows/WindowGeometry.swift",
+        "Spira/Domain/Support/NativeWireValidation.swift",
+        "Spira/Domain/Support/BuiltInName.swift",
+        "Spira/Domain/Support/RingAppearanceValue.swift",
+        "Spira/Domain/Gestures/DialSelection.swift",
+        "Spira/Domain/Gestures/RotationSettings.swift",
+        "Spira/UI/Layout/SpiraWorkspaceMetrics.swift",
+        "Spira/UI/Layout/SpiraPageSwipeSequence.swift",
+        "Spira/UI/Feedback/Windows/WindowDestinationMotion.swift",
+        "Spira/UI/Feedback/Dial/BubbleLayout.swift",
+        "Spira/UI/Feedback/Dial/DialFeedbackLayout.swift",
+        "Spira/UI/Feedback/Layout/FeedbackComponentLayout.swift",
+        "Spira/UI/Settings/Trackpad/Motion/TrackpadExpansionState.swift",
+        "Spira/UI/Settings/Trackpad/Motion/TrackpadMotionState.swift",
+        "Spira/UI/Settings/Trackpad/Motion/TrackpadPresentationTuning.swift",
+        "Spira/UI/Settings/Trackpad/Geometry/TrackpadCanvasLayout.swift",
+        "Spira/UI/Settings/Trackpad/Geometry/TrackpadSurfaceCalibration.swift",
+        "Spira/Actions/ContinuousActionSession.swift",
+        "Spira/Actions/ShuttleActionSession.swift",
+        "Spira/Actions/ExecutionPolicy.swift",
+        "Spira/UI/Settings/State/RaycastEditorDraft.swift",
+        "Spira/UI/Settings/State/ShortcutRecordingState.swift",
+        "Spira/Domain/Startup/TouchInputReadiness.swift",
+        "Spira/Domain/Support/SpiraInstancePolicy.swift",
+        "Spira/Domain/Input/ThreeFingerDragRelease.swift",
+        "Spira/Domain/Startup/RuntimeLaunchPolicy.swift",
+        "Spira/UI/Feedback/Backdrop/FeedbackBackdropStyle.swift",
+        "Spira/UI/Feedback/Presentation/FeedbackPresentationPlan.swift",
+        "Spira/UI/Feedback/Presentation/FeedbackSampling.swift",
+        "Spira/UI/Feedback/Layout/FeedbackCanvasLayout.swift",
+        "Spira/UI/Feedback/Layout/FeedbackContentLayout.swift",
+        "Spira/UI/Feedback/Layout/FeedbackWindowPlacement.swift",
+        "Spira/Configuration/Preferences/AppPreference.swift",
+        "Spira/Domain/Support/AppAppearanceMode.swift",
+        "Spira/Domain/Support/AppLanguageMode.swift",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json"
+      ]
+    },
+    "check.test-native-logic": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-native-logic",
+        "--kind",
+        "test",
+        "--layer",
+        "mixed",
+        "--platform",
+        "macos",
+        "--native-results",
+        "--",
+        "python3",
+        "Tools/Development/native_tests.py",
+        "--logical"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "dev",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Extensions/spira",
+        "Tools/Extensions/validate_bundled.sh",
+        "Tools/Extensions/sync_action_schema.py",
+        "Schemas/*.json",
+        "SpiraTests/**/*",
+        "Tools/Development/native_tests.py",
+        "Tools/Development/check_results.py",
+        "Packages/SpiraExtensionKit/Tests/SpiraExtensionKitTests/**/*",
+        "Tools/Development/native_worker.py",
+        "Tools/Development/governance.py",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/Development/session_runtime.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json",
+        "Tools/Development/compiler_runtime.py"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    },
+    "check.governance-trends": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.governance-trends",
+        "--kind",
+        "static",
+        "--layer",
+        "static",
+        "--platform",
+        "host",
+        "--",
+        "python3",
+        "Tools/Development/governance_trends.py"
+      ],
+      "effect": "read",
+      "inputs": [
+        "Tools/Development/*.py",
+        "devkit-project.json",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-qa-lock.json",
+        "devkit-lifecycle-lock.json"
+      ]
+    },
+    "check.test-native-logic-fresh": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-native-logic-fresh",
+        "--kind",
+        "test",
+        "--layer",
+        "mixed",
+        "--platform",
+        "macos",
+        "--native-results",
+        "--",
+        "python3",
+        "Tools/Development/native_tests.py",
+        "--logical",
+        "--fresh-products"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "project.yml",
+        "Spira.xcodeproj/project.pbxproj",
+        "Spira.xcodeproj/xcshareddata/**/*",
+        "Tools/Development/*.sh",
+        "Tools/Development/runtime.py",
+        "dev",
+        "devkit-project.json",
+        "spira-devkit.json",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "Packages/SpiraExtensionKit/Tests/**/*",
+        "Packages/SpiraExtensionKit/Package.swift",
+        "Tools/Extensions/spira",
+        "Tools/Extensions/validate_bundled.sh",
+        "Tools/Extensions/sync_action_schema.py",
+        "Schemas/*.json",
+        "SpiraTests/**/*",
+        "Tools/Development/native_tests.py",
+        "Tools/Development/check_results.py",
+        "Packages/SpiraExtensionKit/Tests/SpiraExtensionKitTests/**/*",
+        "Tools/Development/native_worker.py",
+        "Tools/Development/governance.py",
+        "Tools/Development/governance_controls.py",
+        "Tools/Development/native_results.py",
+        "Tools/Development/session_runtime.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json",
+        "Tools/Development/compiler_runtime.py"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    },
+    "check.test-sdk-public": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-sdk-public",
+        "--kind",
+        "test",
+        "--layer",
+        "contract",
+        "--platform",
+        "macos",
+        "--",
+        "python3",
+        "Tools/Extensions/verify_public_sdk.py"
+      ],
+      "effect": "build",
+      "inputs": [
+        "Packages/SpiraExtensionKit/**/*",
+        "Tools/Extensions/**/*",
+        "Schemas/*.json",
+        "Tools/Development/check_results.py",
+        "Tools/Development/native_results.py",
+        "Tools/UIVisual/run.py",
+        "ui-visual-lock.json",
+        "Tools/Development/lifecycle_runtime.py",
+        "devkit-lifecycle-lock.json"
+      ],
+      "storageProfile": "sdk",
+      "toolchain": "apple"
+    },
+    "check.test-cli-bundled": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.test-cli-bundled",
+        "--kind",
+        "test",
+        "--layer",
+        "integration",
+        "--platform",
+        "macos",
+        "--",
+        "python3",
+        "Tools/Extensions/check_bundled_cli.py"
+      ],
+      "effect": "read",
+      "inputs": [
+        "Packages/SpiraExtensionKit/Sources/SpiraCLI/**/*",
+        "Tools/Extensions/check_bundled_cli.py",
+        "Tools/Development/embed_author_cli.sh",
+        "project.yml",
+        "Schemas/*.json",
+        "Tools/Development/check_results.py"
+      ],
+      "toolchain": "apple"
+    },
+    "check.diagnostic-latency": {
+      "argv": [
+        "python3",
+        "Tools/Development/check_results.py",
+        "--operation",
+        "check.diagnostic-latency",
+        "--kind",
+        "diagnostic",
+        "--layer",
+        "mixed",
+        "--platform",
+        "macos",
+        "--",
+        "python3",
+        "Tools/Latency/run.py"
+      ],
+      "effect": "build",
+      "inputs": [
+        "LICENSE",
+        "NOTICES.md",
+        "Spira/**/*",
+        "Tools/Latency/*",
+        "devkit-project.json",
+        "Tools/Development/core_boundary.py",
+        "Packages/SpiraExtensionKit/Sources/**/*",
+        "dev",
+        "devkit-lock.json",
+        "spira-devkit.json",
+        "Tools/Extensions/spira",
+        "Tools/Development/runtime.py",
+        "Tools/Development/compiler_runtime.py",
+        "Tools/Development/session_runtime.py",
+        "Tools/Development/lifecycle_runtime.py",
+        "Tools/SettingsPreview/validate_architecture.py",
+        "ui-visual-lock.json",
+        "devkit-lifecycle-lock.json"
+      ],
+      "storageProfile": "mac",
+      "toolchain": "apple"
+    }
+  },
+  "aliases": {
+    "build.default": "build.mac"
+  },
+  "validation": {
+    "intentOrder": [
+      "edit",
+      "handoff",
+      "qualify",
+      "release"
+    ],
+    "nodes": {
+      "source.syntax": {
+        "intent": "edit",
+        "layer": "static",
+        "kind": "static",
+        "platform": "host"
+      },
+      "docs.links": {
+        "intent": "edit",
+        "layer": "static",
+        "argv": [
+          "./dev",
+          "check",
+          "docs"
+        ],
+        "kind": "static",
+        "platform": "host"
+      },
+      "localization.contract": {
+        "intent": "edit",
+        "layer": "contract",
+        "argv": [
+          "./dev",
+          "check",
+          "localization"
+        ],
+        "kind": "static",
+        "platform": "host"
+      },
+      "canvas.boundary": {
+        "intent": "edit",
+        "layer": "contract",
+        "argv": [
+          "python3",
+          "Tools/SettingsPreview/validate_architecture.py"
+        ],
+        "kind": "static",
+        "platform": "host"
+      },
+      "validation.fixtures": {
+        "intent": "handoff",
+        "layer": "unit",
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "Tools/Development",
+          "-p",
+          "test_*.py"
+        ],
+        "kind": "test",
+        "platform": "host"
+      },
+      "apple.compile": {
+        "intent": "handoff",
+        "layer": "compile",
+        "argv": [
+          "./dev",
+          "build",
+          "mac"
+        ],
+        "kind": "compile",
+        "platform": "macos"
+      },
+      "sdk.tests": {
+        "intent": "handoff",
+        "layer": "mixed",
+        "argv": [
+          "bash",
+          "Tools/Development/test_sdk.sh",
+          "--io-only"
+        ],
+        "kind": "test",
+        "platform": "macos"
+      },
+      "sdk.public": {
+        "intent": "handoff",
+        "layer": "contract",
+        "argv": [
+          "./dev",
+          "check",
+          "test-sdk-public"
+        ],
+        "kind": "test",
+        "platform": "macos"
+      },
+      "docs.fixtures": {
+        "intent": "handoff",
+        "layer": "unit",
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "Tools/Documentation",
+          "-p",
+          "test_*.py"
+        ],
+        "kind": "test",
+        "platform": "host"
+      },
+      "localization.fixtures": {
+        "intent": "handoff",
+        "layer": "unit",
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "Tools/Localization",
+          "-p",
+          "test_*.py"
+        ],
+        "kind": "test",
+        "platform": "host"
+      },
+      "canvas.fixtures": {
+        "intent": "handoff",
+        "layer": "unit",
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "Tools/SettingsPreview",
+          "-p",
+          "test_*.py"
+        ],
+        "kind": "test",
+        "platform": "host"
+      },
+      "settings-probe.fixtures": {
+        "intent": "handoff",
+        "layer": "unit",
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "Tools/SettingsIsolation",
+          "-p",
+          "test_*.py"
+        ],
+        "kind": "test",
+        "platform": "host"
+      },
+      "cli.fixtures": {
+        "intent": "handoff",
+        "layer": "unit",
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "Tools/Extensions",
+          "-p",
+          "test_*.py"
+        ],
+        "kind": "test",
+        "platform": "host"
+      },
+      "release.fixtures": {
+        "intent": "handoff",
+        "layer": "unit",
+        "argv": [
+          "./dev",
+          "check",
+          "test-release-tools"
+        ],
+        "kind": "test",
+        "platform": "host"
+      },
+      "apple.tests": {
+        "intent": "handoff",
+        "layer": "mixed",
+        "argv": [
+          "./dev",
+          "check",
+          "test-native"
+        ],
+        "kind": "test",
+        "platform": "macos"
+      },
+      "release.isolation": {
+        "intent": "release",
+        "layer": "integration",
+        "argv": [
+          "./dev",
+          "check",
+          "diagnostic-release-isolation"
+        ],
+        "kind": "diagnostic",
+        "platform": "macos"
+      },
+      "raycast.lint": {
+        "intent": "edit",
+        "layer": "static",
+        "kind": "static",
+        "platform": "host",
+        "argv": [
+          "./dev",
+          "check",
+          "raycast-lint"
+        ]
+      },
+      "raycast.compile": {
+        "intent": "handoff",
+        "layer": "compile",
+        "kind": "compile",
+        "platform": "host",
+        "argv": [
+          "./dev",
+          "build",
+          "raycast"
+        ]
+      },
+      "raycast.types": {
+        "intent": "handoff",
+        "layer": "static",
+        "kind": "static",
+        "platform": "host",
+        "argv": [
+          "./dev",
+          "check",
+          "raycast-types"
+        ]
+      },
+      "raycast.tests": {
+        "intent": "handoff",
+        "layer": "integration",
+        "kind": "test",
+        "platform": "host",
+        "argv": [
+          "./dev",
+          "check",
+          "test-raycast"
+        ]
+      },
+      "tests.governance": {
+        "intent": "edit",
+        "layer": "contract",
+        "kind": "static",
+        "platform": "host",
+        "argv": [
+          "./dev",
+          "check",
+          "governance"
+        ]
+      },
+      "tests.boundary": {
+        "intent": "edit",
+        "layer": "contract",
+        "kind": "static",
+        "platform": "host",
+        "argv": [
+          "./dev",
+          "check",
+          "boundaries"
+        ]
+      },
+      "cli.bundled": {
+        "intent": "handoff",
+        "layer": "integration",
+        "argv": [
+          "./dev",
+          "check",
+          "test-cli-bundled"
+        ],
+        "kind": "test",
+        "platform": "macos"
+      },
+      "latency.fixtures": {
+        "intent": "handoff",
+        "layer": "unit",
+        "kind": "test",
+        "platform": "host",
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "Tools/Latency",
+          "-p",
+          "test_*.py"
+        ]
+      }
+    },
+    "routes": [
+      {
+        "paths": [
+          "project.yml",
+          "Spira.xcodeproj/project.pbxproj",
+          "Packages/SpiraExtensionKit/Sources/SpiraCLI/*",
+          "Tools/Development/embed_author_cli.sh",
+          "Tools/Extensions/check_bundled_cli.py"
+        ],
+        "nodes": [
+          "source.syntax",
+          "apple.compile",
+          "cli.bundled"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Core/Isolated/*",
+          "Packages/SpiraExtensionKit/Tests/SpiraExtensionKitTests/*",
+          "SpiraTests/Features/Settings/Isolated/*",
+          "SpiraTests/Presentation/Isolated/*"
+        ],
+        "nodes": [
+          "source.syntax",
+          "tests.governance",
+          "tests.boundary",
+          "apple.tests"
+        ],
+        "terminal": true
+      },
+      {
+        "paths": [
+          "project.yml",
+          "Spira.xcodeproj/project.pbxproj",
+          "SpiraTests/Core/Isolated/*",
+          "Packages/SpiraExtensionKit/Package.swift",
+          "Packages/SpiraExtensionKit/Tests/*",
+          "Tools/Development/boundaries.py",
+          "Tools/Development/core_boundary.py",
+          "Spira/Domain/Support/AppLanguageMode.swift",
+          "Spira/UI/Settings/State/ActionEditingSession.swift",
+          "Spira/UI/Settings/State/SettingsSubmissionLifecycle.swift",
+          "Spira/Domain/Actions/SpiraAction.swift",
+          "Spira/Domain/Actions/GestureActionSlot.swift",
+          "Spira/Domain/Actions/Windows/WindowGeometry.swift",
+          "Spira/Domain/Support/NativeWireValidation.swift",
+          "Spira/Domain/Support/BuiltInName.swift",
+          "Spira/Domain/Support/RingAppearanceValue.swift",
+          "Spira/Domain/Gestures/DialSelection.swift",
+          "Spira/Domain/Gestures/RotationSettings.swift",
+          "Spira/UI/Layout/SpiraWorkspaceMetrics.swift",
+          "Spira/UI/Layout/SpiraPageSwipeSequence.swift",
+          "Spira/UI/Feedback/Windows/WindowDestinationMotion.swift",
+          "Spira/UI/Feedback/Dial/BubbleLayout.swift",
+          "Spira/UI/Feedback/Dial/DialFeedbackLayout.swift",
+          "Spira/UI/Feedback/Layout/FeedbackComponentLayout.swift",
+          "Spira/UI/Settings/Trackpad/Motion/TrackpadExpansionState.swift",
+          "Spira/UI/Settings/Trackpad/Motion/TrackpadMotionState.swift",
+          "Spira/UI/Settings/Trackpad/Motion/TrackpadPresentationTuning.swift",
+          "Spira/UI/Settings/Trackpad/Geometry/TrackpadCanvasLayout.swift",
+          "Spira/UI/Settings/Trackpad/Geometry/TrackpadSurfaceCalibration.swift",
+          "Spira/Actions/ContinuousActionSession.swift",
+          "Spira/Actions/ShuttleActionSession.swift",
+          "Spira/Actions/ExecutionPolicy.swift",
+          "Spira/UI/Settings/State/RaycastEditorDraft.swift",
+          "Spira/UI/Settings/State/ShortcutRecordingState.swift",
+          "Spira/Domain/Startup/TouchInputReadiness.swift",
+          "Spira/Domain/Support/SpiraInstancePolicy.swift",
+          "Spira/Domain/Input/ThreeFingerDragRelease.swift",
+          "Spira/Domain/Startup/RuntimeLaunchPolicy.swift",
+          "Spira/UI/Feedback/Backdrop/FeedbackBackdropStyle.swift",
+          "Spira/UI/Feedback/Presentation/FeedbackPresentationPlan.swift",
+          "Spira/UI/Feedback/Presentation/FeedbackSampling.swift",
+          "Spira/UI/Feedback/Layout/FeedbackCanvasLayout.swift",
+          "Spira/UI/Feedback/Layout/FeedbackContentLayout.swift",
+          "Spira/UI/Feedback/Layout/FeedbackWindowPlacement.swift",
+          "Spira/Configuration/Preferences/AppPreference.swift",
+          "Spira/Domain/Support/AppAppearanceMode.swift"
+        ],
+        "nodes": [
+          "tests.boundary"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/*",
+          "Packages/*/Tests/*",
+          "Tools/Development/*",
+          "devkit-project.json"
+        ],
+        "nodes": [
+          "tests.governance"
+        ]
+      },
+      {
+        "paths": [
+          "LICENSE",
+          "NOTICES.md"
+        ],
+        "nodes": [
+          "source.syntax",
+          "apple.compile",
+          "release.fixtures"
+        ]
+      },
+      {
+        "paths": [
+          "*.md",
+          ".github/*",
+          "docs/media/*"
+        ],
+        "nodes": [
+          "source.syntax",
+          "docs.links",
+          "docs.fixtures"
+        ],
+        "terminal": true
+      },
+      {
+        "paths": [
+          "Spira/*",
+          "Assets/*",
+          "SpiraTests/*",
+          "project.yml",
+          "Spira.xcodeproj/*"
+        ],
+        "nodes": [
+          "source.syntax",
+          "apple.compile",
+          "apple.tests",
+          "canvas.boundary"
+        ]
+      },
+      {
+        "paths": [
+          "Spira/Localization/*",
+          "Spira/Resources/Localization/*",
+          "Tools/Localization/*"
+        ],
+        "nodes": [
+          "source.syntax",
+          "localization.contract",
+          "localization.fixtures"
+        ]
+      },
+      {
+        "paths": [
+          "Extensions/RaycastCompanion/*"
+        ],
+        "nodes": [
+          "source.syntax",
+          "raycast.lint",
+          "raycast.compile",
+          "raycast.types",
+          "raycast.tests"
+        ],
+        "terminal": true
+      },
+      {
+        "paths": [
+          "Packages/*",
+          "Schemas/*",
+          "Extensions/*",
+          "Spira/Resources/Extensions/*"
+        ],
+        "nodes": [
+          "source.syntax",
+          "sdk.tests",
+          "sdk.public",
+          "cli.fixtures"
+        ]
+      },
+      {
+        "paths": [
+          "devkit-project.json"
+        ],
+        "nodes": [
+          "docs.links",
+          "docs.fixtures"
+        ]
+      },
+      {
+        "paths": [
+          "Tools/Development/*",
+          "dev",
+          "devkit-project.json",
+          "devkit-lock.json",
+          "spira-devkit.json",
+          ".gitignore",
+          ".gitattributes",
+          ".agents/*",
+          "Tools/UIVisual/run.py",
+          "ui-visual-lock.json",
+          "devkit-lifecycle-lock.json",
+          "devkit-qa-lock.json"
+        ],
+        "nodes": [
+          "source.syntax",
+          "validation.fixtures"
+        ]
+      },
+      {
+        "paths": [
+          "Tools/Documentation/*"
+        ],
+        "nodes": [
+          "source.syntax",
+          "docs.links",
+          "docs.fixtures"
+        ]
+      },
+      {
+        "paths": [
+          "Tools/SettingsPreview/*",
+          "Tools/RingPreview/*",
+          "ui-visual.json"
+        ],
+        "nodes": [
+          "source.syntax",
+          "canvas.boundary",
+          "canvas.fixtures"
+        ]
+      },
+      {
+        "paths": [
+          "Tools/SettingsIsolation/*"
+        ],
+        "nodes": [
+          "source.syntax",
+          "settings-probe.fixtures"
+        ]
+      },
+      {
+        "paths": [
+          "Tools/Extensions/*"
+        ],
+        "nodes": [
+          "source.syntax",
+          "sdk.tests",
+          "sdk.public",
+          "cli.fixtures"
+        ]
+      },
+      {
+        "paths": [
+          "Tools/Release/*",
+          "release/*"
+        ],
+        "nodes": [
+          "source.syntax",
+          "release.fixtures",
+          "release.isolation"
+        ]
+      },
+      {
+        "paths": [
+          "Tools/Trackpad/*",
+          "Tools/WindowProbe/*"
+        ],
+        "nodes": [
+          "source.syntax",
+          "canvas.fixtures"
+        ]
+      },
+      {
+        "paths": [
+          "ui-visual.json",
+          "ui-visual-lock.json",
+          "Tools/UIVisual/*"
+        ],
+        "nodes": [
+          "source.syntax",
+          "validation.fixtures"
+        ]
+      },
+      {
+        "paths": [
+          "Packages/SpiraExtensionKit/Sources/SpiraExtensionKit/*",
+          "Packages/SpiraExtensionKit/Sources/SpiraExtensionIO/*",
+          "Packages/SpiraExtensionKit/Sources/SpiraHostClient/*",
+          "Packages/SpiraExtensionKit/Package.swift",
+          "Schemas/*"
+        ],
+        "nodes": [
+          "apple.compile",
+          "apple.tests"
+        ]
+      },
+      {
+        "paths": [
+          "Packages/SpiraExtensionKit/Tests/SpiraExtensionKitTests/*"
+        ],
+        "nodes": [
+          "apple.tests"
+        ]
+      },
+      {
+        "paths": [
+          "Tools/Latency/*"
+        ],
+        "nodes": [
+          "source.syntax",
+          "latency.fixtures"
+        ]
+      }
+    ]
+  },
+  "uiVisual": {
+    "descriptor": "ui-visual.json",
+    "entrypoint": "Tools/UIVisual/run.py",
+    "sessionEntrypoint": "Tools/Development/session_runtime.py"
+  },
+  "testGovernance": {
+    "schemaVersion": 1,
+    "modules": [
+      "gesture",
+      "configuration",
+      "actions",
+      "settings",
+      "presentation",
+      "extensions",
+      "raycast",
+      "tooling",
+      "startup"
+    ],
+    "profiles": {
+      "pure": {
+        "lane": "deterministic",
+        "resources": {
+          "network": "none",
+          "ui": "none",
+          "clock": "injected",
+          "stores": "none",
+          "processes": "none",
+          "storage": "mac"
+        }
+      },
+      "local": {
+        "lane": "local",
+        "resources": {
+          "network": "none",
+          "ui": "none",
+          "clock": "wall",
+          "stores": "temporary",
+          "processes": "none",
+          "storage": "mac"
+        }
+      },
+      "http": {
+        "lane": "local",
+        "resources": {
+          "network": "fixture",
+          "ui": "none",
+          "clock": "wall",
+          "stores": "temporary",
+          "processes": "none",
+          "storage": "mac"
+        }
+      },
+      "process": {
+        "lane": "local",
+        "resources": {
+          "network": "none",
+          "ui": "none",
+          "clock": "wall",
+          "stores": "temporary",
+          "processes": "owned",
+          "storage": "mac"
+        }
+      },
+      "desktop": {
+        "lane": "desktop",
+        "resources": {
+          "network": "none",
+          "ui": "appkit",
+          "clock": "wall",
+          "stores": "temporary",
+          "processes": "none",
+          "storage": "mac"
+        }
+      },
+      "rendering": {
+        "lane": "desktop",
+        "resources": {
+          "network": "none",
+          "ui": "realitykit",
+          "clock": "wall",
+          "stores": "temporary",
+          "processes": "none",
+          "storage": "mac"
+        }
+      },
+      "remote": {
+        "lane": "explicit",
+        "resources": {
+          "network": "external",
+          "ui": "none",
+          "clock": "wall",
+          "stores": "temporary",
+          "processes": "none",
+          "storage": "mac"
+        }
+      },
+      "diagnostic": {
+        "lane": "explicit",
+        "resources": {
+          "network": "none",
+          "ui": "realitykit",
+          "clock": "wall",
+          "stores": "temporary",
+          "processes": "owned",
+          "storage": "mac"
+        }
+      },
+      "system": {
+        "lane": "explicit",
+        "resources": {
+          "network": "none",
+          "ui": "hardware",
+          "clock": "wall",
+          "stores": "temporary",
+          "processes": "owned",
+          "storage": "mac"
+        }
+      },
+      "tools": {
+        "lane": "local",
+        "resources": {
+          "network": "none",
+          "ui": "none",
+          "clock": "wall",
+          "stores": "temporary",
+          "processes": "owned",
+          "storage": "none"
+        }
+      },
+      "sdk": {
+        "lane": "local",
+        "resources": {
+          "network": "none",
+          "ui": "none",
+          "clock": "wall",
+          "stores": "temporary",
+          "processes": "none",
+          "storage": "sdk"
+        }
+      }
+    },
+    "native": [
+      {
+        "paths": [
+          "SpiraTests/Contracts/ConfigurationValidationTests.swift",
+          "SpiraTests/Contracts/CurrentConfigurationContractTests.swift",
+          "SpiraTests/Integration/ConfigurationDocumentReaderTests.swift",
+          "SpiraTests/Integration/ProfileStoreTests.swift"
+        ],
+        "owner": "configuration",
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Features/ActionCompositionTests.swift",
+          "SpiraTests/Features/ActionExecutorTests.swift",
+          "SpiraTests/Integration/LocalActionOwnershipTests.swift",
+          "SpiraTests/Integration/NativeWindowEngineTests.swift",
+          "SpiraTests/Integration/NativeWindowRejectionTests.swift",
+          "SpiraTests/Integration/NativeWindowSchedulerTests.swift"
+        ],
+        "owner": "actions",
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Core/Isolated/ContinuousActionSessionTests.swift",
+          "SpiraTests/Core/Isolated/ShuttleActionSessionTests.swift",
+          "SpiraTests/Core/Isolated/WindowGeometryTests.swift"
+        ],
+        "owner": "actions",
+        "profile": "pure"
+      },
+      {
+        "paths": [
+          "SpiraTests/Core/Isolated/CompiledInteractionTests.swift",
+          "SpiraTests/Core/Isolated/DialSelectionTests.swift",
+          "SpiraTests/Core/Isolated/RotationGestureRecognizerTests.swift",
+          "SpiraTests/Core/Isolated/ShuttleGestureTests.swift",
+          "SpiraTests/Core/Isolated/SpiraInstancePolicyTests.swift"
+        ],
+        "owner": "gesture",
+        "profile": "pure"
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/ContinuousControlTuningTests.swift",
+          "SpiraTests/Integration/GestureTriggerTests.swift",
+          "SpiraTests/Integration/RingSessionTests.swift"
+        ],
+        "owner": "gesture",
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Diagnostics/ProfileStoreDiagnosticsTests.swift"
+        ],
+        "owner": "configuration",
+        "profile": "diagnostic"
+      },
+      {
+        "paths": [
+          "SpiraTests/Features/Settings/Isolated/ActionEditingSessionTests.swift",
+          "SpiraTests/Features/AppProfilePickerStateTests.swift",
+          "SpiraTests/Features/GestureBehaviorTemplateTests.swift",
+          "SpiraTests/Features/GestureParameterServiceTests.swift",
+          "SpiraTests/Features/InteractionUpdateCoalescerTests.swift",
+          "SpiraTests/Features/OnboardingTests.swift",
+          "SpiraTests/Features/SettingsFeatureModelTests.swift",
+          "SpiraTests/Features/SettingsHelperTerminationTests.swift",
+          "SpiraTests/Features/Settings/Isolated/SettingsSubmissionLifecycleTests.swift"
+        ],
+        "owner": "settings",
+        "profile": "local",
+        "covers": [
+          "actions"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Presentation/LocalizationTests.swift"
+        ],
+        "owner": "presentation",
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Features/MacOSShortcutTests.swift",
+          "SpiraTests/Integration/CommandProcessRunnerTests.swift"
+        ],
+        "owner": "actions",
+        "profile": "process"
+      },
+      {
+        "paths": [
+          "SpiraTests/Features/Settings/Isolated/RaycastEditorDraftTests.swift"
+        ],
+        "owner": "raycast",
+        "profile": "pure",
+        "covers": [
+          "settings"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Presentation/WindowDestinationTests.swift"
+        ],
+        "owner": "actions",
+        "profile": "desktop"
+      },
+      {
+        "paths": [
+          "SpiraTests/Presentation/Isolated/BubbleLayoutTests.swift",
+          "SpiraTests/Presentation/FloatingFeedbackLayoutTests.swift",
+          "SpiraTests/Presentation/Isolated/SpiraWorkspaceMetricsTests.swift"
+        ],
+        "owner": "presentation",
+        "profile": "pure"
+      },
+      {
+        "paths": [
+          "SpiraTests/Presentation/FeedbackPanelHostTests.swift",
+          "SpiraTests/Presentation/SettingsWorkspaceWindowTests.swift",
+          "SpiraTests/Presentation/SpiraPageStackTests.swift"
+        ],
+        "owner": "presentation",
+        "profile": "desktop"
+      },
+      {
+        "paths": [
+          "SpiraTests/Presentation/TrackpadSceneLifecycleTests.swift"
+        ],
+        "owner": "presentation",
+        "profile": "rendering"
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/SettingsServiceTests.swift"
+        ],
+        "owner": "settings",
+        "profile": "local",
+        "covers": [
+          "configuration"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/ConfigurationControlTests.swift"
+        ],
+        "owner": "configuration",
+        "profile": "process",
+        "covers": [
+          "settings"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/ShortcutTestServiceTests.swift"
+        ],
+        "owner": "actions",
+        "profile": "local",
+        "covers": [
+          "settings"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/SharedActionContractTests.swift"
+        ],
+        "owner": "configuration",
+        "profile": "process",
+        "covers": [
+          "actions",
+          "extensions",
+          "settings"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/ValueMappingIntegrationTests.swift"
+        ],
+        "owner": "actions",
+        "profile": "local",
+        "covers": [
+          "gesture",
+          "settings"
+        ]
+      },
+      {
+        "paths": [
+          "Packages/SpiraExtensionKit/Tests/SpiraExtensionKitTests/*.swift"
+        ],
+        "owner": "extensions",
+        "profile": "pure"
+      },
+      {
+        "paths": [
+          "SpiraTests/Presentation/WindowGeometryPresentationTests.swift"
+        ],
+        "owner": "actions",
+        "profile": "pure",
+        "covers": [
+          "presentation"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/ShuttlePresentationMutationTests.swift"
+        ],
+        "owner": "gesture",
+        "profile": "local",
+        "covers": [
+          "configuration",
+          "presentation"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Contracts/BundledExtensionResourceTests.swift"
+        ],
+        "owner": "configuration",
+        "profile": "local",
+        "covers": [
+          "settings",
+          "gesture",
+          "extensions"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Contracts/StageEventContractTests.swift"
+        ],
+        "owner": "configuration",
+        "profile": "local",
+        "covers": [
+          "gesture"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/CustomActionIconTests.swift"
+        ],
+        "owner": "configuration",
+        "profile": "local",
+        "covers": [
+          "settings",
+          "extensions"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Contracts/NativeWindowContractTests.swift"
+        ],
+        "owner": "actions",
+        "profile": "local",
+        "covers": [
+          "settings"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/RaycastIntegrationTests.swift"
+        ],
+        "owner": "raycast",
+        "profile": "local",
+        "covers": [
+          "settings"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Presentation/Isolated/SpiraPageSwipeSequenceTests.swift",
+          "SpiraTests/Presentation/Isolated/TrackpadMotionGeometryTests.swift"
+        ],
+        "owner": "presentation",
+        "profile": "pure"
+      },
+      {
+        "paths": [
+          "SpiraTests/Presentation/Isolated/WindowDestinationMotionTests.swift"
+        ],
+        "owner": "actions",
+        "profile": "pure",
+        "covers": [
+          "presentation"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Core/Isolated/ExecutionPolicyTests.swift"
+        ],
+        "owner": "actions",
+        "covers": [
+          "gesture"
+        ],
+        "profile": "pure"
+      },
+      {
+        "paths": [
+          "SpiraTests/Features/Settings/Isolated/ShortcutRecordingStateTests.swift"
+        ],
+        "owner": "actions",
+        "covers": [
+          "settings"
+        ],
+        "profile": "pure"
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/PreferenceStoreTests.swift"
+        ],
+        "owner": "configuration",
+        "covers": [
+          "gesture",
+          "settings"
+        ],
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/AppVisibilityPreferencesTests.swift"
+        ],
+        "owner": "configuration",
+        "covers": [
+          "settings",
+          "actions"
+        ],
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Features/ShortcutRecorderTests.swift"
+        ],
+        "owner": "actions",
+        "covers": [
+          "settings"
+        ],
+        "profile": "desktop"
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/ActionReferenceTests.swift"
+        ],
+        "owner": "actions",
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/DialEnablementTests.swift",
+          "SpiraTests/Integration/FixedEdgeGestureTests.swift",
+          "SpiraTests/Integration/InteractionEngineTests.swift",
+          "SpiraTests/Integration/InteractionReadinessTests.swift",
+          "SpiraTests/Integration/PointerFreezeTests.swift",
+          "SpiraTests/Integration/TrackGestureTests.swift"
+        ],
+        "owner": "gesture",
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/ProfileResolutionTests.swift"
+        ],
+        "owner": "configuration",
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Presentation/TrackFeedbackMotionTests.swift",
+          "SpiraTests/Presentation/TrackpadObservationTests.swift",
+          "SpiraTests/Presentation/TrackpadPresentationTests.swift"
+        ],
+        "owner": "presentation",
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/FreeUsePreparationTests.swift"
+        ],
+        "owner": "gesture",
+        "profile": "local",
+        "covers": [
+          "presentation"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Core/Isolated/RingSessionRuleTests.swift",
+          "SpiraTests/Core/Isolated/InteractionReadinessRuleTests.swift"
+        ],
+        "owner": "gesture",
+        "profile": "pure"
+      },
+      {
+        "paths": [
+          "SpiraTests/Core/Isolated/ThreeFingerDragPolicyTests.swift"
+        ],
+        "owner": "gesture",
+        "profile": "pure"
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/ThreeFingerDragReleaseTests.swift"
+        ],
+        "owner": "gesture",
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Core/Isolated/RuntimeLaunchPolicyTests.swift"
+        ],
+        "owner": "startup",
+        "profile": "pure"
+      },
+      {
+        "paths": [
+          "SpiraTests/Features/RuntimeEnvironmentTests.swift"
+        ],
+        "owner": "settings",
+        "covers": [
+          "configuration"
+        ],
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Features/ContinuousActionDriverTests.swift",
+          "SpiraTests/Features/HapticPulseSchedulerTests.swift"
+        ],
+        "owner": "actions",
+        "covers": [
+          "settings"
+        ],
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/ApplicationActionExecutorTests.swift"
+        ],
+        "owner": "actions",
+        "covers": [
+          "settings",
+          "configuration",
+          "extensions"
+        ],
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Presentation/Isolated/FeedbackCanvasGeometryTests.swift"
+        ],
+        "owner": "presentation",
+        "profile": "pure"
+      },
+      {
+        "paths": [
+          "SpiraTests/Presentation/GesturePresentationTests.swift"
+        ],
+        "owner": "presentation",
+        "covers": [
+          "settings"
+        ],
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Presentation/ActionSymbolTests.swift",
+          "SpiraTests/Presentation/FeedbackFocusMaskTests.swift"
+        ],
+        "owner": "presentation",
+        "profile": "desktop"
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/SettingsPersistenceTests.swift"
+        ],
+        "owner": "settings",
+        "covers": [
+          "configuration",
+          "actions"
+        ],
+        "profile": "local"
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/ExtensionIntegrationTests.swift"
+        ],
+        "owner": "configuration",
+        "profile": "local",
+        "covers": [
+          "extensions",
+          "gesture",
+          "settings"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Features/AppUpdatePresentationTests.swift"
+        ],
+        "owner": "settings",
+        "profile": "local",
+        "covers": [
+          "presentation"
+        ]
+      },
+      {
+        "paths": [
+          "SpiraTests/Integration/CommandEntryInstallationTests.swift"
+        ],
+        "owner": "settings",
+        "profile": "local"
+      }
+    ],
+    "suites": [
+      {
+        "paths": [
+          "Packages/SpiraExtensionKit/Tests/SpiraExtensionIOTests/*Tests.swift",
+          "Packages/SpiraExtensionKit/Tests/SpiraHostClientTests/*Tests.swift",
+          "Packages/SpiraExtensionKit/Tests/PublicAuthorSDKTests/*Tests.swift"
+        ],
+        "owner": "extensions",
+        "profile": "sdk",
+        "runner": "swift",
+        "layer": "Integration"
+      },
+      {
+        "paths": [
+          "Extensions/RaycastCompanion/tests/*.test.ts"
+        ],
+        "owner": "raycast",
+        "profile": "tools",
+        "runner": "node",
+        "layer": "Integration"
+      },
+      {
+        "paths": [
+          "Tools/Development/**/test_*.py"
+        ],
+        "owner": "tooling",
+        "profile": "tools",
+        "runner": "python",
+        "layer": "tool"
+      },
+      {
+        "paths": [
+          "Tools/Documentation/**/test_*.py"
+        ],
+        "owner": "tooling",
+        "profile": "tools",
+        "runner": "python",
+        "layer": "tool"
+      },
+      {
+        "paths": [
+          "Tools/Extensions/**/test_*.py"
+        ],
+        "owner": "extensions",
+        "profile": "tools",
+        "runner": "python",
+        "layer": "tool"
+      },
+      {
+        "paths": [
+          "Tools/Localization/**/test_*.py"
+        ],
+        "owner": "presentation",
+        "profile": "tools",
+        "runner": "python",
+        "layer": "tool"
+      },
+      {
+        "paths": [
+          "Tools/Release/tests/**/test_*.py"
+        ],
+        "owner": "tooling",
+        "profile": "tools",
+        "runner": "python",
+        "layer": "tool"
+      },
+      {
+        "paths": [
+          "Tools/SettingsIsolation/**/test_*.py"
+        ],
+        "owner": "tooling",
+        "profile": "tools",
+        "runner": "python",
+        "layer": "tool"
+      },
+      {
+        "paths": [
+          "Tools/SettingsPreview/**/test_*.py"
+        ],
+        "owner": "tooling",
+        "profile": "tools",
+        "runner": "python",
+        "layer": "tool"
+      },
+      {
+        "paths": [
+          "Tools/Latency/**/test_*.py"
+        ],
+        "owner": "tooling",
+        "profile": "tools",
+        "runner": "python",
+        "layer": "tool"
+      }
+    ],
+    "diagnostics": {
+      "check.diagnostic-release-isolation": {
+        "owner": "tooling",
+        "profile": "diagnostic"
+      },
+      "check.diagnostic-profile-store": {
+        "owner": "configuration",
+        "profile": "diagnostic"
+      },
+      "check.diagnostic-settings-helper": {
+        "owner": "settings",
+        "profile": "diagnostic"
+      },
+      "check.diagnostic-window-ax": {
+        "owner": "actions",
+        "profile": "system"
+      },
+      "check.diagnostic-latency": {
+        "owner": "actions",
+        "profile": "system"
+      }
+    },
+    "dependencies": {
+      "extensions": [],
+      "configuration": [
+        "extensions"
+      ],
+      "gesture": [
+        "configuration",
+        "extensions"
+      ],
+      "actions": [
+        "gesture",
+        "configuration",
+        "extensions"
+      ],
+      "presentation": [
+        "gesture",
+        "actions"
+      ],
+      "settings": [
+        "configuration",
+        "gesture",
+        "actions",
+        "presentation",
+        "startup"
+      ],
+      "raycast": [
+        "configuration",
+        "actions",
+        "extensions"
+      ],
+      "tooling": [],
+      "startup": []
+    },
+    "moduleRoutes": [
+      {
+        "paths": [
+          "Spira/Domain/Support/SpiraInstancePolicy.swift"
+        ],
+        "owners": [
+          "gesture",
+          "settings"
+        ]
+      },
+      {
+        "paths": [
+          "Spira/Domain/Startup/RuntimeLaunchPolicy.swift",
+          "Spira/App/Startup/RuntimeEnvironment.swift"
+        ],
+        "owners": [
+          "startup"
+        ]
+      },
+      {
+        "paths": [
+          "Spira/App/Settings/SettingsWorkspaceWindow.swift",
+          "Spira/App/Settings/SettingsHelperTermination.swift"
+        ],
+        "owners": [
+          "settings",
+          "presentation"
+        ]
+      },
+      {
+        "paths": [
+          "Spira/App/Settings/*",
+          "Spira/UI/Settings/State/*",
+          "Spira/UI/Onboarding/*",
+          "Spira/App/Startup/*",
+          "Spira/Platform/CLI/*"
+        ],
+        "owners": [
+          "settings"
+        ]
+      },
+      {
+        "paths": [
+          "Spira/Diagnostics/*"
+        ],
+        "owners": [
+          "presentation",
+          "gesture"
+        ]
+      },
+      {
+        "paths": [
+          "Spira/UI/*",
+          "Spira/App/Presentation/*",
+          "Spira/Localization/*",
+          "Spira/Resources/Localization/*"
+        ],
+        "owners": [
+          "presentation"
+        ]
+      },
+      {
+        "paths": [
+          "Spira/Gesture/*",
+          "Spira/Interaction/*",
+          "Spira/Domain/Gestures/*",
+          "Spira/Domain/Input/*",
+          "Spira/Domain/Startup/TouchInputReadiness.swift"
+        ],
+        "owners": [
+          "gesture"
+        ]
+      },
+      {
+        "paths": [
+          "Spira/Configuration/*",
+          "Spira/Domain/Profiles/*"
+        ],
+        "owners": [
+          "configuration"
+        ]
+      },
+      {
+        "paths": [
+          "Spira/Actions/*",
+          "Spira/Platform/Actions/*",
+          "Spira/Platform/Controls/*",
+          "Spira/Platform/Automation/*",
+          "Spira/Domain/Actions/*",
+          "Spira/App/ContinuousActionDriver.swift"
+        ],
+        "owners": [
+          "actions"
+        ]
+      },
+      {
+        "paths": [
+          "Spira/Resources/Extensions/*",
+          "Packages/SpiraExtensionKit/*",
+          "Schemas/*"
+        ],
+        "fallback": true
+      },
+      {
+        "paths": [
+          "Spira/*",
+          "SpiraTests/*",
+          "Assets/*",
+          "project.yml",
+          "Spira.xcodeproj/*"
+        ],
+        "fallback": true
+      }
+    ],
+    "features": {
+      "windows": [
+        "SpiraTests/Core/Isolated/WindowGeometryTests.swift",
+        "SpiraTests/Presentation/Isolated/WindowDestinationMotionTests.swift",
+        "SpiraTests/Presentation/WindowDestinationTests.swift",
+        "SpiraTests/Integration/NativeWindowEngineTests.swift",
+        "SpiraTests/Integration/NativeWindowSchedulerTests.swift",
+        "SpiraTests/Contracts/NativeWindowContractTests.swift",
+        "SpiraTests/Integration/NativeWindowRejectionTests.swift",
+        "SpiraTests/Presentation/WindowGeometryPresentationTests.swift"
+      ],
+      "settings-service": [
+        "SpiraTests/Integration/ConfigurationControlTests.swift",
+        "SpiraTests/Contracts/ConfigurationValidationTests.swift",
+        "SpiraTests/Integration/ProfileResolutionTests.swift",
+        "SpiraTests/Integration/ProfileStoreTests.swift",
+        "SpiraTests/Integration/PreferenceStoreTests.swift",
+        "SpiraTests/Integration/ConfigurationDocumentReaderTests.swift",
+        "SpiraTests/Integration/SettingsServiceTests.swift",
+        "SpiraTests/Features/SettingsFeatureModelTests.swift",
+        "SpiraTests/Features/GestureBehaviorTemplateTests.swift",
+        "SpiraTests/Features/GestureParameterServiceTests.swift",
+        "SpiraTests/Features/AppProfilePickerStateTests.swift",
+        "SpiraTests/Features/ShortcutRecorderTests.swift",
+        "SpiraTests/Integration/ShortcutTestServiceTests.swift",
+        "SpiraTests/Features/Settings/Isolated/ShortcutRecordingStateTests.swift",
+        "SpiraTests/Integration/AppVisibilityPreferencesTests.swift",
+        "SpiraTests/Integration/SettingsPersistenceTests.swift"
+      ]
+    },
+    "controls": {
+      "timeouts": {
+        "compile": 1200,
+        "execution": 300,
+        "static": 120,
+        "test": 1800,
+        "diagnostic": 1800
+      },
+      "laneBudgets": {
+        "local": {
+          "maxCaseSeconds": 10,
+          "basis": {
+            "observedMaxCaseSeconds": 1.425,
+            "factor": 4,
+            "allowanceSeconds": 2,
+            "measuredOn": "2026-10-20"
+          },
+          "environment": {
+            "model": "MacBookPro18,4",
+            "architecture": "arm64",
+            "toolchain": "Xcode 27.0\nBuild version 27A266a",
+            "os": "macOS 27.0.1"
+          }
+        },
+        "deterministic": {
+          "maxCaseSeconds": 5,
+          "basis": {
+            "observedMaxCaseSeconds": 0.308,
+            "factor": 4,
+            "allowanceSeconds": 2,
+            "measuredOn": "2026-10-20"
+          },
+          "environment": {
+            "model": "MacBookPro18,4",
+            "architecture": "arm64",
+            "toolchain": "Xcode 27.0\nBuild version 27A266a",
+            "os": "macOS 27.0.1"
+          }
+        },
+        "desktop": {
+          "maxCaseSeconds": 26,
+          "basis": {
+            "observedMaxCaseSeconds": 5.917,
+            "factor": 4,
+            "allowanceSeconds": 2,
+            "measuredOn": "2026-10-20"
+          },
+          "environment": {
+            "model": "MacBookPro18,4",
+            "architecture": "arm64",
+            "toolchain": "Xcode 27.0\nBuild version 27A266a",
+            "os": "macOS 27.0.1"
+          }
+        },
+        "explicit": {
+          "maxCaseSeconds": 300,
+          "basis": "Existing opt-in diagnostic bounds; no physical performance acceptance",
+          "environment": {
+            "model": "MacBookPro18,4",
+            "architecture": "arm64",
+            "toolchain": "Xcode 27.0\nBuild version 27A266a",
+            "os": "macOS 27.0.1"
+          }
+        }
+      },
+      "quarantine": []
+    },
+    "operationOwners": {
+      "validation.fixtures": "tooling",
+      "docs.fixtures": "tooling",
+      "localization.fixtures": "presentation",
+      "canvas.fixtures": "presentation",
+      "settings-probe.fixtures": "settings",
+      "cli.fixtures": "extensions",
+      "release.fixtures": "tooling",
+      "sdk.tests": "extensions",
+      "raycast.tests": "raycast",
+      "check.test-sdk": "extensions",
+      "check.test-storage": "tooling",
+      "check.test-raycast": "raycast",
+      "check.test-release-tools": "tooling",
+      "sdk.public": "extensions",
+      "check.test-sdk-public": "extensions",
+      "cli.bundled": "extensions",
+      "check.test-cli-bundled": "extensions",
+      "latency.fixtures": "tooling"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "volume",
+  "summary": {
+    "en": "Slide to adjust continuously. Return to the starting point and lift to cancel.",
+    "zh-Hans": "滑动以连续调整。回到起点后抬手即可取消。",
+    "zh-Hant": "滑動以連續調整。回到起點後抬手即可取消。",
+    "ja": "スライドして連続的に調整します。開始点に戻して指を離すとキャンセルされます。",
+    "fr": "Faites glisser pour ajuster en continu. Revenez au point de départ et relevez pour annuler.",
+    "it": "Scorri per regolare continuamente. Torna al punto di partenza e solleva per annullare.",
+    "de": "Schieben, um kontinuierlich anzupassen. Zurück zum Ausgangspunkt und loslassen, um abzubrechen.",
+    "es": "Desliza para ajustar continuamente. Vuelve al punto de inicio y levanta para cancelar."
+  },
+  "title": {
+    "en": "Adjust volume",
+    "zh-Hans": "调整音量",
+    "zh-Hant": "調整音量",
+    "ja": "音量を調整",
+    "fr": "Ajuster le volume",
+    "it": "Regola volume",
+    "de": "Lautstärke anpassen",
+    "es": "Ajustar volumen"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "volume",
+    "interaction": {
+      "presentation": "rail",
+      "control": {
+        "actionID": "control.volume",
+        "valueMapping": {
+          "minimum": 0,
+          "maximum": 1
+        },
+        "valueMappingPresets": [
+          {
+            "id": "smooth",
+            "title": {
+              "en": "Full range",
+              "zh-Hans": "完整范围",
+              "zh-Hant": "完整範圍",
+              "ja": "全範囲",
+              "fr": "Gamme complète",
+              "it": "Gamma completa",
+              "de": "Volle Reichweite",
+              "es": "Rango completo"
+            },
+            "valueMapping": {
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          {
+            "id": "quiet",
+            "title": {
+              "en": "Quiet range",
+              "zh-Hans": "安静范围",
+              "zh-Hant": "安靜範圍",
+              "ja": "静かな範囲",
+              "fr": "Plage silencieuse",
+              "it": "Intervallo silenzioso",
+              "de": "Ruhiger Bereich",
+              "es": "Rango silencioso"
+            },
+            "valueMapping": {
+              "minimum": 0.1,
+              "maximum": 0.4
+            }
+          }
+        ]
+      },
+      "mode": "continuous"
+    }
+  },
+  "icon": "speaker.wave.2.fill"
+}

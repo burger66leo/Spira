@@ -1,0 +1,33 @@
+{
+  "id": "resolve.editing.dial",
+  "type": "dial",
+  "title": {
+    "en": "Resolve Editing Dial",
+    "zh-Hans": "达芬奇剪辑转盘",
+    "zh-Hant": "達芬奇剪輯轉盤",
+    "ja": "Resolve 編集ダイヤル",
+    "fr": "Molette de montage Resolve",
+    "it": "Dial di montaggio Resolve",
+    "de": "Resolve-Schnitt-Dial",
+    "es": "Dial de edición de Resolve"
+  },
+  "summary": {
+    "en": "Rotate to select one of five editing commands, then release to execute it once. Cancel to execute nothing. Uses Resolve’s default keyboard shortcuts.",
+    "zh-Hans": "旋转选择五个剪辑操作之一，放手后执行一次；取消则不执行。使用达芬奇默认快捷键。",
+    "zh-Hant": "旋轉選擇五個剪輯操作之一，放手後執行一次；取消則不執行。使用達芬奇預設快捷鍵。",
+    "ja": "回転して5つの編集コマンドから選び、指を離すと1回実行します。キャンセル時は実行しません。Resolveの標準ショートカットを使用します。",
+    "fr": "Tournez pour choisir parmi cinq commandes de montage, puis relâchez pour l’exécuter une fois. Annuler n’exécute rien. Utilise les raccourcis par défaut de Resolve.",
+    "it": "Ruota per scegliere uno dei cinque comandi di montaggio, poi rilascia per eseguirlo una volta. Annullando non viene eseguito nulla. Usa le scorciatoie predefinite di Resolve.",
+    "de": "Durch Drehen einen von fünf Schnittbefehlen auswählen und zum einmaligen Ausführen loslassen. Abbrechen führt nichts aus. Verwendet die Standard-Kurzbefehle von Resolve.",
+    "es": "Gira para elegir uno de cinco comandos de edición y suelta para ejecutarlo una vez. Cancelar no ejecuta nada. Usa los atajos predeterminados de Resolve."
+  },
+  "definition": {
+    "operationIDs": [
+      "resolve.dial.split",
+      "resolve.dial.ripple-delete",
+      "resolve.dial.trim-start",
+      "resolve.dial.trim-end",
+      "resolve.dial.marker"
+    ]
+  }
+}

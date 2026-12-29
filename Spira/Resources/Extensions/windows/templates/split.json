@@ -1,0 +1,46 @@
+{
+  "id": "split",
+  "summary": {
+    "en": "Slide left or right: two thirds, half, then one third. Preview the destination; release to place.",
+    "zh-Hans": "向左或向右滑动：依次为三分之二、半屏、三分之一。预览落点，松开后放置。",
+    "zh-Hant": "向左或向右滑動：依序為三分之二、半螢幕、三分之一。預覽落點，放開後放置。",
+    "ja": "左または右にスライド：三分の二、半分、次に三分の一。目的地をプレビューし、離すと配置されます。",
+    "fr": "Glissez à gauche ou à droite : deux tiers, moitié, puis un tiers. Prévisualisez la destination ; relâchez pour placer.",
+    "it": "Scorri a sinistra o a destra: due terzi, metà, quindi un terzo. Anteprima della destinazione; rilascia per posizionare.",
+    "de": "Nach links oder rechts wischen: zwei Drittel, die Hälfte, dann ein Drittel. Zielvorschau; loslassen, um zu platzieren.",
+    "es": "Deslice a la izquierda o derecha: dos tercios, la mitad, luego un tercio. Previsualice el destino; suelte para colocar."
+  },
+  "title": {
+    "en": "Left/right split",
+    "zh-Hans": "左右分割",
+    "zh-Hant": "左右分割",
+    "ja": "左右分割",
+    "fr": "Division gauche/droite",
+    "it": "Divisione sinistra/destra",
+    "de": "Links/rechts Aufteilung",
+    "es": "División izquierda/derecha"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "windows",
+    "axis": "horizontal",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "window.leftTwoThirds",
+          "positiveActionID": "window.rightTwoThirds"
+        },
+        {
+          "negativeActionID": "window.leftHalf",
+          "positiveActionID": "window.rightHalf"
+        },
+        {
+          "negativeActionID": "window.leftThird",
+          "positiveActionID": "window.rightThird"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "guide": {
+    "en": "## Quick start\n\nLaunch the installed Search Files command, with optional Spira query."
+  },
+  "formatVersion": 17,
+  "apiVersion": 17,
+  "minimumHostVersion": "27.4.0",
+  "id": "com.example.raycast-file-search",
+  "version": "1.0.4",
+  "author": "Spira Examples",
+  "license": "MIT",
+  "title": {
+    "en": "Raycast File Search",
+    "zh-Hant": "Raycast 檔案搜尋",
+    "zh-Hans": "Raycast 文件搜索",
+    "ja": "Raycast ファイル検索",
+    "fr": "Recherche de fichiers Raycast",
+    "it": "Ricerca file Raycast",
+    "de": "Raycast-Dateisuche",
+    "es": "Búsqueda de archivos de Raycast"
+  },
+  "summary": {
+    "en": "Launch the installed Search Files command, with optional Spira query.",
+    "zh-Hant": "啟動已安裝的檔案搜尋指令，可預填 Spira。",
+    "zh-Hans": "启动已安装的文件搜索命令，可预填 Spira。",
+    "ja": "インストール済みのファイル検索を起動し、Spira を入力します。",
+    "fr": "Lancez la recherche de fichiers installée, avec Spira en option.",
+    "it": "Avvia la ricerca file installata, anche con Spira precompilato.",
+    "de": "Installierte Dateisuche öffnen, optional mit Spira als Suchtext.",
+    "es": "Abre la búsqueda de archivos instalada, con Spira opcional."
+  },
+  "operations": [
+    {
+      "id": "search-files",
+      "name": "Search Files",
+      "title": {
+        "en": "Search Files",
+        "zh-Hant": "搜尋檔案",
+        "zh-Hans": "搜索文件",
+        "ja": "ファイルを検索",
+        "fr": "Rechercher des fichiers",
+        "it": "Cerca file",
+        "de": "Dateien suchen",
+        "es": "Buscar archivos"
+      },
+      "isEnabled": true,
+      "configuration": {
+        "type": "raycastCommand",
+        "deeplink": "raycast://extensions/raycast/file-search/search-files"
+      },
+      "icon": "doc.text.magnifyingglass"
+    },
+    {
+      "id": "search-spira",
+      "name": "Search Spira Files",
+      "title": {
+        "en": "Search Spira Files",
+        "zh-Hant": "搜尋 Spira 檔案",
+        "zh-Hans": "搜索 Spira 文件",
+        "ja": "Spira のファイルを検索",
+        "fr": "Rechercher les fichiers Spira",
+        "it": "Cerca file Spira",
+        "de": "Spira-Dateien suchen",
+        "es": "Buscar archivos de Spira"
+      },
+      "isEnabled": true,
+      "configuration": {
+        "type": "raycastCommand",
+        "deeplink": "raycast://extensions/raycast/file-search/search-files?fallbackText=Spira"
+      },
+      "icon": "doc.text.magnifyingglass"
+    }
+  ],
+  "scope": {
+    "kind": "universal"
+  },
+  "gestures": []
+}

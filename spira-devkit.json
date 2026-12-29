@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "product": "spira",
+  "apple": {
+    "project": "Spira.xcodeproj",
+    "macDerivedData": ".build/DerivedData",
+    "sdkScratch": ".build/sdk",
+    "runnerInstall": {
+      "Spira": {
+        "destination": "/Applications/Spira.app",
+        "bundleIdentifier": "tw.com.prizm.spira"
+      }
+    },
+    "runnerBuild": {
+      "Spira": {
+        "macOS": {
+          "operation": "build.mac",
+          "configurations": [
+            "Debug",
+            "Release"
+          ]
+        }
+      }
+    },
+    "previewCache": ".build/preview-cache"
+  },
+  "storage": {
+    "schemaVersion": 1,
+    "profiles": {
+      "mac": "apple.macDerivedData",
+      "sdk": "apple.sdkScratch",
+      "preview": "apple.previewCache"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "appAppearanceMode.v1": "dark",
+  "appLanguageMode.v1": "zh-Hant",
+  "showFingerTouches.v1": false,
+  "showInMenuBar.v1": true,
+  "showInDock.v1": false,
+  "dialHandedness.v1": "left",
+  "backgroundBlurRadius.v1": 12.5,
+  "updates.includeBeta.v1": true,
+  "onboardingCompletedVersion.v1": 2,
+  "settings.hiddenGestureTemplates.v1": "[\"com.example.system-controls/volume\"]"
+}

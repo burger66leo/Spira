@@ -1,0 +1,835 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://spira.app/schemas/extension-gesture.schema.json",
+  "title": "Spira gesture",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$(?![\\s\\S])"
+    },
+    "title": {
+      "type": "object",
+      "required": [
+        "en"
+      ],
+      "propertyNames": {
+        "minLength": 1
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "en"
+      ],
+      "propertyNames": {
+        "minLength": 1
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "type": {
+      "enum": [
+        "edge",
+        "dial"
+      ]
+    },
+    "definition": {
+      "type": "object"
+    },
+    "icon": {
+      "$ref": "#/$defs/icon"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "summary",
+    "type",
+    "definition"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "valueMapping": {
+      "additionalProperties": false,
+      "description": "Normalized bounds for smooth relative output. SDK additionally checks minimum < maximum.",
+      "properties": {
+        "maximum": {
+          "default": 1,
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        "minimum": {
+          "default": 0,
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        }
+      },
+      "type": "object"
+    },
+    "valueMappingPolicy": {
+      "additionalProperties": false,
+      "properties": {
+        "constraints": {
+          "additionalProperties": false,
+          "properties": {
+            "maximum": {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            "minimum": {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            }
+          },
+          "type": "object"
+        },
+        "editableFields": {
+          "items": {
+            "enum": [
+              "range"
+            ]
+          },
+          "type": "array",
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "editableFields"
+      ],
+      "type": "object"
+    },
+    "valueMappingPresets": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$",
+            "type": "string"
+          },
+          "title": {
+            "additionalProperties": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "required": [
+              "en"
+            ],
+            "type": "object"
+          },
+          "valueMapping": {
+            "additionalProperties": false,
+            "description": "Normalized bounds for smooth relative output. SDK additionally checks minimum < maximum.",
+            "properties": {
+              "maximum": {
+                "default": 1,
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              },
+              "minimum": {
+                "default": 0,
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "valueMapping"
+        ],
+        "type": "object"
+      },
+      "maxItems": 12,
+      "type": "array"
+    },
+    "action": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$(?![\\s\\S])"
+        },
+        "name": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "isEnabled": {
+          "type": "boolean"
+        },
+        "configuration": {
+          "oneOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "shortcut": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "display": {
+                      "pattern": "\\S",
+                      "type": "string"
+                    },
+                    "keyCode": {
+                      "maximum": 127,
+                      "minimum": 0,
+                      "not": {
+                        "enum": [
+                          54,
+                          55,
+                          56,
+                          57,
+                          58,
+                          59,
+                          60,
+                          61,
+                          62,
+                          63
+                        ]
+                      },
+                      "type": "integer"
+                    },
+                    "modifiers": {
+                      "items": {
+                        "enum": [
+                          "command",
+                          "option",
+                          "control",
+                          "shift"
+                        ]
+                      },
+                      "type": "array",
+                      "uniqueItems": true
+                    }
+                  },
+                  "required": [
+                    "keyCode",
+                    "modifiers",
+                    "display"
+                  ],
+                  "type": "object"
+                },
+                "type": {
+                  "const": "keyboardShortcut"
+                }
+              },
+              "required": [
+                "type",
+                "shortcut"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "bundleIdentifier": {
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9-]*(\\.[A-Za-z0-9][A-Za-z0-9-]*)+$(?![\\s\\S])",
+                  "type": "string"
+                },
+                "type": {
+                  "const": "launchApplication"
+                }
+              },
+              "required": [
+                "type",
+                "bundleIdentifier"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "type": {
+                  "const": "openURL"
+                },
+                "url": {
+                  "format": "uri",
+                  "pattern": "^([hH][tT][tT][pP][sS]?://|[mM][aA][iI][lL][tT][oO]:)",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "type",
+                "url"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "arguments": {
+                  "items": {
+                    "maxLength": 4096,
+                    "pattern": "^[^\\u0000]*$",
+                    "type": "string"
+                  },
+                  "maxItems": 64,
+                  "type": "array"
+                },
+                "executable": {
+                  "maxLength": 4096,
+                  "pattern": "^/[^\\u0000-\\u001F\\u007F]*$",
+                  "type": "string"
+                },
+                "requiredFiles": {
+                  "items": {
+                    "maxLength": 4096,
+                    "pattern": "^[^\\u0000]*$",
+                    "type": "string"
+                  },
+                  "maxItems": 64,
+                  "type": "array"
+                },
+                "type": {
+                  "const": "localCommand"
+                }
+              },
+              "required": [
+                "type",
+                "executable",
+                "arguments"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "shortcutName": {
+                  "pattern": "\\S",
+                  "type": "string"
+                },
+                "type": {
+                  "const": "macOSShortcut"
+                }
+              },
+              "required": [
+                "type",
+                "shortcutName"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "deeplink": {
+                  "pattern": "^raycast://extensions/(?:[A-Za-z0-9._-]|%[0-9A-Fa-f]{2})+/(?:[A-Za-z0-9._-]|%[0-9A-Fa-f]{2})+/(?:[A-Za-z0-9._-]|%[0-9A-Fa-f]{2})+(?:\\?(?:[^\\s#%]|%[0-9A-Fa-f]{2})*)?$(?![\\s\\S])",
+                  "type": "string"
+                },
+                "type": {
+                  "const": "raycastCommand"
+                }
+              },
+              "required": [
+                "type",
+                "deeplink"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "command": {
+                  "enum": [
+                    "left-third",
+                    "left-half",
+                    "left-two-thirds",
+                    "right-third",
+                    "right-half",
+                    "right-two-thirds",
+                    "top-half",
+                    "bottom-half",
+                    "top-left-quarter",
+                    "top-right-quarter",
+                    "bottom-left-quarter",
+                    "bottom-right-quarter",
+                    "center-third",
+                    "center-half",
+                    "center",
+                    "maximize",
+                    "restore",
+                    "enter-full-screen",
+                    "exit-full-screen"
+                  ]
+                },
+                "type": {
+                  "const": "windowCommand"
+                }
+              },
+              "required": [
+                "type",
+                "command"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "layout": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "height": {
+                      "maximum": 1,
+                      "minimum": 0.1,
+                      "type": "number"
+                    },
+                    "horizontal": {
+                      "enum": [
+                        "left",
+                        "center",
+                        "right"
+                      ]
+                    },
+                    "margin": {
+                      "maximum": 128,
+                      "minimum": 0,
+                      "type": "number"
+                    },
+                    "vertical": {
+                      "enum": [
+                        "top",
+                        "center",
+                        "bottom"
+                      ]
+                    },
+                    "width": {
+                      "maximum": 1,
+                      "minimum": 0.1,
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "width",
+                    "height",
+                    "horizontal",
+                    "vertical",
+                    "margin"
+                  ],
+                  "type": "object"
+                },
+                "type": {
+                  "const": "windowLayout"
+                }
+              },
+              "required": [
+                "type",
+                "layout"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "type": {
+                  "const": "volume"
+                }
+              },
+              "required": [
+                "type"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "type": {
+                  "const": "brightness"
+                }
+              },
+              "required": [
+                "type"
+              ],
+              "type": "object"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "const": "raycastCommand"
+                },
+                "needsLocalSetup": {
+                  "const": true
+                }
+              },
+              "required": [
+                "type",
+                "needsLocalSetup"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "slot": {
+          "type": "object",
+          "properties": {
+            "capability": {
+              "const": "oneShot"
+            },
+            "provider": {
+              "const": "raycast"
+            },
+            "required": [
+              "type"
+            ],
+            "title": {
+              "type": "object",
+              "required": [
+                "en"
+              ],
+              "propertyNames": {
+                "minLength": 1
+              },
+              "additionalProperties": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            },
+            "summary": {
+              "type": "object",
+              "required": [
+                "en"
+              ],
+              "propertyNames": {
+                "minLength": 1
+              },
+              "additionalProperties": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            }
+          },
+          "required": [
+            "capability",
+            "provider",
+            "required",
+            "title",
+            "summary"
+          ],
+          "additionalProperties": false
+        },
+        "title": {
+          "type": "object",
+          "required": [
+            "en"
+          ],
+          "propertyNames": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        },
+        "icon": {
+          "$ref": "#/$defs/icon"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "isEnabled",
+        "configuration"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "configuration": {
+                "required": [
+                  "needsLocalSetup"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "isEnabled": {
+                "const": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "slot"
+            ]
+          },
+          "then": {
+            "properties": {
+              "configuration": {
+                "properties": {
+                  "type": {
+                    "const": "raycastCommand"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "icon": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "source"
+          ],
+          "properties": {
+            "type": {
+              "const": "svg"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 131072
+            }
+          }
+        }
+      ]
+    },
+    "palette": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "foreground",
+        "background"
+      ],
+      "properties": {
+        "foreground": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$(?![\\s\\S])"
+        },
+        "background": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$(?![\\s\\S])"
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "edge"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "definition": {
+            "type": "object",
+            "properties": {
+              "category": {
+                "enum": [
+                  "windows",
+                  "volume",
+                  "brightness",
+                  "automation"
+                ]
+              },
+              "axis": {
+                "enum": [
+                  "horizontal",
+                  "vertical"
+                ]
+              },
+              "interaction": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "stages": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "negativeActionID": {
+                              "type": "string",
+                              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$(?![\\s\\S])"
+                            },
+                            "positiveActionID": {
+                              "type": "string",
+                              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$(?![\\s\\S])"
+                            }
+                          },
+                          "required": [
+                            "negativeActionID",
+                            "positiveActionID"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 1,
+                        "maxItems": 5
+                      },
+                      "presentation": {
+                        "enum": [
+                          "regions",
+                          "rail"
+                        ]
+                      },
+                      "mode": {
+                        "const": "staged"
+                      }
+                    },
+                    "required": [
+                      "stages",
+                      "presentation",
+                      "mode"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "control": {
+                        "type": "object",
+                        "properties": {
+                          "actionID": {
+                            "type": "string",
+                            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$(?![\\s\\S])"
+                          },
+                          "valueMapping": {
+                            "$ref": "#/$defs/valueMapping"
+                          },
+                          "valueMappingPolicy": {
+                            "$ref": "#/$defs/valueMappingPolicy"
+                          },
+                          "valueMappingPresets": {
+                            "$ref": "#/$defs/valueMappingPresets"
+                          }
+                        },
+                        "required": [
+                          "actionID"
+                        ],
+                        "additionalProperties": false,
+                        "dependentRequired": {
+                          "valueMappingPolicy": [
+                            "valueMapping"
+                          ],
+                          "valueMappingPresets": [
+                            "valueMapping"
+                          ]
+                        }
+                      },
+                      "presentation": {
+                        "enum": [
+                          "rail"
+                        ]
+                      },
+                      "mode": {
+                        "const": "continuous"
+                      }
+                    },
+                    "required": [
+                      "control",
+                      "presentation",
+                      "mode"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "control": {
+                        "type": "object",
+                        "properties": {
+                          "reverseActionID": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "stopActionID": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "forwardActionID": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "reverseActionID",
+                          "stopActionID",
+                          "forwardActionID"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "presentation": {
+                        "enum": [
+                          "regions",
+                          "rail"
+                        ]
+                      },
+                      "mode": {
+                        "const": "shuttle"
+                      }
+                    },
+                    "required": [
+                      "control",
+                      "presentation",
+                      "mode"
+                    ],
+                    "additionalProperties": false
+                  }
+                ]
+              }
+            },
+            "required": [
+              "category",
+              "interaction"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "definition": {
+            "type": "object",
+            "properties": {
+              "operationIDs": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 5,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$(?![\\s\\S])"
+                }
+              }
+            },
+            "required": [
+              "operationIDs"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  ]
+}

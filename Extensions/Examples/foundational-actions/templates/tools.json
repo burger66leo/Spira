@@ -1,0 +1,35 @@
+{
+  "id": "tools",
+  "title": {
+    "en": "Action toolkit",
+    "zh-Hans": "基础动作工具",
+    "zh-Hant": "基礎動作工具"
+  },
+  "summary": {
+    "en": "Choose search, Finder or a website, then release to request the action.",
+    "zh-Hans": "选择搜索、Finder 或网站，松手后发出操作请求。",
+    "zh-Hant": "選擇搜尋、Finder 或網站，放開後送出操作請求。"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "automation",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "search",
+          "positiveActionID": "search"
+        },
+        {
+          "negativeActionID": "finder",
+          "positiveActionID": "finder"
+        },
+        {
+          "negativeActionID": "website",
+          "positiveActionID": "website"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

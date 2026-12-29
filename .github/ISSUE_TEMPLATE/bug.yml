@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a reproducible problem with Spira
+body:
+  - type: markdown
+    attributes:
+      value: Use SECURITY.md for vulnerabilities. Remove private data, scripts, credentials and identifiable paths.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include Spira build or commit, macOS version, trackpad type, and whether this was an upgrade.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the trigger, target app, and relevant permission state. Use a minimal synthetic example.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true

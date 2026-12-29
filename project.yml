@@ -1,0 +1,658 @@
+name: Spira
+include:
+  - release/distribution/update-settings.json
+options:
+  xcodeVersion: '27.0'
+  developmentLanguage: en
+  defaultConfig: Debug
+  postGenCommand: python3 Tools/Development/configure_schemes.py
+  deploymentTarget:
+    macOS: '26.0'
+  groupSortPosition: top
+  createIntermediateGroups: true
+packages:
+  Sparkle:
+    url: https://github.com/sparkle-project/Sparkle
+    exactVersion: 2.10.0
+  SpiraExtensionKit:
+    path: Packages/SpiraExtensionKit
+settings:
+  base:
+    MARKETING_VERSION: '27.5.0'
+    CURRENT_PROJECT_VERSION: 17
+    SWIFT_VERSION: '5.0'
+    ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: YES
+    CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED: YES
+    CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING: YES
+    CLANG_WARN_BOOL_CONVERSION: YES
+    CLANG_WARN_COMMA: YES
+    CLANG_WARN_CONSTANT_CONVERSION: YES
+    CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS: YES
+    CLANG_WARN_EMPTY_BODY: YES
+    CLANG_WARN_ENUM_CONVERSION: YES
+    CLANG_WARN_INFINITE_RECURSION: YES
+    CLANG_WARN_INT_CONVERSION: YES
+    CLANG_WARN_NON_LITERAL_NULL_CONVERSION: YES
+    CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF: YES
+    CLANG_WARN_OBJC_LITERAL_CONVERSION: YES
+    CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER: YES
+    CLANG_WARN_RANGE_LOOP_ANALYSIS: YES
+    CLANG_WARN_STRICT_PROTOTYPES: YES
+    CLANG_WARN_SUSPICIOUS_MOVE: YES
+    CLANG_WARN_UNREACHABLE_CODE: YES
+    CLANG_WARN__DUPLICATE_METHOD_MATCH: YES
+    DEAD_CODE_STRIPPING: YES
+    ENABLE_STRICT_OBJC_MSGSEND: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    GCC_NO_COMMON_BLOCKS: YES
+    GCC_WARN_64_TO_32_BIT_CONVERSION: YES
+    GCC_WARN_ABOUT_RETURN_TYPE: YES
+    GCC_WARN_UNDECLARED_SELECTOR: YES
+    GCC_WARN_UNINITIALIZED_AUTOS: YES
+    GCC_WARN_UNUSED_FUNCTION: YES
+    GCC_WARN_UNUSED_VARIABLE: YES
+    STRING_CATALOG_GENERATE_SYMBOLS: YES
+    ENABLE_TESTABILITY: YES
+    ALWAYS_SEARCH_USER_PATHS: NO
+    MACOSX_DEPLOYMENT_TARGET: '26.0'
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: 027E9EAAA1F1AB60DB433ECF84776363C4D86E91
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_LSUIElement: YES
+    INFOPLIST_KEY_LSMultipleInstancesProhibited: YES
+    INFOPLIST_KEY_NSHumanReadableCopyright: 'Copyright © 2026 Spira'
+    INFOPLIST_KEY_NSAppleEventsUsageDescription: 'Spira runs AppleScript actions that you configure.'
+    PRODUCT_BUNDLE_IDENTIFIER: tw.com.prizm.spira
+    SWIFT_OBJC_BRIDGING_HEADER: Spira/Platform/Spira-Bridging-Header.h
+    ENABLE_APP_SANDBOX: NO
+    CODE_SIGN_ENTITLEMENTS: ''
+  configs:
+    Debug:
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+      SWIFT_OPTIMIZATION_LEVEL: '-Onone'
+      SWIFT_COMPILATION_MODE: singlefile
+      GCC_OPTIMIZATION_LEVEL: '0'
+      ENABLE_PREVIEWS: YES
+      ONLY_ACTIVE_ARCH: YES
+    Release:
+      ENABLE_TESTABILITY: NO
+      DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
+      COPY_PHASE_STRIP: YES
+      STRIP_INSTALLED_PRODUCT: YES
+      STRIP_STYLE: non-global
+      SWIFT_OPTIMIZATION_LEVEL: '-O'
+      SWIFT_COMPILATION_MODE: wholemodule
+targetTemplates:
+  SettingsHelperProduct:
+    preBuildScripts:
+      - name: Embed Build Identity
+        basedOnDependencyAnalysis: false
+        inputFiles:
+          - $(SRCROOT)/.git
+          - $(SRCROOT)/Spira
+          - $(SRCROOT)/Packages/SpiraExtensionKit/Sources
+          - $(SRCROOT)/Packages/SpiraExtensionKit/Package.swift
+          - $(SRCROOT)/Tools/Development
+          - $(SRCROOT)/Tools/Extensions
+          - $(SRCROOT)/Tools/Localization
+          - $(SRCROOT)/Tools/Release
+          - $(SRCROOT)/project.yml
+          - $(SRCROOT)/release/distribution/update-settings.json
+          - $(SRCROOT)/devkit-project.json
+          - $(SRCROOT)/devkit-lock.json
+          - $(SRCROOT)/spira-devkit.json
+        outputFiles:
+          - $(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/SpiraBuildIdentity.json
+        script: python3 "$SRCROOT/Tools/Development/write_build_identity.py" --output "$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/SpiraBuildIdentity.json"
+    postBuildScripts:
+      - name: Synchronize Bundled Presets
+        basedOnDependencyAnalysis: false
+        script: bash "$SRCROOT/Tools/Development/sync_bundled_extensions.sh"
+    type: application
+    platform: macOS
+    dependencies:
+      - package: SpiraExtensionKit
+        product: SpiraExtensionKit
+      - package: SpiraExtensionKit
+        product: SpiraExtensionIO
+    sources:
+      - path: Spira/Domain
+      - path: Spira/Gesture
+      - path: Spira/Interaction
+      - path: Spira/Configuration
+        excludes:
+          - ConfigurationStore.swift
+          - ConfigurationEngine.swift
+          - Preferences
+      - path: Spira/Configuration/Preferences/AppPreference.swift
+      - path: Spira/Localization
+      - path: Spira/UI
+        excludes:
+          - Feedback/Backdrop/FocusBlurTypes.h
+      - path: Spira/App/Startup/RuntimeEnvironment.swift
+      - path: Spira/App/Startup/AppReadinessCoordinator.swift
+      - path: Spira/App/Startup/AppLanguageComposition.swift
+      - path: Spira/App/Updates/AppUpdatePresentation.swift
+      - path: Spira/App/Settings/SettingsHelperCoordinator.swift
+      - path: Spira/App/Settings/SettingsHelperSession.swift
+      - path: Spira/App/Settings/SettingsLiveComposition.swift
+      - path: Spira/App/Settings/SettingsAppIconProvider.swift
+      - path: Spira/App/Settings/SettingsServiceConnection.swift
+      - path: Spira/App/Settings/SettingsWorkspaceWindow.swift
+      - path: Spira/Platform/Actions/CommandProcessRunner.swift
+      - path: Spira/Platform/Applications
+      - path: Spira/Platform/CLI
+      - path: Spira/Platform/Actions/MacOSShortcutService.swift
+      - path: Spira/Platform/Actions/ProcessActionExecutor.swift
+      - path: Spira/Platform/Actions/RaycastActionExecutor.swift
+      - path: Spira/Resources
+        excludes: [Extensions]
+      - path: Spira/Resources/Extensions
+        type: folder
+      - path: Packages/SpiraExtensionKit/Tests/PublicAuthorSDKTests/Fixtures/CalDays/caldays.json
+        buildPhase: resources
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CLANG_ENABLE_OBJC_WEAK: YES
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        LD_RUNPATH_SEARCH_PATHS: '$(inherited) @executable_path/../Frameworks'
+        INFOPLIST_KEY_LSMultipleInstancesProhibited: NO
+        SWIFT_OBJC_BRIDGING_HEADER: Spira/UI/Feedback/Backdrop/FocusBlurTypes.h
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: '$(inherited) SETTINGS_HELPER'
+        SWIFT_EMIT_LOC_STRINGS: NO
+        INFOPLIST_KEY_CFBundleDisplayName: Spira
+targets:
+  SpiraAuthorCLI:
+    type: tool
+    platform: macOS
+    sources:
+      - path: Packages/SpiraExtensionKit/Sources/SpiraCLI/Entry.swift
+      - path: Packages/SpiraExtensionKit/Sources/SpiraCLI/AuthorCLI.swift
+      - path: Packages/SpiraExtensionKit/Sources/SpiraCLI/ExtensionCommand.swift
+      - path: Packages/SpiraExtensionKit/Sources/SpiraCLI/ExtensionScaffold.swift
+      - path: Packages/SpiraExtensionKit/Sources/SpiraCLI/ExtensionInit.swift
+      - path: Packages/SpiraExtensionKit/Sources/SpiraCLI/BundledCLI.swift
+      - path: Spira/Platform/CLI/CommandEntryInstallation.swift
+      - path: Packages/SpiraExtensionKit/Sources/SpiraCLI/CLIInstallation.swift
+      - path: Packages/SpiraExtensionKit/Sources/SpiraCLI/AppHandoff.swift
+      - path: Packages/SpiraExtensionKit/Sources/SpiraCLI/ControlCommands.swift
+      - path: Packages/SpiraExtensionKit/Sources/SpiraCLI/NativeGestureCommands.swift
+    dependencies:
+      - package: SpiraExtensionKit
+        product: SpiraExtensionKit
+      - package: SpiraExtensionKit
+        product: SpiraExtensionIO
+      - package: SpiraExtensionKit
+        product: SpiraControlClient
+    settings:
+      base:
+        PRODUCT_NAME: spira
+        PRODUCT_BUNDLE_IDENTIFIER: tw.com.prizm.spira.cli
+        SWIFT_OBJC_BRIDGING_HEADER: ''
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: '$(inherited) SPIRA_AUTHOR_SDK SPIRA_APP_CLI'
+        SKIP_INSTALL: YES
+        SWIFT_EMIT_LOC_STRINGS: NO
+        CREATE_INFOPLIST_SECTION_IN_BINARY: YES
+  Spira:
+    type: application
+    platform: macOS
+    info:
+      path: release/distribution/Spira-Info.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        SUFeedURL: $(SPIRA_UPDATE_FEED_URL)
+        SUPublicEDKey: $(SPIRA_UPDATE_PUBLIC_KEY)
+        SUEnableAutomaticChecks: true
+        SUVerifyUpdateBeforeExtraction: true
+        CFBundleURLTypes:
+          - CFBundleURLName: tw.com.prizm.spira.author
+            CFBundleURLSchemes: [spira-author]
+            CFBundleTypeRole: Viewer
+    dependencies:
+      - target: SpiraAuthorCLI
+        link: false
+        embed: false
+      - target: SpiraSettings
+        link: false
+        embed: false
+      - package: Sparkle
+      - package: SpiraExtensionKit
+        product: SpiraExtensionKit
+      - package: SpiraExtensionKit
+        product: SpiraExtensionIO
+      - package: SpiraExtensionKit
+        product: SpiraControlClient
+    postBuildScripts:
+      - name: Synchronize Bundled Presets
+        basedOnDependencyAnalysis: false
+        script: bash "$SRCROOT/Tools/Development/sync_bundled_extensions.sh"
+      - name: Embed Author CLI
+        basedOnDependencyAnalysis: false
+        script: bash "$SRCROOT/Tools/Development/embed_author_cli.sh"
+      - name: Embed Settings Helper
+        basedOnDependencyAnalysis: false
+        script: |
+          mkdir -p "$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/Helpers"
+          rm -rf "$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/Helpers/SpiraSettings.app"
+          ditto "$BUILT_PRODUCTS_DIR/SpiraSettings.app" "$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/Helpers/SpiraSettings.app"
+    preBuildScripts:
+      - name: Embed Build Identity
+        basedOnDependencyAnalysis: false
+        inputFiles:
+          - $(SRCROOT)/.git
+          - $(SRCROOT)/Spira
+          - $(SRCROOT)/Packages/SpiraExtensionKit/Sources
+          - $(SRCROOT)/Packages/SpiraExtensionKit/Package.swift
+          - $(SRCROOT)/Tools/Development
+          - $(SRCROOT)/Tools/Extensions
+          - $(SRCROOT)/Tools/Localization
+          - $(SRCROOT)/Tools/Release
+          - $(SRCROOT)/project.yml
+          - $(SRCROOT)/release/distribution/update-settings.json
+          - $(SRCROOT)/devkit-project.json
+          - $(SRCROOT)/devkit-lock.json
+          - $(SRCROOT)/spira-devkit.json
+        outputFiles:
+          - $(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/SpiraBuildIdentity.json
+        script: python3 "$SRCROOT/Tools/Development/write_build_identity.py" --output "$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/SpiraBuildIdentity.json"
+      - name: Validate Update Configuration
+        basedOnDependencyAnalysis: false
+        script: python3 "$SRCROOT/Tools/Release/update_settings.py" --validate-build
+      - name: Validate Bundled Packages
+        basedOnDependencyAnalysis: false
+        script: |
+          bash "$SRCROOT/Tools/Extensions/validate_bundled.sh"
+      - name: Validate Localization
+        basedOnDependencyAnalysis: false
+        script: |
+          /usr/bin/python3 "$SRCROOT/Tools/Localization/check.py"
+    sources:
+      - path: Spira/App
+        excludes:
+          - Settings/SettingsHelperCoordinator.swift
+          - Settings/SettingsHelperSession.swift
+          - Settings/SettingsLiveComposition.swift
+          - Settings/SettingsAppIconProvider.swift
+          - Settings/SettingsWorkspaceWindow.swift
+      - path: Spira/Domain
+      - path: Spira/Gesture
+      - path: Spira/Interaction
+      - path: Spira/Actions
+      - path: Spira/Configuration
+      - path: Spira/Localization
+      - path: Spira/Diagnostics
+      - path: Spira/Platform
+        excludes: [Spira-Bridging-Header.h, Hardware/MultitouchTypes.h]
+      - path: Spira/UI/DesignSystem
+      - path: Spira/UI/Layout
+      - path: Spira/UI/Feedback
+        excludes: [Backdrop/FocusBlurTypes.h]
+      - path: Spira/UI/Onboarding/State
+      - path: Spira/Resources
+        excludes: [Extensions, Models, Onboarding]
+      - path: Spira/Resources/Extensions
+        type: folder
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CLANG_ENABLE_OBJC_WEAK: YES
+        DEAD_CODE_STRIPPING: YES
+        # The localization validator scans source trees across the repository.
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        PRODUCT_NAME: Spira
+        LD_RUNPATH_SEARCH_PATHS: '$(inherited) @executable_path/../Frameworks'
+        INFOPLIST_KEY_CFBundleDisplayName: Spira
+        INFOPLIST_KEY_LSMinimumSystemVersion: '26.0'
+  SpiraCoreTests:
+    type: bundle.unit-test
+    platform: macOS
+    dependencies:
+      - package: SpiraExtensionKit
+        product: SpiraExtensionKit
+    sources:
+      - path: SpiraTests/Core/Isolated
+      - path: Spira/Domain/Support/SpiraInstancePolicy.swift
+      - path: Spira/Domain/Input/ThreeFingerDragRelease.swift
+      - path: Spira/Domain/Startup/RuntimeLaunchPolicy.swift
+      - path: Spira/Domain/Startup/TouchInputReadiness.swift
+      - path: Spira/Actions/ContinuousActionSession.swift
+      - path: Spira/Actions/ShuttleActionSession.swift
+      - path: Spira/Actions/ExecutionPolicy.swift
+      - path: Spira/Domain/Gestures
+      - path: Spira/Domain/Actions
+      - path: Spira/Domain/Profiles
+      - path: Spira/Gesture
+      - path: Spira/Interaction
+      - path: Spira/Domain/Input/TouchFrame.swift
+      - path: Spira/Domain/Input/GestureCancellationReason.swift
+      - path: Spira/Domain/Input/InteractionInputPolicy.swift
+      - path: Spira/Domain/Input/TrackpadObservationSnapshot.swift
+      - path: Spira/Domain/Support/BuiltInName.swift
+      - path: Spira/Domain/Support/NativeWireValidation.swift
+      - path: Spira/Domain/Support/ContentAppearanceState.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: tw.com.prizm.spira.core-tests
+        PRODUCT_NAME: SpiraCoreTests
+        PRODUCT_MODULE_NAME: SpiraCoreTests
+        SWIFT_OBJC_BRIDGING_HEADER: ""
+  SpiraSDKContractTests:
+    type: bundle.unit-test
+    platform: macOS
+    dependencies:
+      - package: SpiraExtensionKit
+        product: SpiraExtensionKit
+    sources:
+      - path: Packages/SpiraExtensionKit/Tests/SpiraExtensionKitTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: tw.com.prizm.spira.sdk-contract-tests
+        PRODUCT_NAME: SpiraSDKContractTests
+        PRODUCT_MODULE_NAME: SpiraSDKContractTests
+        SWIFT_OBJC_BRIDGING_HEADER: ""
+  SpiraFrontendTests:
+    type: bundle.unit-test
+    platform: macOS
+    dependencies:
+      - package: SpiraExtensionKit
+        product: SpiraExtensionKit
+    sources:
+      - path: SpiraTests
+        includes: [Features/Settings/Isolated/**, Presentation/Isolated/**, Features/BooleanAssertions.swift]
+      - path: Spira/UI/Feedback/Backdrop/FeedbackBackdropStyle.swift
+      - path: Spira/UI/Feedback/Presentation/FeedbackPresentationPlan.swift
+      - path: Spira/UI/Feedback/Presentation/FeedbackSampling.swift
+      - path: Spira/UI/Feedback/Layout/FeedbackCanvasLayout.swift
+      - path: Spira/UI/Feedback/Layout/FeedbackContentLayout.swift
+      - path: Spira/UI/Feedback/Layout/FeedbackWindowPlacement.swift
+      - path: Spira/Configuration/Preferences/AppPreference.swift
+      - path: Spira/Domain/Support/AppAppearanceMode.swift
+      - path: Spira/Domain/Support/AppLanguageMode.swift
+      - path: Spira/UI/Settings/State/ActionEditingSession.swift
+      - path: Spira/UI/Settings/State/SettingsSubmissionLifecycle.swift
+      - path: Spira/UI/Settings/State/RaycastEditorDraft.swift
+      - path: Spira/UI/Settings/State/ShortcutRecordingState.swift
+      - path: Spira/Domain/Actions/SpiraAction.swift
+      - path: Spira/Domain/Actions/GestureActionSlot.swift
+      - path: Spira/Domain/Actions/Windows/WindowGeometry.swift
+      - path: Spira/Domain/Support/NativeWireValidation.swift
+      - path: Spira/Domain/Support/ContentAppearanceState.swift
+      - path: Spira/Domain/Support/BuiltInName.swift
+      - path: Spira/Domain/Support/RingAppearanceValue.swift
+      - path: Spira/Domain/Gestures/DialSelection.swift
+      - path: Spira/Domain/Gestures/RotationSettings.swift
+      - path: Spira/UI/Layout/SpiraWorkspaceMetrics.swift
+      - path: Spira/UI/Layout/SpiraPageSwipeSequence.swift
+      - path: Spira/UI/Feedback/Windows/WindowDestinationMotion.swift
+      - path: Spira/UI/Feedback/Dial/BubbleLayout.swift
+      - path: Spira/UI/Feedback/Dial/DialFeedbackLayout.swift
+      - path: Spira/UI/Feedback/Layout/FeedbackComponentLayout.swift
+      - path: Spira/UI/Settings/Trackpad/Motion/TrackpadExpansionState.swift
+      - path: Spira/UI/Settings/Trackpad/Motion/TrackpadMotionState.swift
+      - path: Spira/UI/Settings/Trackpad/Motion/TrackpadPresentationTuning.swift
+      - path: Spira/UI/Settings/Trackpad/Geometry/TrackpadCanvasLayout.swift
+      - path: Spira/UI/Settings/Trackpad/Geometry/TrackpadSurfaceCalibration.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: tw.com.prizm.spira.frontend-tests
+        PRODUCT_NAME: SpiraFrontendTests
+        PRODUCT_MODULE_NAME: SpiraFrontendTests
+        SWIFT_OBJC_BRIDGING_HEADER: ""
+  SpiraTests:
+    type: bundle.unit-test
+    platform: macOS
+    dependencies:
+      - package: SpiraExtensionKit
+        product: SpiraExtensionKit
+      - package: SpiraExtensionKit
+        product: SpiraExtensionIO
+      - package: SpiraExtensionKit
+        product: SpiraControlClient
+    sources:
+      - path: Spira/UI/Settings/General/CommandLineToolsModel.swift
+      - path: Spira/Platform/CLI/CommandEntryInstallation.swift
+      - path: SpiraTests
+        excludes: [Core/Isolated, Features/Settings/Isolated, Presentation/Isolated]
+      - path: Spira/Localization
+      - path: Spira/Resources/Localization
+      - path: Spira/Diagnostics
+      - path: Spira/App/Automation/ConfigurationControlService.swift
+      - path: Spira/App/Updates/AppUpdatePresentation.swift
+      - path: Spira/App/Settings/ShortcutTestService.swift
+      - path: Spira/App/Settings/SettingsServiceConnection.swift
+      - path: Spira/App/Settings/SettingsPreferenceContract.swift
+      - path: Spira/App/Settings/SettingsHelperTermination.swift
+      - path: Spira/App/Settings/SettingsWorkspaceWindow.swift
+      - path: Spira/App/Settings/SpiraStatusMenu.swift
+      - path: Spira/App/InteractionUpdateCoalescer.swift
+      - path: Spira/App/ContinuousActionDriver.swift
+      - path: Spira/App/Startup
+      - path: Spira/UI/Onboarding/State
+      - path: Spira/UI/Settings/State
+      - path: Spira/UI/Settings/Actions/ShortcutRecorderView.swift
+      - path: Spira/UI/Layout/SpiraPageStack.swift
+      - path: Spira/UI/Layout/SpiraPageSwipeSequence.swift
+      - path: Spira/UI/Layout/SpiraWorkspaceMetrics.swift
+      - path: Spira/UI/DesignSystem/SpiraColors.swift
+      - path: Spira/UI/DesignSystem/SpiraNameText.swift
+      - path: Spira/UI/DesignSystem/SpiraSlider.swift
+      - path: Spira/UI/DesignSystem/SpiraSettingsRows.swift
+      - path: Spira/UI/DesignSystem/SpiraSettingsNavigationRow.swift
+      - path: Spira/UI/DesignSystem/SpiraIcon.swift
+      - path: Spira/UI/DesignSystem/SpiraSVGPathView.swift
+      - path: Spira/UI/Feedback/Backdrop/FloatingFeedbackStyle.swift
+      - path: Spira/UI/Settings/Trackpad/Geometry
+      - path: Spira/UI/Settings/Trackpad/Motion
+      - path: Spira/UI/Settings/Trackpad/Presentation/TrackpadPresentationSnapshot.swift
+      - path: Spira/UI/Settings/Trackpad/Presentation/TrackpadTouchDisplayModel.swift
+      - path: Spira/UI/Settings/Trackpad/Rendering/TrackpadRealityHost.swift
+      - path: Spira/UI/Settings/Trackpad/Rendering/TrackpadRenderingVisibility.swift
+      - path: Spira/UI/Settings/Trackpad/Rendering/TrackpadAssetLoader.swift
+      - path: Spira/UI/Settings/Trackpad/Rendering/TrackpadContactEntities.swift
+      - path: Spira/UI/Settings/Trackpad/Rendering/TrackpadSceneController.swift
+      - path: Spira/Resources/Models
+      - path: Spira/Resources/Extensions
+        type: folder
+      - path: Spira/Domain
+      - path: Spira/Gesture
+      - path: Spira/Configuration
+      - path: Spira/Interaction
+      - path: Spira/Actions
+      - path: Spira/Platform/Actions
+      - path: Spira/Platform/Applications
+      - path: Spira/Platform/Controls
+      - path: Spira/Platform/Input/ScrollSuppressor.swift
+      - path: Spira/Platform/Automation
+      - path: Spira/UI/Feedback/Layout/TrackFeedbackLayout.swift
+      - path: Spira/UI/Feedback/Layout/TrackRailGeometry.swift
+      - path: Spira/UI/Feedback/Layout/TrackStageCounts.swift
+      - path: Spira/UI/Feedback/Windows/WindowDestinationMotion.swift
+      - path: Spira/UI/Feedback/Windows/WindowDestinationOutline.swift
+      - path: Spira/App/Presentation/NativeWindowDestinationController.swift
+      - path: Spira/UI/Feedback/Layout/FeedbackContentLayout.swift
+      - path: Spira/UI/Feedback/Track/GestureFeedbackTuning.swift
+      - path: Spira/UI/Feedback/Dial/CommandRingModel.swift
+      - path: Spira/UI/Feedback/Dial/RingMotion.swift
+      - path: Spira/UI/Feedback/Hosting/FeedbackPanelHost.swift
+      - path: Spira/UI/Feedback/Hosting/GestureOverlayPanel.swift
+      - path: Spira/UI/Feedback/Presentation/GestureFeedbackState.swift
+      - path: Spira/UI/Feedback/Dial/BubbleLayout.swift
+      - path: Spira/UI/Feedback/Backdrop/FeedbackFocusMaskRenderer.swift
+      - path: Spira/UI/Feedback/Backdrop/FeedbackBackdropStyle.swift
+      - path: Spira/UI/Feedback/Layout/FeedbackCanvasLayout.swift
+      - path: Spira/UI/Feedback/Layout/FeedbackWindowPlacement.swift
+      - path: Spira/UI/Feedback/Presentation/FeedbackPresentationPlan.swift
+      - path: Spira/UI/Feedback/Layout/FeedbackComponentLayout.swift
+      - path: Spira/UI/Feedback/Presentation/FeedbackSampling.swift
+      - path: Spira/UI/Feedback/Dial/DialFeedbackLayout.swift
+      - path: Spira/UI/Feedback/Dial/RingAppearance.swift
+    settings:
+      base:
+        CLANG_ENABLE_OBJC_WEAK: YES
+        DEAD_CODE_STRIPPING: YES
+        PRODUCT_BUNDLE_IDENTIFIER: tw.com.prizm.spira.tests
+        PRODUCT_NAME: SpiraTests
+        PRODUCT_MODULE_NAME: SpiraTests
+        SWIFT_OBJC_BRIDGING_HEADER: ""
+  SpiraSettings:
+    templates: [SettingsHelperProduct]
+    settings:
+      base:
+        SKIP_INSTALL: YES
+        PRODUCT_NAME: SpiraSettings
+        PRODUCT_BUNDLE_IDENTIFIER: tw.com.prizm.spira.settings
+  SpiraSettingsValidation:
+    templates: [SettingsHelperProduct]
+    sources:
+      - path: Tools/SettingsIsolation/SettingsHelperValidation.swift
+    settings:
+      base:
+        PRODUCT_NAME: SpiraSettingsValidation
+        PRODUCT_BUNDLE_IDENTIFIER: tw.com.prizm.spira.settings-validation
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: '$(inherited) SETTINGS_HELPER SETTINGS_VALIDATION'
+        ONLY_ACTIVE_ARCH: YES
+  SpiraSettingsIntegrationHost:
+    type: application
+    platform: macOS
+    dependencies:
+      - package: Sparkle
+      - package: SpiraExtensionKit
+        product: SpiraExtensionKit
+      - package: SpiraExtensionKit
+        product: SpiraExtensionIO
+      - package: SpiraExtensionKit
+        product: SpiraControlClient
+      - target: SpiraSettingsValidation
+        embed: false
+        link: false
+    sources:
+      - path: Tools/SettingsIsolation/SettingsIntegrationApp.swift
+      - path: Tools/SettingsIsolation/SettingsIntegrationHost.swift
+      - path: Spira
+        excludes:
+          - App/SpiraApp.swift
+          - App/AppCoordinator.swift
+          - Platform/Automation/ConfigurationControlServer.swift
+          - Platform/Spira-Bridging-Header.h
+          - Platform/Hardware/MultitouchTypes.h
+          - UI/Feedback/Backdrop/FocusBlurTypes.h
+          - Resources/Extensions
+      - path: Spira/Resources/Extensions
+        type: folder
+    preBuildScripts:
+      - name: Embed Build Identity
+        basedOnDependencyAnalysis: false
+        inputFiles:
+          - $(SRCROOT)/.git
+          - $(SRCROOT)/Spira
+          - $(SRCROOT)/Packages/SpiraExtensionKit/Sources
+          - $(SRCROOT)/Packages/SpiraExtensionKit/Package.swift
+          - $(SRCROOT)/Tools/Development
+          - $(SRCROOT)/Tools/Extensions
+          - $(SRCROOT)/Tools/Localization
+          - $(SRCROOT)/Tools/Release
+          - $(SRCROOT)/project.yml
+          - $(SRCROOT)/release/distribution/update-settings.json
+          - $(SRCROOT)/devkit-project.json
+          - $(SRCROOT)/devkit-lock.json
+          - $(SRCROOT)/spira-devkit.json
+        outputFiles:
+          - $(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/SpiraBuildIdentity.json
+        script: python3 "$SRCROOT/Tools/Development/write_build_identity.py" --output "$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/SpiraBuildIdentity.json"
+    postBuildScripts:
+      - name: Embed Validation Settings Helper
+        basedOnDependencyAnalysis: false
+        script: |
+          mkdir -p "$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/Helpers"
+          rm -rf "$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/Helpers/SpiraSettingsValidation.app"
+          ditto "$BUILT_PRODUCTS_DIR/SpiraSettingsValidation.app" "$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/Helpers/SpiraSettingsValidation.app"
+    settings:
+      base:
+        PRODUCT_NAME: SpiraSettingsIntegrationHost
+        PRODUCT_BUNDLE_IDENTIFIER: tw.com.prizm.spira.settings-integration-host
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CLANG_ENABLE_OBJC_WEAK: YES
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        LD_RUNPATH_SEARCH_PATHS: '$(inherited) @executable_path/../Frameworks'
+        INFOPLIST_KEY_CFBundleDisplayName: Spira
+        ENABLE_TESTABILITY: NO
+        ONLY_ACTIVE_ARCH: YES
+        SWIFT_EMIT_LOC_STRINGS: NO
+schemes:
+  Spira:
+    management:
+      shared: true
+      isShown: true
+      orderHint: 0
+    build:
+      targets:
+        Spira: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - SpiraTests
+        - SpiraCoreTests
+        - SpiraSDKContractTests
+        - SpiraFrontendTests
+
+  Spira Settings Integration:
+    management:
+      shared: true
+      isShown: false
+      orderHint: 1
+    build:
+      targets:
+        SpiraSettingsIntegrationHost: all
+    run:
+      config: Release
+
+  Spira Logic:
+    management:
+      shared: true
+      isShown: false
+      orderHint: 3
+    build:
+      targets:
+        SpiraCoreTests: [test]
+        SpiraSDKContractTests: [test]
+    test:
+      config: Debug
+      targets:
+        - SpiraCoreTests
+        - SpiraSDKContractTests
+
+  Spira Native Tests:
+    management:
+      shared: true
+      isShown: false
+      orderHint: 5
+    build:
+      targets:
+        SpiraTests: [test]
+        SpiraCoreTests: [test]
+        SpiraSDKContractTests: [test]
+        SpiraFrontendTests: [test]
+    test:
+      config: Debug
+      targets:
+        - SpiraTests
+        - SpiraCoreTests
+        - SpiraSDKContractTests
+        - SpiraFrontendTests
+
+  Spira Frontend:
+    management:
+      shared: true
+      isShown: false
+      orderHint: 6
+    build:
+      targets:
+        SpiraFrontendTests: [test]
+    test:
+      config: Debug
+      targets:
+        - SpiraFrontendTests

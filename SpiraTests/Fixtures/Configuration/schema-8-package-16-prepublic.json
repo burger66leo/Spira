@@ -1,0 +1,3625 @@
+{
+  "edgeTriggerSize" : {
+    "depth" : 0.08,
+    "length" : 0.25
+  },
+  "profiles" : [
+    {
+      "dial" : {
+        "mode" : "custom",
+        "settings" : {
+          "appearance" : {
+            "icon" : "sparkles"
+          },
+          "definition" : {
+            "actionIDs" : [
+              "default.finder",
+              "default.terminal",
+              "default.screenshot"
+            ],
+            "mode" : "rotary",
+            "presentation" : "ring"
+          },
+          "hapticEnabled" : true,
+          "localActions" : [
+            {
+              "appearance" : {
+                "icon" : "folder.fill"
+              },
+              "configuration" : {
+                "bundleIdentifier" : "com.apple.finder",
+                "type" : "launchApplication"
+              },
+              "id" : "default.finder",
+              "isEnabled" : true,
+              "name" : "Open Finder",
+              "origin" : {
+                "contentID" : "default.finder",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.starter",
+                "packageVersion" : "1.0.3"
+              },
+              "scope" : {
+                "kind" : "universal"
+              },
+              "title" : {
+                "de" : "Finder öffnen",
+                "en" : "Open Finder",
+                "es" : "Abrir Finder",
+                "fr" : "Ouvrir Finder",
+                "it" : "Apri Finder",
+                "ja" : "Finder を開く",
+                "zh-Hans" : "打开 Finder",
+                "zh-Hant" : "開啟 Finder"
+              }
+            },
+            {
+              "appearance" : {
+                "icon" : "terminal.fill"
+              },
+              "configuration" : {
+                "bundleIdentifier" : "com.apple.Terminal",
+                "type" : "launchApplication"
+              },
+              "id" : "default.terminal",
+              "isEnabled" : true,
+              "name" : "Open Terminal",
+              "origin" : {
+                "contentID" : "default.terminal",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.starter",
+                "packageVersion" : "1.0.3"
+              },
+              "scope" : {
+                "kind" : "universal"
+              },
+              "title" : {
+                "de" : "Terminal öffnen",
+                "en" : "Open Terminal",
+                "es" : "Abrir Terminal",
+                "fr" : "Ouvrir Terminal",
+                "it" : "Apri Terminal",
+                "ja" : "Terminal を開く",
+                "zh-Hans" : "打开终端",
+                "zh-Hant" : "開啟終端機"
+              }
+            },
+            {
+              "appearance" : {
+                "icon" : "camera.viewfinder"
+              },
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘⇧5",
+                  "keyCode" : 23,
+                  "modifiers" : [
+                    "command",
+                    "shift"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "id" : "default.screenshot",
+              "isEnabled" : true,
+              "name" : "Screenshot",
+              "origin" : {
+                "contentID" : "default.screenshot",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.starter",
+                "packageVersion" : "1.0.3"
+              },
+              "scope" : {
+                "kind" : "universal"
+              },
+              "title" : {
+                "de" : "Bildschirmfoto",
+                "en" : "Screenshot",
+                "es" : "Captura de pantalla",
+                "fr" : "Capture d'écran",
+                "it" : "Screenshot",
+                "ja" : "スクリーンショット",
+                "zh-Hans" : "截屏",
+                "zh-Hant" : "截圖"
+              }
+            }
+          ],
+          "origin" : {
+            "contentID" : "starter.basic",
+            "contentKind" : "gesture",
+            "packageID" : "app.spira.starter",
+            "packageVersion" : "1.0.3"
+          },
+          "scope" : {
+            "kind" : "universal"
+          }
+        }
+      },
+      "edges" : {
+        "bottom" : {
+          "mode" : "custom",
+          "settings" : {
+            "appearance" : {
+              "icon" : "speaker.wave.2.fill"
+            },
+            "armingSeconds" : 0.27,
+            "axis" : "horizontal",
+            "editingPolicy" : {
+              "actionRequirements" : {
+                "frozen.b0.0" : {
+                  "type" : "volume"
+                }
+              },
+              "allowsStructuralChanges" : false,
+              "defaultValueMapping" : {
+                "maximum" : 1,
+                "minimum" : 0
+              },
+              "valueMappingPresets" : [
+                {
+                  "id" : "smooth",
+                  "title" : {
+                    "de" : "Volle Reichweite",
+                    "en" : "Full range",
+                    "es" : "Rango completo",
+                    "fr" : "Gamme complète",
+                    "it" : "Gamma completa",
+                    "ja" : "全範囲",
+                    "zh-Hans" : "完整范围",
+                    "zh-Hant" : "完整範圍"
+                  },
+                  "valueMapping" : {
+                    "maximum" : 1,
+                    "minimum" : 0
+                  }
+                },
+                {
+                  "id" : "quiet",
+                  "title" : {
+                    "de" : "Ruhiger Bereich",
+                    "en" : "Quiet range",
+                    "es" : "Rango silencioso",
+                    "fr" : "Plage silencieuse",
+                    "it" : "Intervallo silenzioso",
+                    "ja" : "静かな範囲",
+                    "zh-Hans" : "安静范围",
+                    "zh-Hant" : "安靜範圍"
+                  },
+                  "valueMapping" : {
+                    "maximum" : 0.4,
+                    "minimum" : 0.1
+                  }
+                }
+              ]
+            },
+            "fingerCount" : 1,
+            "freezePointer" : false,
+            "hapticEnabled" : false,
+            "id" : "bottom",
+            "interaction" : {
+              "control" : {
+                "actionID" : "frozen.b0.0",
+                "fullRangeDistance" : 0.8,
+                "valueMapping" : {
+                  "maximum" : 1,
+                  "minimum" : 0
+                }
+              },
+              "mode" : "continuous",
+              "presentation" : "rail"
+            },
+            "localActions" : [
+              {
+                "appearance" : {
+                  "icon" : "speaker.wave.2.fill"
+                },
+                "configuration" : {
+                  "type" : "volume"
+                },
+                "id" : "frozen.b0.0",
+                "isEnabled" : true,
+                "name" : "Volume",
+                "origin" : {
+                  "contentID" : "control.volume",
+                  "contentKind" : "operation",
+                  "packageID" : "org.example.frozen-volume",
+                  "packageVersion" : "1.0.0"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Lautstärke",
+                  "en" : "Volume",
+                  "es" : "Volumen",
+                  "fr" : "Volume",
+                  "it" : "Volume",
+                  "ja" : "音量",
+                  "zh-Hans" : "音量",
+                  "zh-Hant" : "音量"
+                }
+              }
+            ],
+            "neutralDistance" : 0.17,
+            "origin" : {
+              "contentID" : "volume",
+              "contentKind" : "gesture",
+              "packageID" : "org.example.frozen-volume",
+              "packageVersion" : "1.0.0"
+            },
+            "scope" : {
+              "kind" : "universal"
+            },
+            "startRect" : {
+              "height" : 0.12,
+              "width" : 0.25,
+              "x" : 0.375,
+              "y" : 0
+            },
+            "startRegion" : "bottom",
+            "suggestedTriggerDefaults" : {
+              "armingSeconds" : 0.31,
+              "freezePointer" : false,
+              "hapticEnabled" : false
+            },
+            "triggerSizeOverride" : {
+              "depth" : 0.12,
+              "length" : 0.25
+            }
+          }
+        },
+        "left" : {
+          "mode" : "custom",
+          "settings" : {
+            "appearance" : {
+              "icon" : "macwindow"
+            },
+            "armingSeconds" : 0,
+            "axis" : "vertical",
+            "editingPolicy" : {
+              "actionRequirements" : {
+                "window.fill" : {
+                  "command" : "maximize",
+                  "type" : "windowCommand"
+                },
+                "window.restore" : {
+                  "command" : "restore",
+                  "type" : "windowCommand"
+                }
+              },
+              "allowsStructuralChanges" : false
+            },
+            "fingerCount" : 1,
+            "freezePointer" : true,
+            "hapticEnabled" : true,
+            "id" : "left",
+            "interaction" : {
+              "mode" : "staged",
+              "presentation" : "regions",
+              "stages" : [
+                {
+                  "negativeActionID" : "window.restore",
+                  "positiveActionID" : "window.fill",
+                  "threshold" : 0.1
+                }
+              ]
+            },
+            "localActions" : [
+              {
+                "appearance" : {
+                  "icon" : "macwindow"
+                },
+                "configuration" : {
+                  "command" : "restore",
+                  "type" : "windowCommand"
+                },
+                "id" : "window.restore",
+                "isEnabled" : true,
+                "name" : "Restore",
+                "origin" : {
+                  "contentID" : "window.restore",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.3"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Wiederherstellen",
+                  "en" : "Restore",
+                  "es" : "Restaurar",
+                  "fr" : "Restaurer",
+                  "it" : "Ripristina",
+                  "ja" : "復元",
+                  "zh-Hans" : "恢复",
+                  "zh-Hant" : "還原"
+                }
+              },
+              {
+                "appearance" : {
+                  "icon" : "macwindow"
+                },
+                "configuration" : {
+                  "command" : "maximize",
+                  "type" : "windowCommand"
+                },
+                "id" : "window.fill",
+                "isEnabled" : true,
+                "name" : "Fill Screen",
+                "origin" : {
+                  "contentID" : "window.fill",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.3"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Arbeitsbereich füllen",
+                  "en" : "Fill Work Area",
+                  "es" : "Rellenar área de trabajo",
+                  "fr" : "Remplir la zone de travail",
+                  "it" : "Riempi area di lavoro",
+                  "ja" : "作業エリアを埋める",
+                  "zh-Hans" : "填满工作区",
+                  "zh-Hant" : "填滿工作區"
+                }
+              }
+            ],
+            "neutralDistance" : 0.03,
+            "origin" : {
+              "contentID" : "size",
+              "contentKind" : "gesture",
+              "packageID" : "app.spira.windows",
+              "packageVersion" : "1.4.3"
+            },
+            "scope" : {
+              "kind" : "universal"
+            },
+            "startRect" : {
+              "height" : 0.2,
+              "width" : 0.08,
+              "x" : 0,
+              "y" : 0.4
+            },
+            "startRegion" : "left"
+          }
+        },
+        "right" : {
+          "mode" : "custom",
+          "settings" : {
+            "appearance" : {
+              "icon" : "macwindow"
+            },
+            "armingSeconds" : 0,
+            "axis" : "vertical",
+            "editingPolicy" : {
+              "actionRequirements" : {
+                "default.right.window.fill" : {
+                  "command" : "maximize",
+                  "type" : "windowCommand"
+                },
+                "default.right.window.restore" : {
+                  "command" : "restore",
+                  "type" : "windowCommand"
+                }
+              },
+              "allowsStructuralChanges" : false
+            },
+            "fingerCount" : 1,
+            "freezePointer" : true,
+            "hapticEnabled" : true,
+            "id" : "right",
+            "interaction" : {
+              "mode" : "staged",
+              "presentation" : "regions",
+              "stages" : [
+                {
+                  "negativeActionID" : "default.right.window.restore",
+                  "positiveActionID" : "default.right.window.fill",
+                  "threshold" : 0.1
+                }
+              ]
+            },
+            "localActions" : [
+              {
+                "appearance" : {
+                  "icon" : "macwindow"
+                },
+                "configuration" : {
+                  "command" : "restore",
+                  "type" : "windowCommand"
+                },
+                "id" : "default.right.window.restore",
+                "isEnabled" : true,
+                "name" : "Restore",
+                "origin" : {
+                  "contentID" : "window.restore",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.3"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Wiederherstellen",
+                  "en" : "Restore",
+                  "es" : "Restaurar",
+                  "fr" : "Restaurer",
+                  "it" : "Ripristina",
+                  "ja" : "復元",
+                  "zh-Hans" : "恢复",
+                  "zh-Hant" : "還原"
+                }
+              },
+              {
+                "appearance" : {
+                  "icon" : "macwindow"
+                },
+                "configuration" : {
+                  "command" : "maximize",
+                  "type" : "windowCommand"
+                },
+                "id" : "default.right.window.fill",
+                "isEnabled" : true,
+                "name" : "Fill Screen",
+                "origin" : {
+                  "contentID" : "window.fill",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.3"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Arbeitsbereich füllen",
+                  "en" : "Fill Work Area",
+                  "es" : "Rellenar área de trabajo",
+                  "fr" : "Remplir la zone de travail",
+                  "it" : "Riempi area di lavoro",
+                  "ja" : "作業エリアを埋める",
+                  "zh-Hans" : "填满工作区",
+                  "zh-Hant" : "填滿工作區"
+                }
+              }
+            ],
+            "neutralDistance" : 0.03,
+            "origin" : {
+              "contentID" : "size",
+              "contentKind" : "gesture",
+              "packageID" : "app.spira.windows",
+              "packageVersion" : "1.4.3"
+            },
+            "scope" : {
+              "kind" : "universal"
+            },
+            "startRect" : {
+              "height" : 0.2,
+              "width" : 0.08,
+              "x" : 0.92,
+              "y" : 0.4
+            },
+            "startRegion" : "right"
+          }
+        },
+        "top" : {
+          "mode" : "custom",
+          "settings" : {
+            "appearance" : {
+              "icon" : "macwindow"
+            },
+            "armingSeconds" : 0.11,
+            "axis" : "horizontal",
+            "editingPolicy" : {
+              "actionRequirements" : {
+                "window.leftHalf" : {
+                  "command" : "left-half",
+                  "type" : "windowCommand"
+                },
+                "window.leftThird" : {
+                  "command" : "left-third",
+                  "type" : "windowCommand"
+                },
+                "window.leftTwoThirds" : {
+                  "command" : "left-two-thirds",
+                  "type" : "windowCommand"
+                },
+                "window.rightHalf" : {
+                  "command" : "right-half",
+                  "type" : "windowCommand"
+                },
+                "window.rightThird" : {
+                  "command" : "right-third",
+                  "type" : "windowCommand"
+                },
+                "window.rightTwoThirds" : {
+                  "command" : "right-two-thirds",
+                  "type" : "windowCommand"
+                }
+              },
+              "allowsStructuralChanges" : false
+            },
+            "fingerCount" : 1,
+            "freezePointer" : true,
+            "hapticEnabled" : false,
+            "id" : "top",
+            "interaction" : {
+              "mode" : "staged",
+              "presentation" : "regions",
+              "stages" : [
+                {
+                  "negativeActionID" : "window.leftTwoThirds",
+                  "positiveActionID" : "window.rightTwoThirds",
+                  "threshold" : 0.1
+                },
+                {
+                  "negativeActionID" : "window.leftHalf",
+                  "positiveActionID" : "window.rightHalf",
+                  "threshold" : 0.23333333333333334
+                },
+                {
+                  "negativeActionID" : "window.leftThird",
+                  "positiveActionID" : "window.rightThird",
+                  "threshold" : 0.3666666666666667
+                }
+              ]
+            },
+            "localActions" : [
+              {
+                "appearance" : {
+                  "icon" : "macwindow"
+                },
+                "configuration" : {
+                  "command" : "left-two-thirds",
+                  "type" : "windowCommand"
+                },
+                "id" : "window.leftTwoThirds",
+                "isEnabled" : true,
+                "name" : "Left Two Thirds",
+                "origin" : {
+                  "contentID" : "window.leftTwoThirds",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.3"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Linke zwei Drittel",
+                  "en" : "Left Two Thirds",
+                  "es" : "Dos tercios izquierdos",
+                  "fr" : "Deux tiers gauche",
+                  "it" : "Due terzi a sinistra",
+                  "ja" : "左三分の二",
+                  "zh-Hans" : "左侧三分之二",
+                  "zh-Hant" : "左側三分之二"
+                }
+              },
+              {
+                "appearance" : {
+                  "icon" : "macwindow"
+                },
+                "configuration" : {
+                  "command" : "left-half",
+                  "type" : "windowCommand"
+                },
+                "id" : "window.leftHalf",
+                "isEnabled" : true,
+                "name" : "Left Half",
+                "origin" : {
+                  "contentID" : "window.leftHalf",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.3"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Linke Hälfte",
+                  "en" : "Left Half",
+                  "es" : "Mitad izquierda",
+                  "fr" : "Moitié gauche",
+                  "it" : "Metà sinistra",
+                  "ja" : "左半分",
+                  "zh-Hans" : "左半屏",
+                  "zh-Hant" : "左半部"
+                }
+              },
+              {
+                "appearance" : {
+                  "icon" : "macwindow"
+                },
+                "configuration" : {
+                  "command" : "left-third",
+                  "type" : "windowCommand"
+                },
+                "id" : "window.leftThird",
+                "isEnabled" : true,
+                "name" : "Left Third",
+                "origin" : {
+                  "contentID" : "window.leftThird",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.3"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Linkes Drittel",
+                  "en" : "Left Third",
+                  "es" : "Un tercio izquierdo",
+                  "fr" : "Tiers gauche",
+                  "it" : "Terzo sinistro",
+                  "ja" : "左三分の一",
+                  "zh-Hans" : "左侧三分之一",
+                  "zh-Hant" : "左側三分之一"
+                }
+              },
+              {
+                "appearance" : {
+                  "icon" : "macwindow"
+                },
+                "configuration" : {
+                  "command" : "right-two-thirds",
+                  "type" : "windowCommand"
+                },
+                "id" : "window.rightTwoThirds",
+                "isEnabled" : true,
+                "name" : "Right Two Thirds",
+                "origin" : {
+                  "contentID" : "window.rightTwoThirds",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.3"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Rechte zwei Drittel",
+                  "en" : "Right Two Thirds",
+                  "es" : "Dos tercios derecho",
+                  "fr" : "Deux tiers droit",
+                  "it" : "Due terzi destri",
+                  "ja" : "右三分の二",
+                  "zh-Hans" : "右侧三分之二",
+                  "zh-Hant" : "右側三分之二"
+                }
+              },
+              {
+                "appearance" : {
+                  "icon" : "macwindow"
+                },
+                "configuration" : {
+                  "command" : "right-half",
+                  "type" : "windowCommand"
+                },
+                "id" : "window.rightHalf",
+                "isEnabled" : true,
+                "name" : "Right Half",
+                "origin" : {
+                  "contentID" : "window.rightHalf",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.3"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Rechte Hälfte",
+                  "en" : "Right Half",
+                  "es" : "Mitad derecha",
+                  "fr" : "Moitié droite",
+                  "it" : "Metà destra",
+                  "ja" : "右半分",
+                  "zh-Hans" : "右半屏",
+                  "zh-Hant" : "右半部"
+                }
+              },
+              {
+                "appearance" : {
+                  "icon" : "macwindow"
+                },
+                "configuration" : {
+                  "command" : "right-third",
+                  "type" : "windowCommand"
+                },
+                "id" : "window.rightThird",
+                "isEnabled" : true,
+                "name" : "Right Third",
+                "origin" : {
+                  "contentID" : "window.rightThird",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.windows",
+                  "packageVersion" : "1.4.3"
+                },
+                "scope" : {
+                  "kind" : "universal"
+                },
+                "title" : {
+                  "de" : "Rechtes Drittel",
+                  "en" : "Right Third",
+                  "es" : "Tercio derecho",
+                  "fr" : "Tiers droit",
+                  "it" : "Terzo destro",
+                  "ja" : "右三分の一",
+                  "zh-Hans" : "右侧三分之一",
+                  "zh-Hant" : "右側三分之一"
+                }
+              }
+            ],
+            "neutralDistance" : 0.03,
+            "origin" : {
+              "contentID" : "split",
+              "contentKind" : "gesture",
+              "packageID" : "app.spira.windows",
+              "packageVersion" : "1.4.3"
+            },
+            "scope" : {
+              "kind" : "universal"
+            },
+            "startRect" : {
+              "height" : 0.08,
+              "width" : 0.2,
+              "x" : 0.4,
+              "y" : 0.92
+            },
+            "startRegion" : "top"
+          }
+        }
+      },
+      "id" : "default",
+      "isEnabled" : true
+    },
+    {
+      "bundleIdentifier" : "com.apple.Safari",
+      "dial" : {
+        "mode" : "custom",
+        "settings" : {
+          "appearance" : {
+            "icon" : "safari"
+          },
+          "definition" : {
+            "actionIDs" : [
+              "safari.newTab",
+              "safari.closeTab"
+            ],
+            "mode" : "rotary",
+            "presentation" : "ring"
+          },
+          "hapticEnabled" : true,
+          "localActions" : [
+            {
+              "appearance" : {
+                "icon" : "plus.square.on.square"
+              },
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘T",
+                  "keyCode" : 17,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "id" : "safari.newTab",
+              "isEnabled" : true,
+              "name" : "New Tab",
+              "origin" : {
+                "contentID" : "safari.newTab",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.safari",
+                "packageVersion" : "1.0.3"
+              },
+              "scope" : {
+                "bundleIdentifiers" : [
+                  "com.apple.Safari"
+                ],
+                "kind" : "applications"
+              },
+              "title" : {
+                "de" : "Neuer Tab",
+                "en" : "New Tab",
+                "es" : "Nueva pestaña",
+                "fr" : "Nouvel onglet",
+                "it" : "Nuova Scheda",
+                "ja" : "新しいタブ",
+                "zh-Hans" : "新建标签页",
+                "zh-Hant" : "新增分頁"
+              }
+            },
+            {
+              "appearance" : {
+                "icon" : "xmark.square"
+              },
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘W",
+                  "keyCode" : 13,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "id" : "safari.closeTab",
+              "isEnabled" : true,
+              "name" : "Close Tab",
+              "origin" : {
+                "contentID" : "safari.closeTab",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.safari",
+                "packageVersion" : "1.0.3"
+              },
+              "scope" : {
+                "bundleIdentifiers" : [
+                  "com.apple.Safari"
+                ],
+                "kind" : "applications"
+              },
+              "title" : {
+                "de" : "Tab schließen",
+                "en" : "Close Tab",
+                "es" : "Cerrar Pestaña",
+                "fr" : "Fermer l'onglet",
+                "it" : "Chiudi scheda",
+                "ja" : "タブを閉じる",
+                "zh-Hans" : "关闭标签页",
+                "zh-Hant" : "關閉分頁"
+              }
+            }
+          ],
+          "origin" : {
+            "contentID" : "safari.tabs",
+            "contentKind" : "gesture",
+            "packageID" : "app.spira.safari",
+            "packageVersion" : "1.0.3"
+          },
+          "scope" : {
+            "bundleIdentifiers" : [
+              "com.apple.Safari"
+            ],
+            "kind" : "applications"
+          }
+        }
+      },
+      "edges" : {
+        "bottom" : {
+          "mode" : "inherit"
+        },
+        "left" : {
+          "mode" : "inherit"
+        },
+        "right" : {
+          "mode" : "inherit"
+        },
+        "top" : {
+          "mode" : "inherit"
+        }
+      },
+      "id" : "safari",
+      "isEnabled" : true
+    },
+    {
+      "bundleIdentifier" : "com.apple.finder",
+      "dial" : {
+        "mode" : "custom",
+        "settings" : {
+          "appearance" : {
+            "icon" : "folder"
+          },
+          "definition" : {
+            "actionIDs" : [
+              "finder.dial.1",
+              "finder.dial.2",
+              "finder.dial.3",
+              "finder.dial.4",
+              "finder.dial.5"
+            ],
+            "mode" : "rotary",
+            "presentation" : "ring"
+          },
+          "hapticEnabled" : true,
+          "localActions" : [
+            {
+              "appearance" : {
+                "icon" : "arrow.left"
+              },
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘[",
+                  "keyCode" : 33,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "id" : "finder.dial.1",
+              "isEnabled" : true,
+              "name" : "Back",
+              "origin" : {
+                "contentID" : "back",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.finder",
+                "packageVersion" : "1.1.3"
+              },
+              "scope" : {
+                "bundleIdentifiers" : [
+                  "com.apple.finder"
+                ],
+                "kind" : "applications"
+              },
+              "title" : {
+                "de" : "Zurück",
+                "en" : "Back",
+                "es" : "Atrás",
+                "fr" : "Retour",
+                "it" : "Indietro",
+                "ja" : "戻る",
+                "zh-Hans" : "返回",
+                "zh-Hant" : "返回"
+              }
+            },
+            {
+              "appearance" : {
+                "icon" : "arrow.right"
+              },
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘]",
+                  "keyCode" : 30,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "id" : "finder.dial.2",
+              "isEnabled" : true,
+              "name" : "Forward",
+              "origin" : {
+                "contentID" : "forward",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.finder",
+                "packageVersion" : "1.1.3"
+              },
+              "scope" : {
+                "bundleIdentifiers" : [
+                  "com.apple.finder"
+                ],
+                "kind" : "applications"
+              },
+              "title" : {
+                "de" : "Vorwärts",
+                "en" : "Forward",
+                "es" : "Adelante",
+                "fr" : "Suivant",
+                "it" : "Avanti",
+                "ja" : "進む",
+                "zh-Hans" : "前进",
+                "zh-Hant" : "前進"
+              }
+            },
+            {
+              "appearance" : {
+                "icon" : "terminal"
+              },
+              "configuration" : {
+                "arguments" : [
+                  "-e",
+                  "on directoryForSelection(selectedItems, currentFolder)\n    if (count of selectedItems) > 1 then error \"Select just one file or folder.\" number 1001\n    if (count of selectedItems) is 0 then\n        if currentFolder is missing value then error \"Open a Finder folder or select one item first.\" number 1002\n        set chosenItem to currentFolder\n    else\n        set chosenItem to item 1 of selectedItems\n    end if\n    set itemAlias to chosenItem as alias\n    set itemInfo to info for itemAlias\n    if folder of itemInfo then\n        set directoryPath to POSIX path of itemAlias\n    else\n        set directoryPath to do shell script \"\/usr\/bin\/dirname \" & quoted form of (POSIX path of itemAlias)\n    end if\n    do shell script \"\/bin\/test -d \" & quoted form of directoryPath\n    return directoryPath\nend directoryForSelection\n\non run\n    try\n        if application \"Finder\" is not running then error \"Finder is not running.\" number 1003\n        tell application \"Finder\"\n            if not frontmost then error \"Run this command while Finder is active.\" number 1004\n            set selectedItems to selection as alias list\n            set currentFolder to missing value\n            if (count of selectedItems) is 0 and (count of Finder windows) > 0 then\n                set currentFolder to target of front Finder window as alias\n            end if\n        end tell\n        set directoryPath to my directoryForSelection(selectedItems, currentFolder)\n        do shell script \"\/usr\/bin\/open -b com.apple.Terminal \" & quoted form of directoryPath\n    on error errorMessage number errorNumber\n        display alert \"Finder Dial — Open Terminal\" message errorMessage as warning\n        error errorMessage number errorNumber\n    end try\nend run"
+                ],
+                "executable" : "\/usr\/bin\/osascript",
+                "requiredFiles" : [
+                  "\/usr\/bin\/open",
+                  "\/usr\/bin\/dirname",
+                  "\/bin\/test"
+                ],
+                "type" : "localCommand"
+              },
+              "id" : "finder.dial.3",
+              "isEnabled" : true,
+              "name" : "Open Terminal Here",
+              "origin" : {
+                "contentID" : "open-terminal",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.finder",
+                "packageVersion" : "1.1.3"
+              },
+              "scope" : {
+                "bundleIdentifiers" : [
+                  "com.apple.finder"
+                ],
+                "kind" : "applications"
+              },
+              "title" : {
+                "de" : "Terminal hier öffnen",
+                "en" : "Open Terminal Here",
+                "es" : "Abrir Terminal aquí",
+                "fr" : "Ouvrir Terminal ici",
+                "it" : "Apri Terminale qui",
+                "ja" : "ここでターミナルを開く",
+                "zh-Hans" : "在此打开终端",
+                "zh-Hant" : "在此開啟終端機"
+              }
+            },
+            {
+              "appearance" : {
+                "icon" : "doc.on.clipboard"
+              },
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌥⌘C",
+                  "keyCode" : 8,
+                  "modifiers" : [
+                    "command",
+                    "option"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "id" : "finder.dial.4",
+              "isEnabled" : true,
+              "name" : "Copy Path",
+              "origin" : {
+                "contentID" : "copy-path",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.finder",
+                "packageVersion" : "1.1.3"
+              },
+              "scope" : {
+                "bundleIdentifiers" : [
+                  "com.apple.finder"
+                ],
+                "kind" : "applications"
+              },
+              "title" : {
+                "de" : "Pfad kopieren",
+                "en" : "Copy Path",
+                "es" : "Copiar ruta",
+                "fr" : "Copier le chemin",
+                "it" : "Copia percorso",
+                "ja" : "パスをコピー",
+                "zh-Hans" : "复制路径",
+                "zh-Hant" : "複製路徑"
+              }
+            },
+            {
+              "appearance" : {
+                "icon" : "arrow.up"
+              },
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘↑",
+                  "keyCode" : 126,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "id" : "finder.dial.5",
+              "isEnabled" : true,
+              "name" : "Enclosing Folder",
+              "origin" : {
+                "contentID" : "parent",
+                "contentKind" : "operation",
+                "packageID" : "app.spira.finder",
+                "packageVersion" : "1.1.3"
+              },
+              "scope" : {
+                "bundleIdentifiers" : [
+                  "com.apple.finder"
+                ],
+                "kind" : "applications"
+              },
+              "title" : {
+                "de" : "Übergeordneter Ordner",
+                "en" : "Enclosing Folder",
+                "es" : "Carpeta superior",
+                "fr" : "Dossier parent",
+                "it" : "Cartella superiore",
+                "ja" : "上位フォルダ",
+                "zh-Hans" : "上一级文件夹",
+                "zh-Hant" : "上一層資料夾"
+              }
+            }
+          ],
+          "origin" : {
+            "contentID" : "finder.tools",
+            "contentKind" : "gesture",
+            "packageID" : "app.spira.finder",
+            "packageVersion" : "1.1.3"
+          },
+          "scope" : {
+            "bundleIdentifiers" : [
+              "com.apple.finder"
+            ],
+            "kind" : "applications"
+          }
+        }
+      },
+      "edges" : {
+        "bottom" : {
+          "mode" : "inherit"
+        },
+        "left" : {
+          "mode" : "inherit"
+        },
+        "right" : {
+          "mode" : "inherit"
+        },
+        "top" : {
+          "mode" : "inherit"
+        }
+      },
+      "id" : "finder",
+      "isEnabled" : true
+    },
+    {
+      "bundleIdentifier" : "com.blackmagic-design.DaVinciResolve",
+      "dial" : {
+        "mode" : "inherit"
+      },
+      "edges" : {
+        "bottom" : {
+          "mode" : "inherit"
+        },
+        "left" : {
+          "mode" : "inherit"
+        },
+        "right" : {
+          "mode" : "inherit"
+        },
+        "top" : {
+          "mode" : "disabled",
+          "settings" : {
+            "appearance" : {
+              "icon" : "play.rectangle"
+            },
+            "armingSeconds" : 0.19,
+            "axis" : "horizontal",
+            "editingPolicy" : {
+              "actionRequirements" : {
+                "frozen.b0.2" : {
+                  "shortcut" : {
+                    "display" : "J",
+                    "keyCode" : 38,
+                    "modifiers" : [
+
+                    ]
+                  },
+                  "type" : "keyboardShortcut"
+                },
+                "frozen.b0.3" : {
+                  "shortcut" : {
+                    "display" : "K",
+                    "keyCode" : 40,
+                    "modifiers" : [
+
+                    ]
+                  },
+                  "type" : "keyboardShortcut"
+                },
+                "frozen.b0.4" : {
+                  "shortcut" : {
+                    "display" : "L",
+                    "keyCode" : 37,
+                    "modifiers" : [
+
+                    ]
+                  },
+                  "type" : "keyboardShortcut"
+                }
+              },
+              "allowsStructuralChanges" : false
+            },
+            "fingerCount" : 1,
+            "freezePointer" : false,
+            "hapticEnabled" : true,
+            "id" : "top",
+            "interaction" : {
+              "control" : {
+                "forwardActionID" : "frozen.b0.4",
+                "fullRangeDistance" : 0.36,
+                "reverseActionID" : "frozen.b0.2",
+                "stopActionID" : "frozen.b0.3"
+              },
+              "mode" : "shuttle",
+              "presentation" : "rail"
+            },
+            "localActions" : [
+              {
+                "appearance" : {
+                  "icon" : "backward.fill"
+                },
+                "configuration" : {
+                  "shortcut" : {
+                    "display" : "J",
+                    "keyCode" : 38,
+                    "modifiers" : [
+
+                    ]
+                  },
+                  "type" : "keyboardShortcut"
+                },
+                "id" : "frozen.b0.2",
+                "isEnabled" : true,
+                "name" : "Shuttle reverse",
+                "origin" : {
+                  "contentID" : "resolve.reverse",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.resolve",
+                  "packageVersion" : "1.0.4"
+                },
+                "scope" : {
+                  "bundleIdentifiers" : [
+                    "com.blackmagic-design.DaVinciResolve"
+                  ],
+                  "kind" : "applications"
+                },
+                "title" : {
+                  "de" : "Rückwärts vorspulen",
+                  "en" : "Shuttle reverse",
+                  "es" : "Retroceder transporte",
+                  "fr" : "Navette arrière",
+                  "it" : "Shuttle indietro",
+                  "ja" : "シャトル逆再生",
+                  "zh-Hans" : "穿梭倒放",
+                  "zh-Hant" : "穿梭倒放"
+                }
+              },
+              {
+                "appearance" : {
+                  "icon" : "stop.fill"
+                },
+                "configuration" : {
+                  "shortcut" : {
+                    "display" : "K",
+                    "keyCode" : 40,
+                    "modifiers" : [
+
+                    ]
+                  },
+                  "type" : "keyboardShortcut"
+                },
+                "id" : "frozen.b0.3",
+                "isEnabled" : true,
+                "name" : "Shuttle stop",
+                "origin" : {
+                  "contentID" : "resolve.stop",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.resolve",
+                  "packageVersion" : "1.0.4"
+                },
+                "scope" : {
+                  "bundleIdentifiers" : [
+                    "com.blackmagic-design.DaVinciResolve"
+                  ],
+                  "kind" : "applications"
+                },
+                "title" : {
+                  "de" : "Stopp vorspulen",
+                  "en" : "Shuttle stop",
+                  "es" : "Detener transporte",
+                  "fr" : "Arrêt navette",
+                  "it" : "Stop shuttle",
+                  "ja" : "シャトル停止",
+                  "zh-Hans" : "穿梭停止",
+                  "zh-Hant" : "穿梭停止"
+                }
+              },
+              {
+                "appearance" : {
+                  "icon" : "forward.fill"
+                },
+                "configuration" : {
+                  "shortcut" : {
+                    "display" : "L",
+                    "keyCode" : 37,
+                    "modifiers" : [
+
+                    ]
+                  },
+                  "type" : "keyboardShortcut"
+                },
+                "id" : "frozen.b0.4",
+                "isEnabled" : true,
+                "name" : "Shuttle forward",
+                "origin" : {
+                  "contentID" : "resolve.forward",
+                  "contentKind" : "operation",
+                  "packageID" : "app.spira.resolve",
+                  "packageVersion" : "1.0.4"
+                },
+                "scope" : {
+                  "bundleIdentifiers" : [
+                    "com.blackmagic-design.DaVinciResolve"
+                  ],
+                  "kind" : "applications"
+                },
+                "title" : {
+                  "de" : "Vorspulen vorwärts",
+                  "en" : "Shuttle forward",
+                  "es" : "Avanzar transporte",
+                  "fr" : "Navette avant",
+                  "it" : "Shuttle avanti",
+                  "ja" : "シャトル順再生",
+                  "zh-Hans" : "穿梭正放",
+                  "zh-Hant" : "穿梭正放"
+                }
+              }
+            ],
+            "neutralDistance" : 0.16,
+            "origin" : {
+              "contentID" : "shuttle",
+              "contentKind" : "gesture",
+              "packageID" : "app.spira.resolve",
+              "packageVersion" : "1.0.4"
+            },
+            "scope" : {
+              "bundleIdentifiers" : [
+                "com.blackmagic-design.DaVinciResolve"
+              ],
+              "kind" : "applications"
+            },
+            "startRect" : {
+              "height" : 0.08,
+              "width" : 0.2,
+              "x" : 0.4,
+              "y" : 0.92
+            },
+            "startRegion" : "top"
+          }
+        }
+      },
+      "id" : "frozen.b0.1",
+      "isEnabled" : true
+    },
+    {
+      "bundleIdentifier" : "org.example.frozen.inherited",
+      "dial" : {
+        "mode" : "inherit"
+      },
+      "edges" : {
+        "bottom" : {
+          "mode" : "inherit"
+        },
+        "left" : {
+          "mode" : "inherit"
+        },
+        "right" : {
+          "mode" : "inherit"
+        },
+        "top" : {
+          "mode" : "inherit"
+        }
+      },
+      "id" : "frozen.inherited",
+      "isEnabled" : true
+    },
+    {
+      "bundleIdentifier" : "org.example.frozen.disabled",
+      "dial" : {
+        "mode" : "disabled"
+      },
+      "edges" : {
+        "bottom" : {
+          "mode" : "inherit"
+        },
+        "left" : {
+          "mode" : "disabled"
+        },
+        "right" : {
+          "mode" : "inherit"
+        },
+        "top" : {
+          "mode" : "inherit"
+        }
+      },
+      "id" : "frozen.disabled",
+      "isEnabled" : false
+    }
+  ],
+  "savedActionPresets" : [
+
+  ],
+  "schemaVersion" : 8,
+  "sourceEntries" : [
+    {
+      "acquisition" : "appResource",
+      "package" : {
+        "gestures" : [
+          {
+            "definition" : {
+              "axis" : "horizontal",
+              "category" : "windows",
+              "interaction" : {
+                "mode" : "staged",
+                "presentation" : "regions",
+                "stages" : [
+                  {
+                    "negativeActionID" : "window.leftTwoThirds",
+                    "positiveActionID" : "window.rightTwoThirds",
+                    "threshold" : 0.1
+                  },
+                  {
+                    "negativeActionID" : "window.leftHalf",
+                    "positiveActionID" : "window.rightHalf",
+                    "threshold" : 0.23333333333333334
+                  },
+                  {
+                    "negativeActionID" : "window.leftThird",
+                    "positiveActionID" : "window.rightThird",
+                    "threshold" : 0.3666666666666667
+                  }
+                ]
+              }
+            },
+            "id" : "split",
+            "summary" : {
+              "de" : "Nach links oder rechts wischen: zwei Drittel, die Hälfte, dann ein Drittel. Zielvorschau; loslassen, um zu platzieren.",
+              "en" : "Slide left or right: two thirds, half, then one third. Preview the destination; release to place.",
+              "es" : "Deslice a la izquierda o derecha: dos tercios, la mitad, luego un tercio. Previsualice el destino; suelte para colocar.",
+              "fr" : "Glissez à gauche ou à droite : deux tiers, moitié, puis un tiers. Prévisualisez la destination ; relâchez pour placer.",
+              "it" : "Scorri a sinistra o a destra: due terzi, metà, quindi un terzo. Anteprima della destinazione; rilascia per posizionare.",
+              "ja" : "左または右にスライド：三分の二、半分、次に三分の一。目的地をプレビューし、離すと配置されます。",
+              "zh-Hans" : "向左或向右滑动：依次为三分之二、半屏、三分之一。预览落点，松开后放置。",
+              "zh-Hant" : "向左或向右滑動：依序為三分之二、半螢幕、三分之一。預覽落點，放開後放置。"
+            },
+            "title" : {
+              "de" : "Links\/rechts Aufteilung",
+              "en" : "Left\/right split",
+              "es" : "División izquierda\/derecha",
+              "fr" : "Division gauche\/droite",
+              "it" : "Divisione sinistra\/destra",
+              "ja" : "左右分割",
+              "zh-Hans" : "左右分割",
+              "zh-Hant" : "左右分割"
+            },
+            "type" : "edge"
+          },
+          {
+            "definition" : {
+              "axis" : "vertical",
+              "category" : "windows",
+              "interaction" : {
+                "mode" : "staged",
+                "presentation" : "regions",
+                "stages" : [
+                  {
+                    "negativeActionID" : "window.bottomHalf",
+                    "positiveActionID" : "window.topHalf",
+                    "threshold" : 0.1
+                  }
+                ]
+              }
+            },
+            "id" : "verticalSplit",
+            "summary" : {
+              "de" : "Nach oben oder unten loslassen, um das Fenster in der oberen oder unteren Hälfte zu platzieren.",
+              "en" : "Release upward or downward to place the window in the top or bottom half.",
+              "es" : "Suelta hacia arriba o hacia abajo para colocar la ventana en la mitad superior o inferior.",
+              "fr" : "Relâchez vers le haut ou vers le bas pour placer la fenêtre dans la moitié supérieure ou inférieure.",
+              "it" : "Rilascia verso l’alto o verso il basso per posizionare la finestra nella metà superiore o inferiore.",
+              "ja" : "上下に離すとウィンドウを上半分または下半分に配置します。",
+              "zh-Hans" : "向上或向下滑动并松开，将窗口放到上半屏或下半屏。",
+              "zh-Hant" : "向上或向下滑動並放開，將視窗放到上半螢幕或下半螢幕。"
+            },
+            "title" : {
+              "de" : "Oben\/unten geteilt",
+              "en" : "Top\/bottom split",
+              "es" : "División superior\/inferior",
+              "fr" : "Fraction supérieure\/inférieure",
+              "it" : "Divisione superiore\/inferiore",
+              "ja" : "上下分割",
+              "zh-Hans" : "上下分割",
+              "zh-Hant" : "上下分割"
+            },
+            "type" : "edge"
+          },
+          {
+            "definition" : {
+              "axis" : "vertical",
+              "category" : "windows",
+              "interaction" : {
+                "mode" : "staged",
+                "presentation" : "regions",
+                "stages" : [
+                  {
+                    "negativeActionID" : "window.restore",
+                    "positiveActionID" : "window.fill",
+                    "threshold" : 0.1
+                  }
+                ]
+              }
+            },
+            "id" : "size",
+            "summary" : {
+              "de" : "Nach oben loslassen, um den Arbeitsbereich auszufüllen; nach unten loslassen, um die Position und Größe wiederherzustellen, bevor Spira dieses Fenster erstmals angeordnet hat. Manuelle Änderungen beenden die Wiederherstellungshistorie.",
+              "en" : "Release upward to fill the work area; release downward to restore the position and size before Spira first arranged this window. Manual changes end restore history.",
+              "es" : "Soltar hacia arriba para llenar el área de trabajo; soltar hacia abajo para restaurar la posición y tamaño antes de que Spira organizara esta ventana por primera vez. Los cambios manuales terminan el historial de restauración.",
+              "fr" : "Relâchez vers le haut pour remplir la zone de travail ; relâchez vers le bas pour restaurer la position et la taille avant que Spira n'ait d'abord organisé cette fenêtre. Les modifications manuelles mettent fin à l'historique de restauration.",
+              "it" : "Rilascia verso l'alto per riempire l'area di lavoro; rilascia verso il basso per ripristinare la posizione e le dimensioni prima che Spira disponesse questa finestra. Le modifiche manuali terminano la cronologia del ripristino.",
+              "ja" : "上方向にリリースすると作業エリアを埋めます。下方向にリリースすると、Spira が最初にこのウィンドウを配置する前の位置とサイズに戻します。手動での変更は履歴を終了します。",
+              "zh-Hans" : "向上滑动并松开可填满工作区；向下可还原 Spira 首次排列此窗口前的位置与大小。手动移动或缩放后，还原记录失效。",
+              "zh-Hant" : "向上滑動並放開可填滿工作區；向下可還原 Spira 首次排列此視窗前的位置與大小。手動移動或縮放後，還原紀錄失效。"
+            },
+            "title" : {
+              "de" : "Füllen und wiederherstellen",
+              "en" : "Fill and restore",
+              "es" : "Rellenar y restaurar",
+              "fr" : "Remplir et restaurer",
+              "it" : "Riempi e ripristina",
+              "ja" : "埋めて復元",
+              "zh-Hans" : "填满与还原",
+              "zh-Hant" : "填滿與還原"
+            },
+            "type" : "edge"
+          },
+          {
+            "definition" : {
+              "axis" : "vertical",
+              "category" : "windows",
+              "interaction" : {
+                "mode" : "staged",
+                "presentation" : "regions",
+                "stages" : [
+                  {
+                    "negativeActionID" : "window.restore",
+                    "positiveActionID" : "window.centerWindow",
+                    "threshold" : 0.1
+                  }
+                ]
+              }
+            },
+            "id" : "centerPosition",
+            "summary" : {
+              "de" : "Nach oben loslassen, um zu zentrieren, ohne die Größe zu ändern; nach unten, um die ursprüngliche Position und Größe wiederherzustellen.",
+              "en" : "Release upward to center without resizing; downward to restore the original position and size.",
+              "es" : "Suelta hacia arriba para centrar sin cambiar el tamaño; hacia abajo para restaurar la posición y el tamaño originales.",
+              "fr" : "Relâchez vers le haut pour centrer sans redimensionner ; vers le bas pour restaurer la position et la taille d'origine.",
+              "it" : "Rilascia verso l’alto per centrare senza ridimensionare; verso il basso per ripristinare posizione e dimensione originali.",
+              "ja" : "上に離すとサイズを変更せずに中央に配置、下に離すと元の位置とサイズに戻します。",
+              "zh-Hans" : "向上滑动并松开可置中而不改变大小；向下可还原原始位置与大小。",
+              "zh-Hant" : "向上滑動並放開可置中而不改變大小；向下可還原原始位置與大小。"
+            },
+            "title" : {
+              "de" : "Zentrum und wiederherstellen",
+              "en" : "Center and restore",
+              "es" : "Centrar y restaurar",
+              "fr" : "Centre et restaurer",
+              "it" : "Centro e ripristina",
+              "ja" : "センターと復元",
+              "zh-Hans" : "置中与还原",
+              "zh-Hant" : "置中與還原"
+            },
+            "type" : "edge"
+          },
+          {
+            "definition" : {
+              "axis" : "horizontal",
+              "category" : "windows",
+              "interaction" : {
+                "mode" : "staged",
+                "presentation" : "regions",
+                "stages" : [
+                  {
+                    "negativeActionID" : "window.topLeftQuarter",
+                    "positiveActionID" : "window.topRightQuarter",
+                    "threshold" : 0.1
+                  },
+                  {
+                    "negativeActionID" : "window.bottomLeftQuarter",
+                    "positiveActionID" : "window.bottomRightQuarter",
+                    "threshold" : 0.30000000000000004
+                  }
+                ]
+              }
+            },
+            "id" : "quarters",
+            "summary" : {
+              "de" : "Nach links oder rechts wischen: die nahe Stufe wählt das obere Viertel, die ferne Stufe wählt das untere Viertel. Loslassen, um zu platzieren.",
+              "en" : "Slide left or right: the near stage selects the upper quarter, the far stage selects the lower quarter. Release to place.",
+              "es" : "Deslice a la izquierda o derecha: el escenario cercano selecciona el cuarto superior, el escenario lejano selecciona el cuarto inferior. Suelte para colocar.",
+              "fr" : "Glissez à gauche ou à droite : le palier proche sélectionne le quart supérieur, le palier éloigné sélectionne le quart inférieur. Relâchez pour placer.",
+              "it" : "Scorri a sinistra o a destra: il palco vicino seleziona il quarto superiore, il palco lontano seleziona il quarto inferiore. Rilascia per posizionare.",
+              "ja" : "左または右にスライド：近いステージは上の四分の一を選択、遠いステージは下の四分の一を選択。離すと配置されます。",
+              "zh-Hans" : "向左或向右滑动：近端选择上方四分之一，远端选择下方四分之一。松开后放置。",
+              "zh-Hant" : "向左或向右滑動：近端選擇上方四分之一，遠端選擇下方四分之一。放開後放置。"
+            },
+            "title" : {
+              "de" : "Vier Ecken",
+              "en" : "Four corners",
+              "es" : "Cuatro esquinas",
+              "fr" : "Quatre coins",
+              "it" : "Quattro angoli",
+              "ja" : "四隅",
+              "zh-Hans" : "四角分割",
+              "zh-Hant" : "四角分割"
+            },
+            "type" : "edge"
+          },
+          {
+            "definition" : {
+              "axis" : "horizontal",
+              "category" : "windows",
+              "interaction" : {
+                "mode" : "staged",
+                "presentation" : "regions",
+                "stages" : [
+                  {
+                    "negativeActionID" : "window.centerHalf",
+                    "positiveActionID" : "window.centerHalf",
+                    "threshold" : 0.1
+                  },
+                  {
+                    "negativeActionID" : "window.centerThird",
+                    "positiveActionID" : "window.centerThird",
+                    "threshold" : 0.30000000000000004
+                  }
+                ]
+              }
+            },
+            "id" : "centerSizes",
+            "summary" : {
+              "de" : "In beide Richtungen gleiten: zuerst die Hälfte des Zentrums, dann ein Drittel des Zentrums. Beide füllen die Höhe des Arbeitsbereichs. Loslassen, um zu platzieren.",
+              "en" : "Slide either way: center half, then center third. Both fill the work area height. Release to place.",
+              "es" : "Deslizar en cualquier dirección: primero a la mitad del centro, luego a un tercio del centro. Ambos llenan la altura del área de trabajo. Soltar para colocar.",
+              "fr" : "Glisser dans les deux sens : moitié du centre, puis tiers du centre. Les deux remplissent la hauteur de la zone de travail. Relâchez pour placer.",
+              "it" : "Scorri in entrambe le direzioni: centro metà, poi centro terzo. Entrambi riempiono l'altezza dell'area di lavoro. Rilascia per posizionare.",
+              "ja" : "いずれかの方向にスライド: まず中央の半分、次に中央の3分の1。両方とも作業エリアの高さを満たします。置くには手を離します。",
+              "zh-Hans" : "向任一侧滑动：依次为中央半屏、中央三分之一，均填满工作区高度。松开后放置。",
+              "zh-Hant" : "向任一側滑動：依序為中央半螢幕、中央三分之一，皆填滿工作區高度。放開後放置。"
+            },
+            "title" : {
+              "de" : "Zentriertes schmales Fenster",
+              "en" : "Centered narrow window",
+              "es" : "Ventana estrecha centrada",
+              "fr" : "Fenêtre étroite centrée",
+              "it" : "Finestra stretta centrata",
+              "ja" : "中央に配置された狭いウィンドウ",
+              "zh-Hans" : "中央窄窗",
+              "zh-Hant" : "中央窄窗"
+            },
+            "type" : "edge"
+          },
+          {
+            "definition" : {
+              "axis" : "vertical",
+              "category" : "windows",
+              "interaction" : {
+                "mode" : "staged",
+                "presentation" : "regions",
+                "stages" : [
+                  {
+                    "negativeActionID" : "window.exitFullScreen",
+                    "positiveActionID" : "window.fill",
+                    "threshold" : 0.1
+                  },
+                  {
+                    "negativeActionID" : "window.restore",
+                    "positiveActionID" : "window.enterFullScreen",
+                    "threshold" : 0.3
+                  }
+                ]
+              }
+            },
+            "id" : "focus",
+            "summary" : {
+              "de" : "Nach oben loslassen, um den Arbeitsbereich auszufüllen, weiter nach oben, um in den Vollbildmodus zu wechseln. Nach unten verlassen den Vollbildmodus; weiter nach unten stellt die ursprüngliche Position und Größe wieder her.",
+              "en" : "Release upward to fill the work area, farther to enter full screen. Downward exits full screen; farther restores the original position and size.",
+              "es" : "Soltar hacia arriba para llenar el área de trabajo, más lejos para entrar en pantalla completa. Hacia abajo sale de pantalla completa; más lejos restaura la posición y tamaño originales.",
+              "fr" : "Relâchez vers le haut pour remplir la zone de travail, plus loin pour passer en plein écran. Vers le bas sort du plein écran ; plus loin restaure la position et la taille originales.",
+              "it" : "Rilascia verso l'alto per riempire l'area di lavoro, oltre per entrare a schermo intero. Verso il basso esce dalla modalità a schermo intero; oltre ripristina la posizione e le dimensioni originali.",
+              "ja" : "上方向へ動かして指を離すと作業領域全体に配置し、さらに遠くで離すとフルスクリーンにします。下方向はフルスクリーンの解除、さらに遠くは元の位置とサイズへの復元です。",
+              "zh-Hans" : "向上滑动并松开可填满工作区，再往外可进入全屏。向下可退出全屏，再往外可还原原始位置与大小。",
+              "zh-Hant" : "向上滑動並放開可填滿工作區，再往外可進入全螢幕。向下可退出全螢幕，再往外可還原原始位置與大小。"
+            },
+            "title" : {
+              "de" : "Füllen und Vollbild",
+              "en" : "Fill and full screen",
+              "es" : "Rellenar y pantalla completa",
+              "fr" : "Remplir et plein écran",
+              "it" : "Riempi e schermo intero",
+              "ja" : "埋めて全画面表示",
+              "zh-Hans" : "填满与全屏",
+              "zh-Hant" : "填滿與全螢幕"
+            },
+            "type" : "edge"
+          }
+        ],
+        "manifest" : {
+          "apiVersion" : 16,
+          "author" : "Spira",
+          "formatVersion" : 16,
+          "gestures" : [
+            "templates\/split.json",
+            "templates\/verticalSplit.json",
+            "templates\/size.json",
+            "templates\/centerPosition.json",
+            "templates\/quarters.json",
+            "templates\/centerSizes.json",
+            "templates\/focus.json"
+          ],
+          "icon" : "macwindow",
+          "id" : "app.spira.windows",
+          "license" : "UNLICENSED",
+          "minimumHostVersion" : "27.3.0",
+          "operations" : [
+            {
+              "configuration" : {
+                "command" : "left-third",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.leftThird",
+              "isEnabled" : true,
+              "name" : "Left Third",
+              "title" : {
+                "de" : "Linkes Drittel",
+                "en" : "Left Third",
+                "es" : "Un tercio izquierdo",
+                "fr" : "Tiers gauche",
+                "it" : "Terzo sinistro",
+                "ja" : "左三分の一",
+                "zh-Hans" : "左侧三分之一",
+                "zh-Hant" : "左側三分之一"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "left-half",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.leftHalf",
+              "isEnabled" : true,
+              "name" : "Left Half",
+              "title" : {
+                "de" : "Linke Hälfte",
+                "en" : "Left Half",
+                "es" : "Mitad izquierda",
+                "fr" : "Moitié gauche",
+                "it" : "Metà sinistra",
+                "ja" : "左半分",
+                "zh-Hans" : "左半屏",
+                "zh-Hant" : "左半部"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "left-two-thirds",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.leftTwoThirds",
+              "isEnabled" : true,
+              "name" : "Left Two Thirds",
+              "title" : {
+                "de" : "Linke zwei Drittel",
+                "en" : "Left Two Thirds",
+                "es" : "Dos tercios izquierdos",
+                "fr" : "Deux tiers gauche",
+                "it" : "Due terzi a sinistra",
+                "ja" : "左三分の二",
+                "zh-Hans" : "左侧三分之二",
+                "zh-Hant" : "左側三分之二"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "right-third",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.rightThird",
+              "isEnabled" : true,
+              "name" : "Right Third",
+              "title" : {
+                "de" : "Rechtes Drittel",
+                "en" : "Right Third",
+                "es" : "Tercio derecho",
+                "fr" : "Tiers droit",
+                "it" : "Terzo destro",
+                "ja" : "右三分の一",
+                "zh-Hans" : "右侧三分之一",
+                "zh-Hant" : "右側三分之一"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "right-half",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.rightHalf",
+              "isEnabled" : true,
+              "name" : "Right Half",
+              "title" : {
+                "de" : "Rechte Hälfte",
+                "en" : "Right Half",
+                "es" : "Mitad derecha",
+                "fr" : "Moitié droite",
+                "it" : "Metà destra",
+                "ja" : "右半分",
+                "zh-Hans" : "右半屏",
+                "zh-Hant" : "右半部"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "right-two-thirds",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.rightTwoThirds",
+              "isEnabled" : true,
+              "name" : "Right Two Thirds",
+              "title" : {
+                "de" : "Rechte zwei Drittel",
+                "en" : "Right Two Thirds",
+                "es" : "Dos tercios derecho",
+                "fr" : "Deux tiers droit",
+                "it" : "Due terzi destri",
+                "ja" : "右三分の二",
+                "zh-Hans" : "右侧三分之二",
+                "zh-Hant" : "右側三分之二"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "restore",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.restore",
+              "isEnabled" : true,
+              "name" : "Restore",
+              "title" : {
+                "de" : "Wiederherstellen",
+                "en" : "Restore",
+                "es" : "Restaurar",
+                "fr" : "Restaurer",
+                "it" : "Ripristina",
+                "ja" : "復元",
+                "zh-Hans" : "恢复",
+                "zh-Hant" : "還原"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "maximize",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.fill",
+              "isEnabled" : true,
+              "name" : "Fill Screen",
+              "title" : {
+                "de" : "Arbeitsbereich füllen",
+                "en" : "Fill Work Area",
+                "es" : "Rellenar área de trabajo",
+                "fr" : "Remplir la zone de travail",
+                "it" : "Riempi area di lavoro",
+                "ja" : "作業エリアを埋める",
+                "zh-Hans" : "填满工作区",
+                "zh-Hant" : "填滿工作區"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "bottom-half",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.bottomHalf",
+              "isEnabled" : true,
+              "name" : "Bottom Half",
+              "title" : {
+                "de" : "Untere Hälfte",
+                "en" : "Bottom Half",
+                "es" : "Mitad inferior",
+                "fr" : "Moitié inférieure",
+                "it" : "Metà inferiore",
+                "ja" : "下半分",
+                "zh-Hans" : "下半屏",
+                "zh-Hant" : "下半螢幕"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "top-half",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.topHalf",
+              "isEnabled" : true,
+              "name" : "Top Half",
+              "title" : {
+                "de" : "Obere Hälfte",
+                "en" : "Top Half",
+                "es" : "Mitad superior",
+                "fr" : "Moitié supérieure",
+                "it" : "Metà superiore",
+                "ja" : "上半分",
+                "zh-Hans" : "上半屏",
+                "zh-Hant" : "上半螢幕"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "top-left-quarter",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.topLeftQuarter",
+              "isEnabled" : true,
+              "name" : "Top Left Quarter",
+              "title" : {
+                "de" : "Oben links ¼",
+                "en" : "Top Left ¼",
+                "es" : "Cuarto superior izquierdo",
+                "fr" : "Quart supérieur gauche",
+                "it" : "Angolo in alto a sinistra ¼",
+                "ja" : "左上 ¼",
+                "zh-Hans" : "左上 ¼",
+                "zh-Hant" : "左上 ¼"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "top-right-quarter",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.topRightQuarter",
+              "isEnabled" : true,
+              "name" : "Top Right Quarter",
+              "title" : {
+                "de" : "Oben rechts ¼",
+                "en" : "Top Right ¼",
+                "es" : "Cuarto superior derecho",
+                "fr" : "Quart supérieur droit",
+                "it" : "Angolo in alto a destra ¼",
+                "ja" : "右上 ¼",
+                "zh-Hans" : "右上 ¼",
+                "zh-Hant" : "右上 ¼"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "bottom-left-quarter",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.bottomLeftQuarter",
+              "isEnabled" : true,
+              "name" : "Bottom Left Quarter",
+              "title" : {
+                "de" : "Unten links ¼",
+                "en" : "Bottom Left ¼",
+                "es" : "Cuarto inferior izquierdo",
+                "fr" : "Quart inférieur gauche",
+                "it" : "Quarto inferiore sinistro",
+                "ja" : "左下 ¼",
+                "zh-Hans" : "左下 ¼",
+                "zh-Hant" : "左下 ¼"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "bottom-right-quarter",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.bottomRightQuarter",
+              "isEnabled" : true,
+              "name" : "Bottom Right Quarter",
+              "title" : {
+                "de" : "Unten rechts ¼",
+                "en" : "Bottom Right ¼",
+                "es" : "Cuarto inferior derecho",
+                "fr" : "Quart inférieur droit",
+                "it" : "Quarto inferiore destro",
+                "ja" : "右下 ¼",
+                "zh-Hans" : "右下 ¼",
+                "zh-Hant" : "右下 ¼"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "center-half",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.centerHalf",
+              "isEnabled" : true,
+              "name" : "Center Half",
+              "title" : {
+                "de" : "Mittlere Hälfte",
+                "en" : "Center Half",
+                "es" : "Mitad central",
+                "fr" : "Moitié centrale",
+                "it" : "Metà centrale",
+                "ja" : "中央の半分",
+                "zh-Hans" : "中央半屏",
+                "zh-Hant" : "中央半螢幕"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "center-third",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.centerThird",
+              "isEnabled" : true,
+              "name" : "Center Third",
+              "title" : {
+                "de" : "Mittleres Drittel",
+                "en" : "Center Third",
+                "es" : "Tercio central",
+                "fr" : "Tiers central",
+                "it" : "Terzo centrale",
+                "ja" : "中央の3分の1",
+                "zh-Hans" : "中央三分之一",
+                "zh-Hant" : "中央三分之一"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "center",
+                "type" : "windowCommand"
+              },
+              "icon" : "macwindow",
+              "id" : "window.centerWindow",
+              "isEnabled" : true,
+              "name" : "Center, Keep Size",
+              "title" : {
+                "de" : "Zentrieren, Größe beibehalten",
+                "en" : "Center, Keep Size",
+                "es" : "Centrar y conservar tamaño",
+                "fr" : "Centrer sans redimensionner",
+                "it" : "Centra mantenendo le dimensioni",
+                "ja" : "サイズを変えずに中央へ",
+                "zh-Hans" : "置中，保留大小",
+                "zh-Hant" : "置中，保留大小"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "enter-full-screen",
+                "type" : "windowCommand"
+              },
+              "icon" : "arrow.up.left.and.arrow.down.right",
+              "id" : "window.enterFullScreen",
+              "isEnabled" : true,
+              "name" : "Enter Full Screen",
+              "title" : {
+                "de" : "Vollbild aktivieren",
+                "en" : "Enter Full Screen",
+                "es" : "Entrar en pantalla completa",
+                "fr" : "Passer en plein écran",
+                "it" : "Passa a schermo intero",
+                "ja" : "フルスクリーンにする",
+                "zh-Hans" : "进入全屏",
+                "zh-Hant" : "進入全螢幕"
+              }
+            },
+            {
+              "configuration" : {
+                "command" : "exit-full-screen",
+                "type" : "windowCommand"
+              },
+              "icon" : "arrow.down.right.and.arrow.up.left",
+              "id" : "window.exitFullScreen",
+              "isEnabled" : true,
+              "name" : "Exit Full Screen",
+              "title" : {
+                "de" : "Vollbild verlassen",
+                "en" : "Exit Full Screen",
+                "es" : "Salir de pantalla completa",
+                "fr" : "Quitter le mode plein écran",
+                "it" : "Esci dalla modalità a schermo intero",
+                "ja" : "フルスクリーンを終了",
+                "zh-Hans" : "退出全屏",
+                "zh-Hant" : "退出全螢幕"
+              }
+            }
+          ],
+          "scope" : {
+            "kind" : "universal"
+          },
+          "summary" : {
+            "de" : "Ordne das aktuelle Fenster an, ändere seine Größe oder stelle es wieder her.",
+            "en" : "Arrange, resize and restore the current window.",
+            "es" : "Organiza, cambia el tamaño y restaura la ventana actual.",
+            "fr" : "Disposez, redimensionnez et restaurez la fenêtre actuelle.",
+            "it" : "Disponi, ridimensiona e ripristina la finestra attuale.",
+            "ja" : "現在のウインドウを配置、サイズ変更、復元します。",
+            "zh-Hans" : "排列、调整大小及还原当前窗口。",
+            "zh-Hant" : "排列、調整大小及還原目前視窗。"
+          },
+          "title" : {
+            "de" : "Fensterverwaltung",
+            "en" : "Window management",
+            "es" : "Gestión de ventanas",
+            "fr" : "Gestion des fenêtres",
+            "it" : "Gestione delle finestre",
+            "ja" : "ウインドウ管理",
+            "zh-Hans" : "窗口管理",
+            "zh-Hant" : "視窗管理"
+          },
+          "version" : "1.4.3"
+        }
+      }
+    },
+    {
+      "acquisition" : "appResource",
+      "package" : {
+        "gestures" : [
+          {
+            "definition" : {
+              "category" : "volume",
+              "interaction" : {
+                "control" : {
+                  "actionID" : "control.volume",
+                  "fullRangeDistance" : 0.55,
+                  "valueMapping" : {
+                    "maximum" : 1,
+                    "minimum" : 0
+                  },
+                  "valueMappingPresets" : [
+                    {
+                      "id" : "smooth",
+                      "title" : {
+                        "de" : "Volle Reichweite",
+                        "en" : "Full range",
+                        "es" : "Rango completo",
+                        "fr" : "Gamme complète",
+                        "it" : "Gamma completa",
+                        "ja" : "全範囲",
+                        "zh-Hans" : "完整范围",
+                        "zh-Hant" : "完整範圍"
+                      },
+                      "valueMapping" : {
+                        "maximum" : 1,
+                        "minimum" : 0
+                      }
+                    },
+                    {
+                      "id" : "quiet",
+                      "title" : {
+                        "de" : "Ruhiger Bereich",
+                        "en" : "Quiet range",
+                        "es" : "Rango silencioso",
+                        "fr" : "Plage silencieuse",
+                        "it" : "Intervallo silenzioso",
+                        "ja" : "静かな範囲",
+                        "zh-Hans" : "安静范围",
+                        "zh-Hant" : "安靜範圍"
+                      },
+                      "valueMapping" : {
+                        "maximum" : 0.4,
+                        "minimum" : 0.1
+                      }
+                    }
+                  ]
+                },
+                "mode" : "continuous",
+                "presentation" : "rail"
+              }
+            },
+            "icon" : "speaker.wave.2.fill",
+            "id" : "volume",
+            "summary" : {
+              "de" : "Schieben, um kontinuierlich anzupassen. Zurück zum Ausgangspunkt und loslassen, um abzubrechen.",
+              "en" : "Slide to adjust continuously. Return to the starting point and lift to cancel.",
+              "es" : "Desliza para ajustar continuamente. Vuelve al punto de inicio y levanta para cancelar.",
+              "fr" : "Faites glisser pour ajuster en continu. Revenez au point de départ et relevez pour annuler.",
+              "it" : "Scorri per regolare continuamente. Torna al punto di partenza e solleva per annullare.",
+              "ja" : "スライドして連続的に調整します。開始点に戻して指を離すとキャンセルされます。",
+              "zh-Hans" : "滑动以连续调整。回到起点后抬手即可取消。",
+              "zh-Hant" : "滑動以連續調整。回到起點後抬手即可取消。"
+            },
+            "title" : {
+              "de" : "Lautstärke anpassen",
+              "en" : "Adjust volume",
+              "es" : "Ajustar volumen",
+              "fr" : "Ajuster le volume",
+              "it" : "Regola volume",
+              "ja" : "音量を調整",
+              "zh-Hans" : "调整音量",
+              "zh-Hant" : "調整音量"
+            },
+            "type" : "edge"
+          }
+        ],
+        "manifest" : {
+          "apiVersion" : 16,
+          "author" : "Spira",
+          "formatVersion" : 16,
+          "gestures" : [
+            "templates\/volume.json"
+          ],
+          "icon" : "slider.horizontal.3",
+          "id" : "app.spira.values",
+          "license" : "UNLICENSED",
+          "minimumHostVersion" : "27.3.0",
+          "operations" : [
+            {
+              "configuration" : {
+                "type" : "volume"
+              },
+              "icon" : "speaker.wave.2.fill",
+              "id" : "control.volume",
+              "isEnabled" : true,
+              "name" : "Volume",
+              "title" : {
+                "de" : "Lautstärke",
+                "en" : "Volume",
+                "es" : "Volumen",
+                "fr" : "Volume",
+                "it" : "Volume",
+                "ja" : "音量",
+                "zh-Hans" : "音量",
+                "zh-Hant" : "音量"
+              }
+            }
+          ],
+          "scope" : {
+            "kind" : "universal"
+          },
+          "summary" : {
+            "de" : "Passe die Systemlautstärke von der Randmitte aus an.",
+            "en" : "Adjust system volume with a centered edge gesture.",
+            "es" : "Ajusta el volumen del sistema desde el centro del borde.",
+            "fr" : "Réglez le volume système depuis le centre du bord.",
+            "it" : "Regola il volume di sistema dal centro del bordo.",
+            "ja" : "端の中央からスライドしてシステム音量を調整します。",
+            "zh-Hans" : "从边缘中央滑动以调整系统音量。",
+            "zh-Hant" : "從邊緣中央滑動以調整系統音量。"
+          },
+          "title" : {
+            "de" : "Lautstärke",
+            "en" : "Volume",
+            "es" : "Volumen",
+            "fr" : "Volume",
+            "it" : "Volume",
+            "ja" : "音量",
+            "zh-Hans" : "音量",
+            "zh-Hant" : "音量"
+          },
+          "version" : "4.0.3"
+        }
+      }
+    },
+    {
+      "acquisition" : "appResource",
+      "package" : {
+        "gestures" : [
+          {
+            "definition" : {
+              "axis" : "horizontal",
+              "category" : "automation",
+              "interaction" : {
+                "mode" : "staged",
+                "presentation" : "regions",
+                "stages" : [
+                  {
+                    "negativeActionID" : "shortcut.previousPage",
+                    "positiveActionID" : "shortcut.nextPage",
+                    "threshold" : 0.1
+                  }
+                ]
+              }
+            },
+            "id" : "pageNavigation",
+            "summary" : {
+              "de" : "Links loslassen sendet ⌘← (zurück), rechts loslassen ⌘→ (vorwärts). Die Wirkung hängt von der App im Vordergrund ab; passe die Kurzbefehle an deine App an.",
+              "en" : "Release left to send ⌘← for back, right to send ⌘→ for forward. The foreground app determines the effect; adjust shortcuts for your app.",
+              "es" : "Suelta a la izquierda para enviar ⌘← (atrás), a la derecha para ⌘→ (adelante). El efecto depende de la app en primer plano; adapta los atajos a tu app.",
+              "fr" : "Relâchez à gauche pour envoyer ⌘← (précédent), à droite pour ⌘→ (suivant). L’effet dépend de l’app au premier plan ; adaptez les raccourcis à votre app.",
+              "it" : "Rilascia a sinistra per inviare ⌘← (indietro), a destra per ⌘→ (avanti). L’effetto dipende dall’app in primo piano; adatta le scorciatoie alla tua app.",
+              "ja" : "左にスワイプして離すと「戻る」の ⌘←、右なら「進む」の ⌘→ を送信します。動作は最前面のアプリによって異なります。アプリに合わせてショートカットを変更してください。",
+              "zh-Hans" : "向左滑动并松开发送 ⌘←（上一页），向右发送 ⌘→（下一页）。效果取决于前台 App，请按 App 调整快捷键。",
+              "zh-Hant" : "向左滑動並放開送出 ⌘←（上一頁），向右送出 ⌘→（下一頁）。效果取決於前景 App，請依 App 調整快捷鍵。"
+            },
+            "title" : {
+              "de" : "Zurück und vorwärts",
+              "en" : "Back and forward",
+              "es" : "Atrás y adelante",
+              "fr" : "Précédent et suivant",
+              "it" : "Indietro e avanti",
+              "ja" : "戻る・進む",
+              "zh-Hans" : "上一页与下一页",
+              "zh-Hant" : "上一頁與下一頁"
+            },
+            "type" : "edge"
+          },
+          {
+            "definition" : {
+              "axis" : "horizontal",
+              "category" : "automation",
+              "interaction" : {
+                "mode" : "staged",
+                "presentation" : "regions",
+                "stages" : [
+                  {
+                    "negativeActionID" : "shortcut.previousTab",
+                    "positiveActionID" : "shortcut.nextTab",
+                    "threshold" : 0.1
+                  }
+                ]
+              }
+            },
+            "id" : "tabNavigation",
+            "summary" : {
+              "de" : "Links loslassen sendet ⌃⇧⇥ (vorheriger Tab), rechts loslassen ⌃⇥ (nächster Tab). Die Wirkung hängt von der App im Vordergrund ab; passe die Kurzbefehle an deine App an.",
+              "en" : "Release left to send ⌃⇧⇥ for the previous tab, right to send ⌃⇥ for the next tab. The foreground app determines the effect; adjust shortcuts for your app.",
+              "es" : "Suelta a la izquierda para enviar ⌃⇧⇥ (pestaña anterior), a la derecha para ⌃⇥ (pestaña siguiente). El efecto depende de la app en primer plano; adapta los atajos a tu app.",
+              "fr" : "Relâchez à gauche pour envoyer ⌃⇧⇥ (onglet précédent), à droite pour ⌃⇥ (onglet suivant). L’effet dépend de l’app au premier plan ; adaptez les raccourcis à votre app.",
+              "it" : "Rilascia a sinistra per inviare ⌃⇧⇥ (scheda precedente), a destra per ⌃⇥ (scheda successiva). L’effetto dipende dall’app in primo piano; adatta le scorciatoie alla tua app.",
+              "ja" : "左にスワイプして離すと前のタブ用の ⌃⇧⇥、右なら次のタブ用の ⌃⇥ を送信します。動作は最前面のアプリによって異なります。アプリに合わせてショートカットを変更してください。",
+              "zh-Hans" : "向左滑动并松开发送 ⌃⇧⇥（上一个标签页），向右发送 ⌃⇥（下一个标签页）。效果取决于前台 App，请按 App 调整快捷键。",
+              "zh-Hant" : "向左滑動並放開送出 ⌃⇧⇥（上一個分頁），向右送出 ⌃⇥（下一個分頁）。效果取決於前景 App，請依 App 調整快捷鍵。"
+            },
+            "title" : {
+              "de" : "Tabs wechseln",
+              "en" : "Switch tabs",
+              "es" : "Cambiar pestañas",
+              "fr" : "Changer d'onglet",
+              "it" : "Cambia schede",
+              "ja" : "タブを切り替え",
+              "zh-Hans" : "切换标签页",
+              "zh-Hant" : "切換分頁"
+            },
+            "type" : "edge"
+          },
+          {
+            "definition" : {
+              "axis" : "horizontal",
+              "category" : "automation",
+              "interaction" : {
+                "mode" : "staged",
+                "presentation" : "regions",
+                "stages" : [
+                  {
+                    "negativeActionID" : "shortcut.zoomOut",
+                    "positiveActionID" : "shortcut.zoomIn",
+                    "threshold" : 0.1
+                  }
+                ]
+              }
+            },
+            "id" : "zoomNavigation",
+            "summary" : {
+              "de" : "Links loslassen sendet ⌘− (verkleinern), rechts loslassen ⌘⇧= (vergrößern). Die Vorgaben verwenden US-Tastenpositionen. Die Wirkung hängt von der App im Vordergrund ab; passe die Kurzbefehle an deine App an.",
+              "en" : "Release left to send ⌘− for zoom out, right to send ⌘⇧= for zoom in. Defaults use US key positions. The foreground app determines the effect; adjust shortcuts for your app.",
+              "es" : "Suelta a la izquierda para enviar ⌘− (alejar), a la derecha para ⌘⇧= (acercar). Las teclas predeterminadas siguen el teclado de EE. UU. El efecto depende de la app en primer plano; adapta los atajos a tu app.",
+              "fr" : "Relâchez à gauche pour envoyer ⌘− (réduire), à droite pour ⌘⇧= (agrandir). Les touches par défaut suivent le clavier US. L’effet dépend de l’app au premier plan ; adaptez les raccourcis à votre app.",
+              "it" : "Rilascia a sinistra per inviare ⌘− (riduci), a destra per ⌘⇧= (ingrandisci). I tasti predefiniti seguono il layout US. L’effetto dipende dall’app in primo piano; adatta le scorciatoie alla tua app.",
+              "ja" : "左にスワイプして離すと縮小用の ⌘−、右なら拡大用の ⌘⇧= を送信します。初期値は米国式のキー位置です。動作は最前面のアプリによって異なります。アプリに合わせてショートカットを変更してください。",
+              "zh-Hans" : "向左滑动并松开发送 ⌘−（缩小），向右发送 ⌘⇧=（放大）。默认使用美式键盘键位。效果取决于前台 App，请按 App 调整快捷键。",
+              "zh-Hant" : "向左滑動並放開送出 ⌘−（縮小），向右送出 ⌘⇧=（放大）。預設使用美式鍵盤鍵位。效果取決於前景 App，請依 App 調整快捷鍵。"
+            },
+            "title" : {
+              "de" : "Zoomen",
+              "en" : "Zoom",
+              "es" : "Zoom",
+              "fr" : "Zoom",
+              "it" : "Zoom",
+              "ja" : "ズーム",
+              "zh-Hans" : "缩放",
+              "zh-Hant" : "縮放"
+            },
+            "type" : "edge"
+          }
+        ],
+        "manifest" : {
+          "apiVersion" : 16,
+          "author" : "Spira",
+          "formatVersion" : 16,
+          "gestures" : [
+            "templates\/pageNavigation.json",
+            "templates\/tabNavigation.json",
+            "templates\/zoomNavigation.json"
+          ],
+          "icon" : "keyboard",
+          "id" : "app.spira.shortcuts",
+          "license" : "UNLICENSED",
+          "minimumHostVersion" : "27.3.0",
+          "operations" : [
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘←",
+                  "keyCode" : 123,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "arrow.left",
+              "id" : "shortcut.previousPage",
+              "isEnabled" : true,
+              "name" : "Back",
+              "title" : {
+                "de" : "Zurück",
+                "en" : "Back",
+                "es" : "Atrás",
+                "fr" : "Précédent",
+                "it" : "Indietro",
+                "ja" : "戻る",
+                "zh-Hans" : "上一页",
+                "zh-Hant" : "上一頁"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘→",
+                  "keyCode" : 124,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "arrow.right",
+              "id" : "shortcut.nextPage",
+              "isEnabled" : true,
+              "name" : "Forward",
+              "title" : {
+                "de" : "Vorwärts",
+                "en" : "Forward",
+                "es" : "Adelante",
+                "fr" : "Suivant",
+                "it" : "Avanti",
+                "ja" : "進む",
+                "zh-Hans" : "下一页",
+                "zh-Hant" : "下一頁"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌃⇧⇥",
+                  "keyCode" : 48,
+                  "modifiers" : [
+                    "control",
+                    "shift"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "arrow.left.square",
+              "id" : "shortcut.previousTab",
+              "isEnabled" : true,
+              "name" : "Previous tab",
+              "title" : {
+                "de" : "Vorheriger Tab",
+                "en" : "Previous tab",
+                "es" : "Pestaña anterior",
+                "fr" : "Onglet précédent",
+                "it" : "Scheda precedente",
+                "ja" : "前のタブ",
+                "zh-Hans" : "上一个标签页",
+                "zh-Hant" : "上一個分頁"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌃⇥",
+                  "keyCode" : 48,
+                  "modifiers" : [
+                    "control"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "arrow.right.square",
+              "id" : "shortcut.nextTab",
+              "isEnabled" : true,
+              "name" : "Next tab",
+              "title" : {
+                "de" : "Nächster Tab",
+                "en" : "Next tab",
+                "es" : "Pestaña siguiente",
+                "fr" : "Onglet suivant",
+                "it" : "Scheda successiva",
+                "ja" : "次のタブ",
+                "zh-Hans" : "下一个标签页",
+                "zh-Hant" : "下一個分頁"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘−",
+                  "keyCode" : 27,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "minus.magnifyingglass",
+              "id" : "shortcut.zoomOut",
+              "isEnabled" : true,
+              "name" : "Zoom out",
+              "title" : {
+                "de" : "Verkleinern",
+                "en" : "Zoom out",
+                "es" : "Alejar",
+                "fr" : "Zoom arrière",
+                "it" : "Riduci",
+                "ja" : "縮小",
+                "zh-Hans" : "缩小",
+                "zh-Hant" : "縮小"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘⇧=",
+                  "keyCode" : 24,
+                  "modifiers" : [
+                    "command",
+                    "shift"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "plus.magnifyingglass",
+              "id" : "shortcut.zoomIn",
+              "isEnabled" : true,
+              "name" : "Zoom in",
+              "title" : {
+                "de" : "Vergrößern",
+                "en" : "Zoom in",
+                "es" : "Acercar",
+                "fr" : "Zoom avant",
+                "it" : "Ingrandisci",
+                "ja" : "拡大",
+                "zh-Hans" : "放大",
+                "zh-Hant" : "放大"
+              }
+            }
+          ],
+          "scope" : {
+            "kind" : "universal"
+          },
+          "summary" : {
+            "de" : "Navigiere zwischen Seiten, wechsle Tabs und zoome mit anpassbaren Kurzbefehlen.",
+            "en" : "Navigate pages, switch tabs and zoom using editable keyboard shortcuts.",
+            "es" : "Navega por páginas, cambia de pestaña y ajusta el zoom con atajos editables.",
+            "fr" : "Naviguez entre les pages, changez d’onglet et zoomez avec des raccourcis modifiables.",
+            "it" : "Naviga tra le pagine, cambia scheda e regola lo zoom con scorciatoie modificabili.",
+            "ja" : "編集可能なショートカットでページ移動、タブ切り替え、ズームを操作します。",
+            "zh-Hans" : "通过可调整的快捷键操作页面、标签页与缩放。",
+            "zh-Hant" : "以可調整的快捷鍵操作頁面、分頁與縮放。"
+          },
+          "title" : {
+            "de" : "Surfen und Navigation",
+            "en" : "Browsing and navigation",
+            "es" : "Navegación y exploración",
+            "fr" : "Navigation et consultation",
+            "it" : "Navigazione e consultazione",
+            "ja" : "ブラウズとナビゲーション",
+            "zh-Hans" : "浏览与导航",
+            "zh-Hant" : "瀏覽與導覽"
+          },
+          "version" : "1.0.3"
+        }
+      }
+    },
+    {
+      "acquisition" : "appResource",
+      "package" : {
+        "gestures" : [
+          {
+            "definition" : {
+              "operationIDs" : [
+                "back",
+                "forward",
+                "open-terminal",
+                "copy-path",
+                "parent"
+              ]
+            },
+            "id" : "finder.tools",
+            "summary" : {
+              "de" : "Ordner öffnen, Terminal starten und Pfade über das Finder-Dial kopieren.",
+              "en" : "Navigate folders, open Terminal and copy paths from the Finder Dial.",
+              "es" : "Navega, abre Terminal y copia rutas desde el dial de Finder.",
+              "fr" : "Naviguez, ouvrez Terminal et copiez les chemins depuis le cadran Finder.",
+              "it" : "Naviga, apri Terminale e copia i percorsi dal quadrante Finder.",
+              "ja" : "Finder のダイヤルでフォルダ移動、ターミナル起動、パスのコピー。",
+              "zh-Hans" : "使用 Finder 转盘浏览文件夹、打开终端及复制路径。",
+              "zh-Hant" : "使用 Finder 轉盤瀏覽資料夾、開啟終端機及複製路徑。"
+            },
+            "title" : {
+              "de" : "Finder-Werkzeuge",
+              "en" : "Finder Tools",
+              "es" : "Herramientas de Finder",
+              "fr" : "Outils Finder",
+              "it" : "Strumenti Finder",
+              "ja" : "Finder ツール",
+              "zh-Hans" : "Finder 工具",
+              "zh-Hant" : "Finder 工具"
+            },
+            "type" : "dial"
+          }
+        ],
+        "manifest" : {
+          "apiVersion" : 16,
+          "author" : "Spira",
+          "formatVersion" : 16,
+          "gestures" : [
+            "gestures\/finder.tools.json"
+          ],
+          "icon" : "folder",
+          "id" : "app.spira.finder",
+          "license" : "MIT",
+          "minimumHostVersion" : "27.3.0",
+          "operations" : [
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘[",
+                  "keyCode" : 33,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "arrow.left",
+              "id" : "back",
+              "isEnabled" : true,
+              "name" : "Back",
+              "title" : {
+                "de" : "Zurück",
+                "en" : "Back",
+                "es" : "Atrás",
+                "fr" : "Retour",
+                "it" : "Indietro",
+                "ja" : "戻る",
+                "zh-Hans" : "返回",
+                "zh-Hant" : "返回"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘]",
+                  "keyCode" : 30,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "arrow.right",
+              "id" : "forward",
+              "isEnabled" : true,
+              "name" : "Forward",
+              "title" : {
+                "de" : "Vorwärts",
+                "en" : "Forward",
+                "es" : "Adelante",
+                "fr" : "Suivant",
+                "it" : "Avanti",
+                "ja" : "進む",
+                "zh-Hans" : "前进",
+                "zh-Hant" : "前進"
+              }
+            },
+            {
+              "configuration" : {
+                "arguments" : [
+                  "-e",
+                  "on directoryForSelection(selectedItems, currentFolder)\n    if (count of selectedItems) > 1 then error \"Select just one file or folder.\" number 1001\n    if (count of selectedItems) is 0 then\n        if currentFolder is missing value then error \"Open a Finder folder or select one item first.\" number 1002\n        set chosenItem to currentFolder\n    else\n        set chosenItem to item 1 of selectedItems\n    end if\n    set itemAlias to chosenItem as alias\n    set itemInfo to info for itemAlias\n    if folder of itemInfo then\n        set directoryPath to POSIX path of itemAlias\n    else\n        set directoryPath to do shell script \"\/usr\/bin\/dirname \" & quoted form of (POSIX path of itemAlias)\n    end if\n    do shell script \"\/bin\/test -d \" & quoted form of directoryPath\n    return directoryPath\nend directoryForSelection\n\non run\n    try\n        if application \"Finder\" is not running then error \"Finder is not running.\" number 1003\n        tell application \"Finder\"\n            if not frontmost then error \"Run this command while Finder is active.\" number 1004\n            set selectedItems to selection as alias list\n            set currentFolder to missing value\n            if (count of selectedItems) is 0 and (count of Finder windows) > 0 then\n                set currentFolder to target of front Finder window as alias\n            end if\n        end tell\n        set directoryPath to my directoryForSelection(selectedItems, currentFolder)\n        do shell script \"\/usr\/bin\/open -b com.apple.Terminal \" & quoted form of directoryPath\n    on error errorMessage number errorNumber\n        display alert \"Finder Dial — Open Terminal\" message errorMessage as warning\n        error errorMessage number errorNumber\n    end try\nend run"
+                ],
+                "executable" : "\/usr\/bin\/osascript",
+                "requiredFiles" : [
+                  "\/usr\/bin\/open",
+                  "\/usr\/bin\/dirname",
+                  "\/bin\/test"
+                ],
+                "type" : "localCommand"
+              },
+              "icon" : "terminal",
+              "id" : "open-terminal",
+              "isEnabled" : true,
+              "name" : "Open Terminal Here",
+              "title" : {
+                "de" : "Terminal hier öffnen",
+                "en" : "Open Terminal Here",
+                "es" : "Abrir Terminal aquí",
+                "fr" : "Ouvrir Terminal ici",
+                "it" : "Apri Terminale qui",
+                "ja" : "ここでターミナルを開く",
+                "zh-Hans" : "在此打开终端",
+                "zh-Hant" : "在此開啟終端機"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌥⌘C",
+                  "keyCode" : 8,
+                  "modifiers" : [
+                    "command",
+                    "option"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "doc.on.clipboard",
+              "id" : "copy-path",
+              "isEnabled" : true,
+              "name" : "Copy Path",
+              "title" : {
+                "de" : "Pfad kopieren",
+                "en" : "Copy Path",
+                "es" : "Copiar ruta",
+                "fr" : "Copier le chemin",
+                "it" : "Copia percorso",
+                "ja" : "パスをコピー",
+                "zh-Hans" : "复制路径",
+                "zh-Hant" : "複製路徑"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘↑",
+                  "keyCode" : 126,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "arrow.up",
+              "id" : "parent",
+              "isEnabled" : true,
+              "name" : "Enclosing Folder",
+              "title" : {
+                "de" : "Übergeordneter Ordner",
+                "en" : "Enclosing Folder",
+                "es" : "Carpeta superior",
+                "fr" : "Dossier parent",
+                "it" : "Cartella superiore",
+                "ja" : "上位フォルダ",
+                "zh-Hans" : "上一级文件夹",
+                "zh-Hant" : "上一層資料夾"
+              }
+            }
+          ],
+          "scope" : {
+            "bundleIdentifiers" : [
+              "com.apple.finder"
+            ],
+            "kind" : "applications"
+          },
+          "summary" : {
+            "de" : "Ordner öffnen, Terminal starten und Pfade über das Finder-Dial kopieren.",
+            "en" : "Navigate folders, open Terminal and copy paths from the Finder Dial.",
+            "es" : "Navega, abre Terminal y copia rutas desde el dial de Finder.",
+            "fr" : "Naviguez, ouvrez Terminal et copiez les chemins depuis le cadran Finder.",
+            "it" : "Naviga, apri Terminale e copia i percorsi dal quadrante Finder.",
+            "ja" : "Finder のダイヤルでフォルダ移動、ターミナル起動、パスのコピー。",
+            "zh-Hans" : "使用 Finder 转盘浏览文件夹、打开终端及复制路径。",
+            "zh-Hant" : "使用 Finder 轉盤瀏覽資料夾、開啟終端機及複製路徑。"
+          },
+          "title" : {
+            "de" : "Finder-Werkzeuge",
+            "en" : "Finder Tools",
+            "es" : "Herramientas de Finder",
+            "fr" : "Outils Finder",
+            "it" : "Strumenti Finder",
+            "ja" : "Finder ツール",
+            "zh-Hans" : "Finder 工具",
+            "zh-Hant" : "Finder 工具"
+          },
+          "version" : "1.1.3"
+        }
+      }
+    },
+    {
+      "acquisition" : "appResource",
+      "package" : {
+        "gestures" : [
+          {
+            "definition" : {
+              "operationIDs" : [
+                "default.finder",
+                "default.terminal",
+                "default.screenshot"
+              ]
+            },
+            "id" : "starter.basic",
+            "summary" : {
+              "de" : "Finder oder Terminal öffnen oder ein Bildschirmfoto aufnehmen.",
+              "en" : "Open Finder, open Terminal or take a screenshot.",
+              "es" : "Abre Finder, Terminal o haz una captura de pantalla.",
+              "fr" : "Ouvrez Finder, Terminal ou une capture d’écran.",
+              "it" : "Apri Finder, Terminale o acquisisci uno screenshot.",
+              "ja" : "Finder、ターミナル、スクリーンショットを開きます。",
+              "zh-Hans" : "打开 Finder、终端或截取屏幕。",
+              "zh-Hant" : "開啟 Finder、終端機或擷取螢幕畫面。"
+            },
+            "title" : {
+              "de" : "Erste Schritte",
+              "en" : "Starter",
+              "es" : "Primeros pasos",
+              "fr" : "Premiers pas",
+              "it" : "Per iniziare",
+              "ja" : "スターター",
+              "zh-Hans" : "入门操作",
+              "zh-Hant" : "入門操作"
+            },
+            "type" : "dial"
+          }
+        ],
+        "manifest" : {
+          "apiVersion" : 16,
+          "author" : "Spira",
+          "formatVersion" : 16,
+          "gestures" : [
+            "gestures\/starter.basic.json"
+          ],
+          "icon" : "sparkles",
+          "id" : "app.spira.starter",
+          "license" : "MIT",
+          "minimumHostVersion" : "27.3.0",
+          "operations" : [
+            {
+              "configuration" : {
+                "bundleIdentifier" : "com.apple.finder",
+                "type" : "launchApplication"
+              },
+              "icon" : "folder.fill",
+              "id" : "default.finder",
+              "isEnabled" : true,
+              "name" : "Open Finder",
+              "title" : {
+                "de" : "Finder öffnen",
+                "en" : "Open Finder",
+                "es" : "Abrir Finder",
+                "fr" : "Ouvrir Finder",
+                "it" : "Apri Finder",
+                "ja" : "Finder を開く",
+                "zh-Hans" : "打开 Finder",
+                "zh-Hant" : "開啟 Finder"
+              }
+            },
+            {
+              "configuration" : {
+                "bundleIdentifier" : "com.apple.Terminal",
+                "type" : "launchApplication"
+              },
+              "icon" : "terminal.fill",
+              "id" : "default.terminal",
+              "isEnabled" : true,
+              "name" : "Open Terminal",
+              "title" : {
+                "de" : "Terminal öffnen",
+                "en" : "Open Terminal",
+                "es" : "Abrir Terminal",
+                "fr" : "Ouvrir Terminal",
+                "it" : "Apri Terminal",
+                "ja" : "Terminal を開く",
+                "zh-Hans" : "打开终端",
+                "zh-Hant" : "開啟終端機"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘⇧5",
+                  "keyCode" : 23,
+                  "modifiers" : [
+                    "command",
+                    "shift"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "camera.viewfinder",
+              "id" : "default.screenshot",
+              "isEnabled" : true,
+              "name" : "Screenshot",
+              "title" : {
+                "de" : "Bildschirmfoto",
+                "en" : "Screenshot",
+                "es" : "Captura de pantalla",
+                "fr" : "Capture d'écran",
+                "it" : "Screenshot",
+                "ja" : "スクリーンショット",
+                "zh-Hans" : "截屏",
+                "zh-Hant" : "截圖"
+              }
+            }
+          ],
+          "scope" : {
+            "kind" : "universal"
+          },
+          "summary" : {
+            "de" : "Finder oder Terminal öffnen oder ein Bildschirmfoto aufnehmen.",
+            "en" : "Open Finder, open Terminal or take a screenshot.",
+            "es" : "Abre Finder, Terminal o haz una captura de pantalla.",
+            "fr" : "Ouvrez Finder, Terminal ou une capture d’écran.",
+            "it" : "Apri Finder, Terminale o acquisisci uno screenshot.",
+            "ja" : "Finder、ターミナル、スクリーンショットを開きます。",
+            "zh-Hans" : "打开 Finder、终端或截取屏幕。",
+            "zh-Hant" : "開啟 Finder、終端機或擷取螢幕畫面。"
+          },
+          "title" : {
+            "de" : "Erste Schritte",
+            "en" : "Starter",
+            "es" : "Primeros pasos",
+            "fr" : "Premiers pas",
+            "it" : "Per iniziare",
+            "ja" : "スターター",
+            "zh-Hans" : "入门操作",
+            "zh-Hant" : "入門操作"
+          },
+          "version" : "1.0.3"
+        }
+      }
+    },
+    {
+      "acquisition" : "appResource",
+      "package" : {
+        "gestures" : [
+          {
+            "definition" : {
+              "operationIDs" : [
+                "safari.newTab",
+                "safari.closeTab"
+              ]
+            },
+            "id" : "safari.tabs",
+            "summary" : {
+              "de" : "Tabs in Safari öffnen und schließen.",
+              "en" : "Create and close tabs in Safari.",
+              "es" : "Crea y cierra pestañas en Safari.",
+              "fr" : "Créez et fermez des onglets dans Safari.",
+              "it" : "Crea e chiudi schede in Safari.",
+              "ja" : "Safari でタブを作成、閉じます。",
+              "zh-Hans" : "在 Safari 中新建和关闭标签页。",
+              "zh-Hant" : "在 Safari 新增及關閉分頁。"
+            },
+            "title" : {
+              "de" : "Safari-Tabs",
+              "en" : "Safari Tabs",
+              "es" : "Pestañas de Safari",
+              "fr" : "Onglets Safari",
+              "it" : "Schede Safari",
+              "ja" : "Safari のタブ",
+              "zh-Hans" : "Safari 标签页",
+              "zh-Hant" : "Safari 分頁"
+            },
+            "type" : "dial"
+          }
+        ],
+        "manifest" : {
+          "apiVersion" : 16,
+          "author" : "Spira",
+          "formatVersion" : 16,
+          "gestures" : [
+            "gestures\/safari.tabs.json"
+          ],
+          "icon" : "safari",
+          "id" : "app.spira.safari",
+          "license" : "MIT",
+          "minimumHostVersion" : "27.3.0",
+          "operations" : [
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘T",
+                  "keyCode" : 17,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "plus.square.on.square",
+              "id" : "safari.newTab",
+              "isEnabled" : true,
+              "name" : "New Tab",
+              "title" : {
+                "de" : "Neuer Tab",
+                "en" : "New Tab",
+                "es" : "Nueva pestaña",
+                "fr" : "Nouvel onglet",
+                "it" : "Nuova Scheda",
+                "ja" : "新しいタブ",
+                "zh-Hans" : "新建标签页",
+                "zh-Hant" : "新增分頁"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘W",
+                  "keyCode" : 13,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "xmark.square",
+              "id" : "safari.closeTab",
+              "isEnabled" : true,
+              "name" : "Close Tab",
+              "title" : {
+                "de" : "Tab schließen",
+                "en" : "Close Tab",
+                "es" : "Cerrar Pestaña",
+                "fr" : "Fermer l'onglet",
+                "it" : "Chiudi scheda",
+                "ja" : "タブを閉じる",
+                "zh-Hans" : "关闭标签页",
+                "zh-Hant" : "關閉分頁"
+              }
+            }
+          ],
+          "scope" : {
+            "bundleIdentifiers" : [
+              "com.apple.Safari"
+            ],
+            "kind" : "applications"
+          },
+          "summary" : {
+            "de" : "Tabs in Safari öffnen und schließen.",
+            "en" : "Create and close tabs in Safari.",
+            "es" : "Crea y cierra pestañas en Safari.",
+            "fr" : "Créez et fermez des onglets dans Safari.",
+            "it" : "Crea e chiudi schede in Safari.",
+            "ja" : "Safari でタブを作成、閉じます。",
+            "zh-Hans" : "在 Safari 中新建和关闭标签页。",
+            "zh-Hant" : "在 Safari 新增及關閉分頁。"
+          },
+          "title" : {
+            "de" : "Safari-Tabs",
+            "en" : "Safari Tabs",
+            "es" : "Pestañas de Safari",
+            "fr" : "Onglets Safari",
+            "it" : "Schede Safari",
+            "ja" : "Safari のタブ",
+            "zh-Hans" : "Safari 标签页",
+            "zh-Hant" : "Safari 分頁"
+          },
+          "version" : "1.0.3"
+        }
+      }
+    },
+    {
+      "acquisition" : "externalFile",
+      "package" : {
+        "gestures" : [
+          {
+            "definition" : {
+              "category" : "volume",
+              "defaults" : {
+                "armingSeconds" : 0.31,
+                "freezePointer" : false,
+                "hapticEnabled" : false
+              },
+              "interaction" : {
+                "control" : {
+                  "actionID" : "control.volume",
+                  "fullRangeDistance" : 0.55,
+                  "valueMapping" : {
+                    "maximum" : 1,
+                    "minimum" : 0
+                  },
+                  "valueMappingPresets" : [
+                    {
+                      "id" : "smooth",
+                      "title" : {
+                        "de" : "Volle Reichweite",
+                        "en" : "Full range",
+                        "es" : "Rango completo",
+                        "fr" : "Gamme complète",
+                        "it" : "Gamma completa",
+                        "ja" : "全範囲",
+                        "zh-Hans" : "完整范围",
+                        "zh-Hant" : "完整範圍"
+                      },
+                      "valueMapping" : {
+                        "maximum" : 1,
+                        "minimum" : 0
+                      }
+                    },
+                    {
+                      "id" : "quiet",
+                      "title" : {
+                        "de" : "Ruhiger Bereich",
+                        "en" : "Quiet range",
+                        "es" : "Rango silencioso",
+                        "fr" : "Plage silencieuse",
+                        "it" : "Intervallo silenzioso",
+                        "ja" : "静かな範囲",
+                        "zh-Hans" : "安静范围",
+                        "zh-Hant" : "安靜範圍"
+                      },
+                      "valueMapping" : {
+                        "maximum" : 0.4,
+                        "minimum" : 0.1
+                      }
+                    }
+                  ]
+                },
+                "mode" : "continuous",
+                "presentation" : "rail"
+              }
+            },
+            "icon" : "speaker.wave.2.fill",
+            "id" : "volume",
+            "summary" : {
+              "de" : "Schieben, um kontinuierlich anzupassen. Zurück zum Ausgangspunkt und loslassen, um abzubrechen.",
+              "en" : "Slide to adjust continuously. Return to the starting point and lift to cancel.",
+              "es" : "Desliza para ajustar continuamente. Vuelve al punto de inicio y levanta para cancelar.",
+              "fr" : "Faites glisser pour ajuster en continu. Revenez au point de départ et relevez pour annuler.",
+              "it" : "Scorri per regolare continuamente. Torna al punto di partenza e solleva per annullare.",
+              "ja" : "スライドして連続的に調整します。開始点に戻して指を離すとキャンセルされます。",
+              "zh-Hans" : "滑动以连续调整。回到起点后抬手即可取消。",
+              "zh-Hant" : "滑動以連續調整。回到起點後抬手即可取消。"
+            },
+            "title" : {
+              "de" : "Lautstärke anpassen",
+              "en" : "Adjust volume",
+              "es" : "Ajustar volumen",
+              "fr" : "Ajuster le volume",
+              "it" : "Regola volume",
+              "ja" : "音量を調整",
+              "zh-Hans" : "调整音量",
+              "zh-Hant" : "調整音量"
+            },
+            "type" : "edge"
+          }
+        ],
+        "manifest" : {
+          "apiVersion" : 16,
+          "author" : "Spira",
+          "formatVersion" : 16,
+          "gestures" : [
+            "templates\/volume.json"
+          ],
+          "icon" : "slider.horizontal.3",
+          "id" : "org.example.frozen-volume",
+          "license" : "UNLICENSED",
+          "minimumHostVersion" : "27.3.0",
+          "operations" : [
+            {
+              "configuration" : {
+                "type" : "volume"
+              },
+              "icon" : "speaker.wave.2.fill",
+              "id" : "control.volume",
+              "isEnabled" : true,
+              "name" : "Volume",
+              "title" : {
+                "de" : "Lautstärke",
+                "en" : "Volume",
+                "es" : "Volumen",
+                "fr" : "Volume",
+                "it" : "Volume",
+                "ja" : "音量",
+                "zh-Hans" : "音量",
+                "zh-Hant" : "音量"
+              }
+            }
+          ],
+          "scope" : {
+            "kind" : "universal"
+          },
+          "summary" : {
+            "de" : "Passe die Systemlautstärke von der Randmitte aus an.",
+            "en" : "Adjust system volume with a centered edge gesture.",
+            "es" : "Ajusta el volumen del sistema desde el centro del borde.",
+            "fr" : "Réglez le volume système depuis le centre du bord.",
+            "it" : "Regola il volume di sistema dal centro del bordo.",
+            "ja" : "端の中央からスライドしてシステム音量を調整します。",
+            "zh-Hans" : "从边缘中央滑动以调整系统音量。",
+            "zh-Hant" : "從邊緣中央滑動以調整系統音量。"
+          },
+          "title" : {
+            "de" : "Lautstärke",
+            "en" : "Volume",
+            "es" : "Volumen",
+            "fr" : "Volume",
+            "it" : "Volume",
+            "ja" : "音量",
+            "zh-Hans" : "音量",
+            "zh-Hant" : "音量"
+          },
+          "version" : "1.0.0"
+        }
+      }
+    },
+    {
+      "acquisition" : "appResource",
+      "package" : {
+        "gestures" : [
+          {
+            "definition" : {
+              "axis" : "horizontal",
+              "category" : "automation",
+              "interaction" : {
+                "control" : {
+                  "forwardActionID" : "resolve.forward",
+                  "fullRangeDistance" : 0.25,
+                  "reverseActionID" : "resolve.reverse",
+                  "stopActionID" : "resolve.stop"
+                },
+                "mode" : "shuttle",
+                "presentation" : "rail"
+              }
+            },
+            "id" : "shuttle",
+            "summary" : {
+              "de" : "Von der Randmitte nach links oder rechts für Rückwärts- oder Vorwärtswiedergabe mit 1×, 2× oder 4× wischen. Zur Mitte zurückkehren oder loslassen stoppt, solange Resolve im Vordergrund ist. Verwendet J\/K\/L.",
+              "en" : "Slide from the edge center to request reverse or forward playback at 1×, 2× or 4×. Return to neutral or lift to stop while Resolve remains in front. Uses the default J\/K\/L shortcuts.",
+              "es" : "Desliza desde el centro del borde para solicitar reproducción inversa o directa a 1×, 2× o 4×. Vuelve al centro o suelta para detener si Resolve sigue en primer plano. Usa J\/K\/L predeterminados.",
+              "fr" : "Depuis le centre du bord, glissez pour demander une lecture arrière ou avant à 1×, 2× ou 4×. Revenez au centre ou relâchez pour arrêter si Resolve reste au premier plan. Utilise J\/K\/L par défaut.",
+              "it" : "Scorri dal centro del bordo per richiedere la riproduzione indietro o avanti a 1×, 2× o 4×. Torna al centro o rilascia per fermare se Resolve resta in primo piano. Usa J\/K\/L predefiniti.",
+              "ja" : "端の中央から左右にスライドして、1×、2×、4×の逆再生または再生を要求します。Resolveが前面にある間は、中央に戻すか指を離すと停止します。標準のJ\/K\/Lを使用します。",
+              "zh-Hans" : "从边缘中央左右滑动，请求以 1×、2× 或 4× 倒放或正放。回到中立区或抬手时，若 Resolve 仍在前台则停止。使用默认 J\/K\/L 快捷键。",
+              "zh-Hant" : "從邊緣中央左右滑動，要求以 1×、2× 或 4× 倒放或正放。回到中立區或放手時，若 Resolve 仍在前景則停止。使用預設 J\/K\/L 快捷鍵。"
+            },
+            "title" : {
+              "de" : "Resolve-Wiedergabe-Shuttle",
+              "en" : "Resolve Playback Shuttle",
+              "es" : "Shuttle de reproducción de Resolve",
+              "fr" : "Navette de lecture Resolve",
+              "it" : "Shuttle di riproduzione Resolve",
+              "ja" : "Resolve 再生シャトル",
+              "zh-Hans" : "达芬奇播放穿梭",
+              "zh-Hant" : "達芬奇播放穿梭"
+            },
+            "type" : "edge"
+          },
+          {
+            "definition" : {
+              "operationIDs" : [
+                "resolve.dial.split",
+                "resolve.dial.ripple-delete",
+                "resolve.dial.trim-start",
+                "resolve.dial.trim-end",
+                "resolve.dial.marker"
+              ]
+            },
+            "id" : "resolve.editing.dial",
+            "summary" : {
+              "de" : "Durch Drehen einen von fünf Schnittbefehlen auswählen und zum einmaligen Ausführen loslassen. Abbrechen führt nichts aus. Verwendet die Standard-Kurzbefehle von Resolve.",
+              "en" : "Rotate to select one of five editing commands, then release to execute it once. Cancel to execute nothing. Uses Resolve’s default keyboard shortcuts.",
+              "es" : "Gira para elegir uno de cinco comandos de edición y suelta para ejecutarlo una vez. Cancelar no ejecuta nada. Usa los atajos predeterminados de Resolve.",
+              "fr" : "Tournez pour choisir parmi cinq commandes de montage, puis relâchez pour l’exécuter une fois. Annuler n’exécute rien. Utilise les raccourcis par défaut de Resolve.",
+              "it" : "Ruota per scegliere uno dei cinque comandi di montaggio, poi rilascia per eseguirlo una volta. Annullando non viene eseguito nulla. Usa le scorciatoie predefinite di Resolve.",
+              "ja" : "回転して5つの編集コマンドから選び、指を離すと1回実行します。キャンセル時は実行しません。Resolveの標準ショートカットを使用します。",
+              "zh-Hans" : "旋转选择五个剪辑操作之一，放手后执行一次；取消则不执行。使用达芬奇默认快捷键。",
+              "zh-Hant" : "旋轉選擇五個剪輯操作之一，放手後執行一次；取消則不執行。使用達芬奇預設快捷鍵。"
+            },
+            "title" : {
+              "de" : "Resolve-Schnitt-Dial",
+              "en" : "Resolve Editing Dial",
+              "es" : "Dial de edición de Resolve",
+              "fr" : "Molette de montage Resolve",
+              "it" : "Dial di montaggio Resolve",
+              "ja" : "Resolve 編集ダイヤル",
+              "zh-Hans" : "达芬奇剪辑转盘",
+              "zh-Hant" : "達芬奇剪輯轉盤"
+            },
+            "type" : "dial"
+          }
+        ],
+        "manifest" : {
+          "apiVersion" : 16,
+          "author" : "Spira",
+          "configurations" : [
+            {
+              "dialGestureID" : "resolve.editing.dial",
+              "edges" : [
+                {
+                  "gestureID" : "shuttle",
+                  "region" : "top"
+                }
+              ],
+              "id" : "resolve.editing",
+              "summary" : {
+                "de" : "Ordnet den Wiedergabe-Shuttle an der oberen Kante und fünf Schnittbefehle im Dial an. Nur die zum Ersetzen ausgewählten Teile werden geändert. Verwendet die Standard-Kurzbefehle von Resolve.",
+                "en" : "Arrange the playback Shuttle on the top edge and five editing commands on the Dial. Only the parts selected for replacement change. Uses Resolve’s default keyboard shortcuts.",
+                "es" : "Coloca el Shuttle de reproducción en el borde superior y cinco comandos de edición en el Dial. Solo cambian las partes elegidas para reemplazar. Usa los atajos predeterminados de Resolve.",
+                "fr" : "Placez la navette de lecture sur le bord supérieur et cinq commandes de montage sur la molette. Seules les parties choisies pour le remplacement changent. Utilise les raccourcis par défaut de Resolve.",
+                "it" : "Disponi lo shuttle di riproduzione sul bordo superiore e cinque comandi di montaggio sul Dial. Cambiano solo le parti selezionate per la sostituzione. Usa le scorciatoie predefinite di Resolve.",
+                "ja" : "再生シャトルを上端に、5つの編集コマンドをダイヤルに配置します。置き換え対象に選んだ部分だけを変更します。Resolveの標準ショートカットを使用します。",
+                "zh-Hans" : "将播放穿梭安排在上方边缘，并配置五个操作的剪辑转盘。仅变更明确选择替换的部位。使用达芬奇默认快捷键。",
+                "zh-Hant" : "將播放穿梭安排在上方邊緣，並配置五個操作的剪輯轉盤。僅變更明確選擇取代的部位。使用達芬奇預設快捷鍵。"
+              },
+              "title" : {
+                "de" : "Resolve-Schnittkonfiguration",
+                "en" : "Resolve Editing Configuration",
+                "es" : "Configuración de edición de Resolve",
+                "fr" : "Configuration de montage Resolve",
+                "it" : "Configurazione di montaggio Resolve",
+                "ja" : "Resolve 編集設定",
+                "zh-Hans" : "达芬奇剪辑配置",
+                "zh-Hant" : "達芬奇剪輯配置"
+              }
+            }
+          ],
+          "formatVersion" : 16,
+          "gestures" : [
+            "gestures\/shuttle.json",
+            "gestures\/resolve.editing.dial.json"
+          ],
+          "icon" : "play.rectangle",
+          "id" : "app.spira.resolve",
+          "license" : "UNLICENSED",
+          "minimumHostVersion" : "27.3.0",
+          "operations" : [
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "J",
+                  "keyCode" : 38,
+                  "modifiers" : [
+
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "backward.fill",
+              "id" : "resolve.reverse",
+              "isEnabled" : true,
+              "name" : "Shuttle reverse",
+              "title" : {
+                "de" : "Rückwärts vorspulen",
+                "en" : "Shuttle reverse",
+                "es" : "Retroceder transporte",
+                "fr" : "Navette arrière",
+                "it" : "Shuttle indietro",
+                "ja" : "シャトル逆再生",
+                "zh-Hans" : "穿梭倒放",
+                "zh-Hant" : "穿梭倒放"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "K",
+                  "keyCode" : 40,
+                  "modifiers" : [
+
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "stop.fill",
+              "id" : "resolve.stop",
+              "isEnabled" : true,
+              "name" : "Shuttle stop",
+              "title" : {
+                "de" : "Stopp vorspulen",
+                "en" : "Shuttle stop",
+                "es" : "Detener transporte",
+                "fr" : "Arrêt navette",
+                "it" : "Stop shuttle",
+                "ja" : "シャトル停止",
+                "zh-Hans" : "穿梭停止",
+                "zh-Hant" : "穿梭停止"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "L",
+                  "keyCode" : 37,
+                  "modifiers" : [
+
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "forward.fill",
+              "id" : "resolve.forward",
+              "isEnabled" : true,
+              "name" : "Shuttle forward",
+              "title" : {
+                "de" : "Vorspulen vorwärts",
+                "en" : "Shuttle forward",
+                "es" : "Avanzar transporte",
+                "fr" : "Navette avant",
+                "it" : "Shuttle avanti",
+                "ja" : "シャトル順再生",
+                "zh-Hans" : "穿梭正放",
+                "zh-Hant" : "穿梭正放"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘B",
+                  "keyCode" : 11,
+                  "modifiers" : [
+                    "command"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "scissors",
+              "id" : "resolve.dial.split",
+              "isEnabled" : true,
+              "name" : "Split",
+              "title" : {
+                "de" : "Teilen",
+                "en" : "Split",
+                "es" : "Dividir",
+                "fr" : "Fractionner",
+                "it" : "Dividi",
+                "ja" : "分割",
+                "zh-Hans" : "分割",
+                "zh-Hant" : "分割"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⇧Delete",
+                  "keyCode" : 51,
+                  "modifiers" : [
+                    "shift"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "trash.fill",
+              "id" : "resolve.dial.ripple-delete",
+              "isEnabled" : true,
+              "name" : "Ripple Delete",
+              "title" : {
+                "de" : "Ripple-Löschen",
+                "en" : "Ripple Delete",
+                "es" : "Eliminar con ondulación",
+                "fr" : "Suppression en ripple",
+                "it" : "Elimina a cascata",
+                "ja" : "リップル削除",
+                "zh-Hans" : "波纹删除",
+                "zh-Hant" : "波紋刪除"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘⇧[",
+                  "keyCode" : 33,
+                  "modifiers" : [
+                    "command",
+                    "shift"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "arrow.right.to.line",
+              "id" : "resolve.dial.trim-start",
+              "isEnabled" : true,
+              "name" : "Trim Start to Playhead",
+              "title" : {
+                "de" : "Zum Abspielmarker schneiden (Anfang)",
+                "en" : "Trim Start to Playhead",
+                "es" : "Recortar inicio hasta el cabezal de reproducción",
+                "fr" : "Couper le début jusqu'à la tête de lecture",
+                "it" : "Rifila l'inizio fino alla testina di riproduzione",
+                "ja" : "再生ヘッドに合わせて開始位置をトリム",
+                "zh-Hans" : "剪掉前段",
+                "zh-Hant" : "剪掉前段"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "⌘⇧]",
+                  "keyCode" : 30,
+                  "modifiers" : [
+                    "command",
+                    "shift"
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "arrow.left.to.line",
+              "id" : "resolve.dial.trim-end",
+              "isEnabled" : true,
+              "name" : "Trim End to Playhead",
+              "title" : {
+                "de" : "Zum Abspielmarker schneiden (Ende)",
+                "en" : "Trim End to Playhead",
+                "es" : "Recortar fin hasta el cabezal de reproducción",
+                "fr" : "Couper la fin jusqu'à la tête de lecture",
+                "it" : "Rifila la fine fino alla testina di riproduzione",
+                "ja" : "再生ヘッドに合わせて終了位置をトリム",
+                "zh-Hans" : "剪掉后段",
+                "zh-Hant" : "剪掉後段"
+              }
+            },
+            {
+              "configuration" : {
+                "shortcut" : {
+                  "display" : "M",
+                  "keyCode" : 46,
+                  "modifiers" : [
+
+                  ]
+                },
+                "type" : "keyboardShortcut"
+              },
+              "icon" : "bookmark.fill",
+              "id" : "resolve.dial.marker",
+              "isEnabled" : true,
+              "name" : "Add Marker",
+              "title" : {
+                "de" : "Marker hinzufügen",
+                "en" : "Add Marker",
+                "es" : "Agregar marcador",
+                "fr" : "Ajouter un marqueur",
+                "it" : "Aggiungi marcatore",
+                "ja" : "マーカーを追加",
+                "zh-Hans" : "加标记",
+                "zh-Hant" : "加標記"
+              }
+            }
+          ],
+          "scope" : {
+            "bundleIdentifiers" : [
+              "com.blackmagic-design.DaVinciResolve"
+            ],
+            "kind" : "applications"
+          },
+          "summary" : {
+            "de" : "Steuere Shuttle-Wiedergabe und häufige Schnittfunktionen mit Kurzbefehlen.",
+            "en" : "Control shuttle playback and common editing operations with keyboard shortcuts.",
+            "es" : "Controla la reproducción shuttle y las operaciones de edición habituales con atajos.",
+            "fr" : "Contrôlez la lecture shuttle et les opérations de montage courantes avec des raccourcis.",
+            "it" : "Controlla la riproduzione shuttle e le operazioni di montaggio comuni con scorciatoie.",
+            "ja" : "ショートカットでシャトル再生と基本的な編集操作を制御します。",
+            "zh-Hans" : "使用快捷键控制穿梭播放与常用剪辑操作。",
+            "zh-Hant" : "使用快捷鍵控制穿梭播放與常用剪輯操作。"
+          },
+          "title" : {
+            "de" : "DaVinci Resolve",
+            "en" : "DaVinci Resolve",
+            "es" : "DaVinci Resolve",
+            "fr" : "DaVinci Resolve",
+            "it" : "DaVinci Resolve",
+            "ja" : "DaVinci Resolve",
+            "zh-Hans" : "DaVinci Resolve",
+            "zh-Hant" : "DaVinci Resolve"
+          },
+          "version" : "1.0.4"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "brightness",
+  "title": {
+    "en": "Adjust brightness",
+    "zh-Hans": "调节亮度",
+    "zh-Hant": "調整亮度"
+  },
+  "summary": {
+    "en": "Slide to adjust display brightness.",
+    "zh-Hans": "滑动调节显示器亮度。",
+    "zh-Hant": "滑動調整顯示器亮度。"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "brightness",
+    "interaction": {
+      "presentation": "rail",
+      "control": {
+        "actionID": "brightness",
+        "fullRangeDistance": 0.55
+      },
+      "mode": "continuous"
+    }
+  }
+}

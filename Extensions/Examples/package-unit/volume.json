@@ -1,0 +1,21 @@
+{
+  "id": "volume",
+  "title": {
+    "en": "Volume"
+  },
+  "summary": {
+    "en": "Adjust volume with a native scalar gesture."
+  },
+  "type": "edge",
+  "definition": {
+    "category": "volume",
+    "interaction": {
+      "presentation": "rail",
+      "control": {
+        "actionID": "volume",
+        "fullRangeDistance": 0.55
+      },
+      "mode": "continuous"
+    }
+  }
+}

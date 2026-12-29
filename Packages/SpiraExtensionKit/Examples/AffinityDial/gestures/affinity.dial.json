@@ -1,0 +1,33 @@
+{
+  "id": "affinity.dial",
+  "type": "dial",
+  "title": {
+    "en": "Affinity Dial",
+    "zh-Hant": "Affinity 轉盤",
+    "zh-Hans": "Affinity 转盘",
+    "ja": "Affinity ダイヤル",
+    "fr": "Cadran Affinity",
+    "it": "Quadrante Affinity",
+    "de": "Affinity-Drehrad",
+    "es": "Dial de Affinity"
+  },
+  "summary": {
+    "en": "Switch studios with F1–F3 and tools with V/U.",
+    "zh-Hant": "以 F1–F3 切換工作室，V／U 切換工具。",
+    "zh-Hans": "用 F1–F3 切换工作室，V／U 切换工具。",
+    "ja": "F1–F3 でスタジオ、V／U でツールを切り替えます。",
+    "fr": "Changez de studio avec F1–F3 et d’outil avec V/U.",
+    "it": "Cambia studio con F1–F3 e strumento con V/U.",
+    "de": "Studios mit F1–F3 und Werkzeuge mit V/U wechseln.",
+    "es": "Cambia de estudio con F1–F3 y de herramienta con V/U."
+  },
+  "definition": {
+    "operationIDs": [
+      "studio-1",
+      "studio-2",
+      "studio-3",
+      "move",
+      "tool-u"
+    ]
+  }
+}

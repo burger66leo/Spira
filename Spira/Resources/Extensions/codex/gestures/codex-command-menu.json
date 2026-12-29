@@ -1,0 +1,37 @@
+{
+  "id": "codex.command-menu",
+  "type": "edge",
+  "title": {
+    "en": "Open Codex Command Menu",
+    "zh-Hant": "開啟 Codex 命令選單",
+    "zh-Hans": "打开 Codex 命令菜单",
+    "ja": "Codex のコマンドメニューを開く",
+    "fr": "Ouvrir le menu de commandes de Codex",
+    "it": "Apri il menu dei comandi di Codex",
+    "de": "Codex-Befehlsmenü öffnen",
+    "es": "Abrir el menú de comandos de Codex"
+  },
+  "summary": {
+    "en": "Slide in either direction along the assigned edge and release to open the command menu.",
+    "zh-Hant": "沿著指定邊緣往任一方向滑動，放開即可開啟命令選單。",
+    "zh-Hans": "沿选定的边缘向任一方向滑动，松开即可打开命令菜单。",
+    "ja": "割り当てたエッジに沿ってどちらかの方向にスライドし、指を離すとコマンドメニューが開きます。",
+    "fr": "Glissez le long du bord choisi dans un sens ou dans l’autre, puis relâchez pour ouvrir le menu de commandes.",
+    "it": "Scorri in una delle due direzioni lungo il bordo assegnato e rilascia per aprire il menu dei comandi.",
+    "de": "Streiche entlang des zugewiesenen Rands in eine beliebige Richtung und lass los, um das Befehlsmenü zu öffnen.",
+    "es": "Desliza en cualquier dirección por el borde asignado y suelta para abrir el menú de comandos."
+  },
+  "definition": {
+    "category": "automation",
+    "interaction": {
+      "mode": "staged",
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "open-command-menu",
+          "positiveActionID": "open-command-menu"
+        }
+      ]
+    }
+  }
+}

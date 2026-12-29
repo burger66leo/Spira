@@ -1,0 +1,46 @@
+{
+  "id": "calendar-days",
+  "summary": {
+    "en": "Left near/middle/far: 2/3/4 days. Right: 5/6/7 days. Release to apply; neutral or cancellation does nothing.",
+    "zh-Hant": "左滑近／中／遠為 2／3／4 天，右滑為 5／6／7 天。放開套用，中央或取消不變更。",
+    "zh-Hans": "左滑近／中／远为 2／3／4 天，右滑为 5／6／7 天。松手应用，中央或取消不更改。",
+    "ja": "左側の近／中／遠で2／3／4日、右側で5／6／7日を選びます。指を離すと適用し、中央またはキャンセル時は変更しません。",
+    "fr": "À gauche, près/milieu/loin : 2/3/4 jours. À droite : 5/6/7 jours. Relâchez pour appliquer ; au centre ou en cas d’annulation, rien ne change.",
+    "it": "A sinistra, vicino/medio/lontano: 2/3/4 giorni. A destra: 5/6/7 giorni. Rilascia per applicare; al centro o annullando non cambia nulla.",
+    "de": "Links nah/mittel/weit: 2/3/4 Tage. Rechts: 5/6/7 Tage. Loslassen zum Anwenden; in der Mitte oder beim Abbrechen bleibt alles unverändert.",
+    "es": "Izquierda cerca/medio/lejos: 2/3/4 días. Derecha: 5/6/7 días. Suelta para aplicar; en el centro o al cancelar no cambia nada."
+  },
+  "title": {
+    "en": "Calendar Day Count",
+    "zh-Hant": "日曆顯示天數",
+    "zh-Hans": "日历显示天数",
+    "ja": "カレンダーの表示日数",
+    "fr": "Nombre de jours du calendrier",
+    "it": "Numero di giorni del calendario",
+    "de": "Anzahl der Kalendertage",
+    "es": "Número de días del calendario"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "automation",
+    "axis": "horizontal",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "days-2",
+          "positiveActionID": "days-5"
+        },
+        {
+          "negativeActionID": "days-3",
+          "positiveActionID": "days-6"
+        },
+        {
+          "negativeActionID": "days-4",
+          "positiveActionID": "days-7"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

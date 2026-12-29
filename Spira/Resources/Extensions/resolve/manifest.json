@@ -1,0 +1,286 @@
+{
+  "guide": {
+    "en": "## What you can do\n\nShuttle through the timeline with an edge gesture, or use the editing Dial for actions like Split and Add Marker. The templates use Resolve’s default shortcuts.\n\n## Quick start\n\n1. Apply **Resolve Playback Shuttle** to the top edge for DaVinci Resolve, then bring a timeline to the foreground.\n2. Slide right from the center of that edge to play forward. Slide farther for 2× or 4× speed. Return to the center or lift to stop.",
+    "zh-Hant": "## 可以做什麼\n\n用邊緣手勢在時間軸上來回播放，或用剪輯轉盤分割片段、加入標記。範本使用 DaVinci Resolve 的預設快捷鍵。\n\n## 快速開始\n\n1. 把 **達芬奇播放穿梭** 套用到 DaVinci Resolve 的上方邊緣，再切到有時間軸的 Resolve 視窗。\n2. 從上方邊緣中央向右滑開始正向播放，滑得更遠可切到 2 倍或 4 倍速。滑回中央或放開即可停止。",
+    "zh-Hans": "## 可以做什么\n\n用边缘手势在时间线上来回播放，或用剪辑转盘拆分片段、添加标记。模板使用 DaVinci Resolve 的默认快捷键。\n\n## 快速开始\n\n1. 将 **达芬奇播放穿梭** 应用到 DaVinci Resolve 的上边缘，再切换到有时间线的 Resolve 窗口。\n2. 从上边缘中央向右滑动以正向播放，滑得更远可切到 2 倍或 4 倍速。滑回中央或松开即可停止。",
+    "ja": "## できること\n\nエッジジェスチャーでタイムラインを前後に再生し、編集ダイヤルではクリップの分割やマーカーの追加ができます。Resolve の既定のショートカットを使用します。\n\n## クイックスタート\n\n1. **Resolve 再生シャトル** を DaVinci Resolve の上辺に適用し、タイムラインを開いた Resolve を手前に表示します。\n2. 上辺の中央から右にスライドすると順方向に再生します。さらに滑らせると2倍または4倍速になります。中央に戻すか、指を離すと停止します。",
+    "fr": "## Fonctionnalités\n\nParcourez la timeline avec un geste de bord ou utilisez la molette de montage pour scinder un plan et poser un marqueur. Les modèles utilisent les raccourcis par défaut de Resolve.\n\n## Premiers pas\n\n1. Appliquez **Navette de lecture Resolve** au bord supérieur pour DaVinci Resolve, puis affichez une timeline au premier plan.\n2. Glissez vers la droite depuis le milieu du bord pour avancer. Allez plus loin pour passer à 2× ou 4×. Revenez au centre ou relevez le doigt pour arrêter.",
+    "it": "## Cosa puoi fare\n\nPercorri la timeline con un gesto sul bordo oppure usa il quadrante di montaggio per dividere una clip o aggiungere un marcatore. I modelli usano le scorciatoie predefinite di Resolve.\n\n## Per iniziare\n\n1. Applica **Shuttle di riproduzione Resolve** al bordo superiore di DaVinci Resolve e porta in primo piano una timeline.\n2. Scorri verso destra dal centro del bordo per riprodurre in avanti. Scorri più lontano per passare a 2× o 4×. Torna al centro o solleva il dito per fermarti.",
+    "de": "## Funktionen\n\nMit einer Randgeste kannst du in der Zeitleiste vor- und zurückspulen. Das Schnitt-Drehrad lässt dich etwa Clips teilen oder Marker setzen. Die Vorlagen nutzen Resolves Standardkürzel.\n\n## Erste Schritte\n\n1. Wende **Resolve-Wiedergabe-Shuttle** für DaVinci Resolve auf den oberen Rand an und bringe Resolve mit einer geöffneten Zeitleiste in den Vordergrund.\n2. Wische von der Randmitte nach rechts, um vorwärts abzuspielen. Wische weiter für 2× oder 4×. Kehre zum Stoppen in die Mitte zurück oder hebe den Finger an.",
+    "es": "## Qué puedes hacer\n\nRecorre la línea de tiempo con un gesto de borde o usa el dial de edición para dividir clips y añadir marcadores. Las plantillas usan los atajos predeterminados de Resolve.\n\n## Primeros pasos\n\n1. Aplica **Shuttle de reproducción de Resolve** al borde superior para DaVinci Resolve y pon en primer plano una ventana con una línea de tiempo.\n2. Desliza hacia la derecha desde el centro del borde para reproducir hacia delante. Desliza más lejos para pasar a 2× o 4×. Vuelve al centro o levanta el dedo para detener la reproducción."
+  },
+  "formatVersion": 17,
+  "apiVersion": 17,
+  "minimumHostVersion": "27.4.0",
+  "id": "app.spira.resolve",
+  "author": "Spira",
+  "license": "MIT",
+  "version": "1.0.8",
+  "operations": [
+    {
+      "id": "resolve.reverse",
+      "name": "Shuttle reverse",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 38,
+          "modifiers": [],
+          "display": "J"
+        }
+      },
+      "title": {
+        "en": "Shuttle reverse",
+        "zh-Hans": "穿梭倒放",
+        "zh-Hant": "穿梭倒放",
+        "ja": "シャトル逆再生",
+        "fr": "Navette arrière",
+        "it": "Shuttle indietro",
+        "de": "Rückwärts vorspulen",
+        "es": "Retroceder transporte"
+      },
+      "icon": "backward.fill"
+    },
+    {
+      "id": "resolve.stop",
+      "name": "Shuttle stop",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 40,
+          "modifiers": [],
+          "display": "K"
+        }
+      },
+      "title": {
+        "en": "Shuttle stop",
+        "zh-Hans": "穿梭停止",
+        "zh-Hant": "穿梭停止",
+        "ja": "シャトル停止",
+        "fr": "Arrêt navette",
+        "it": "Stop shuttle",
+        "de": "Stopp vorspulen",
+        "es": "Detener transporte"
+      },
+      "icon": "stop.fill"
+    },
+    {
+      "id": "resolve.forward",
+      "name": "Shuttle forward",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 37,
+          "modifiers": [],
+          "display": "L"
+        }
+      },
+      "title": {
+        "en": "Shuttle forward",
+        "zh-Hans": "穿梭正放",
+        "zh-Hant": "穿梭正放",
+        "ja": "シャトル順再生",
+        "fr": "Navette avant",
+        "it": "Shuttle avanti",
+        "de": "Vorspulen vorwärts",
+        "es": "Avanzar transporte"
+      },
+      "icon": "forward.fill"
+    },
+    {
+      "id": "resolve.dial.split",
+      "name": "Split",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 11,
+          "modifiers": [
+            "command"
+          ],
+          "display": "⌘B"
+        }
+      },
+      "title": {
+        "en": "Split",
+        "zh-Hans": "分割",
+        "zh-Hant": "分割",
+        "ja": "分割",
+        "fr": "Fractionner",
+        "it": "Dividi",
+        "de": "Teilen",
+        "es": "Dividir"
+      },
+      "icon": "scissors"
+    },
+    {
+      "id": "resolve.dial.ripple-delete",
+      "name": "Ripple Delete",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 51,
+          "modifiers": [
+            "shift"
+          ],
+          "display": "⇧Delete"
+        }
+      },
+      "title": {
+        "en": "Ripple Delete",
+        "zh-Hans": "波纹删除",
+        "zh-Hant": "波紋刪除",
+        "ja": "リップル削除",
+        "fr": "Suppression en ripple",
+        "it": "Elimina a cascata",
+        "de": "Ripple-Löschen",
+        "es": "Eliminar con ondulación"
+      },
+      "icon": "trash.fill"
+    },
+    {
+      "id": "resolve.dial.trim-start",
+      "name": "Trim Start to Playhead",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 33,
+          "modifiers": [
+            "command",
+            "shift"
+          ],
+          "display": "⌘⇧["
+        }
+      },
+      "title": {
+        "en": "Trim Start to Playhead",
+        "zh-Hans": "剪掉前段",
+        "zh-Hant": "剪掉前段",
+        "ja": "再生ヘッドに合わせて開始位置をトリム",
+        "fr": "Couper le début jusqu'à la tête de lecture",
+        "it": "Rifila l'inizio fino alla testina di riproduzione",
+        "de": "Zum Abspielmarker schneiden (Anfang)",
+        "es": "Recortar inicio hasta el cabezal de reproducción"
+      },
+      "icon": "arrow.right.to.line"
+    },
+    {
+      "id": "resolve.dial.trim-end",
+      "name": "Trim End to Playhead",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 30,
+          "modifiers": [
+            "command",
+            "shift"
+          ],
+          "display": "⌘⇧]"
+        }
+      },
+      "title": {
+        "en": "Trim End to Playhead",
+        "zh-Hans": "剪掉后段",
+        "zh-Hant": "剪掉後段",
+        "ja": "再生ヘッドに合わせて終了位置をトリム",
+        "fr": "Couper la fin jusqu'à la tête de lecture",
+        "it": "Rifila la fine fino alla testina di riproduzione",
+        "de": "Zum Abspielmarker schneiden (Ende)",
+        "es": "Recortar fin hasta el cabezal de reproducción"
+      },
+      "icon": "arrow.left.to.line"
+    },
+    {
+      "id": "resolve.dial.marker",
+      "name": "Add Marker",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 46,
+          "modifiers": [],
+          "display": "M"
+        }
+      },
+      "title": {
+        "en": "Add Marker",
+        "zh-Hans": "加标记",
+        "zh-Hant": "加標記",
+        "ja": "マーカーを追加",
+        "fr": "Ajouter un marqueur",
+        "it": "Aggiungi marcatore",
+        "de": "Marker hinzufügen",
+        "es": "Agregar marcador"
+      },
+      "icon": "bookmark.fill"
+    }
+  ],
+  "title": {
+    "en": "DaVinci Resolve",
+    "zh-Hant": "DaVinci Resolve",
+    "zh-Hans": "DaVinci Resolve",
+    "ja": "DaVinci Resolve",
+    "fr": "DaVinci Resolve",
+    "it": "DaVinci Resolve",
+    "de": "DaVinci Resolve",
+    "es": "DaVinci Resolve"
+  },
+  "summary": {
+    "en": "Control shuttle playback and common editing operations with keyboard shortcuts.",
+    "zh-Hant": "使用快捷鍵控制穿梭播放與常用剪輯操作。",
+    "zh-Hans": "使用快捷键控制穿梭播放与常用剪辑操作。",
+    "ja": "ショートカットでシャトル再生と基本的な編集操作を制御します。",
+    "fr": "Contrôlez la lecture shuttle et les opérations de montage courantes avec des raccourcis.",
+    "it": "Controlla la riproduzione shuttle e le operazioni di montaggio comuni con scorciatoie.",
+    "de": "Steuere Shuttle-Wiedergabe und häufige Schnittfunktionen mit Kurzbefehlen.",
+    "es": "Controla la reproducción shuttle y las operaciones de edición habituales con atajos."
+  },
+  "scope": {
+    "kind": "applications",
+    "bundleIdentifiers": [
+      "com.blackmagic-design.DaVinciResolve"
+    ]
+  },
+  "gestures": [
+    "gestures/shuttle.json",
+    "gestures/resolve.editing.dial.json"
+  ],
+  "configurations": [
+    {
+      "id": "resolve.editing",
+      "title": {
+        "en": "Resolve Editing Configuration",
+        "zh-Hans": "达芬奇剪辑配置",
+        "zh-Hant": "達芬奇剪輯配置",
+        "ja": "Resolve 編集設定",
+        "fr": "Configuration de montage Resolve",
+        "it": "Configurazione di montaggio Resolve",
+        "de": "Resolve-Schnittkonfiguration",
+        "es": "Configuración de edición de Resolve"
+      },
+      "summary": {
+        "en": "Arrange the playback Shuttle on the top edge and five editing commands on the Dial. Only the parts selected for replacement change. Uses Resolve’s default keyboard shortcuts.",
+        "zh-Hans": "将播放穿梭安排在上方边缘，并配置五个操作的剪辑转盘。仅变更明确选择替换的部位。使用达芬奇默认快捷键。",
+        "zh-Hant": "將播放穿梭安排在上方邊緣，並配置五個操作的剪輯轉盤。僅變更明確選擇取代的部位。使用達芬奇預設快捷鍵。",
+        "ja": "再生シャトルを上端に、5つの編集コマンドをダイヤルに配置します。置き換え対象に選んだ部分だけを変更します。Resolveの標準ショートカットを使用します。",
+        "fr": "Placez la navette de lecture sur le bord supérieur et cinq commandes de montage sur la molette. Seules les parties choisies pour le remplacement changent. Utilise les raccourcis par défaut de Resolve.",
+        "it": "Disponi lo shuttle di riproduzione sul bordo superiore e cinque comandi di montaggio sul Dial. Cambiano solo le parti selezionate per la sostituzione. Usa le scorciatoie predefinite di Resolve.",
+        "de": "Ordnet den Wiedergabe-Shuttle an der oberen Kante und fünf Schnittbefehle im Dial an. Nur die zum Ersetzen ausgewählten Teile werden geändert. Verwendet die Standard-Kurzbefehle von Resolve.",
+        "es": "Coloca el Shuttle de reproducción en el borde superior y cinco comandos de edición en el Dial. Solo cambian las partes elegidas para reemplazar. Usa los atajos predeterminados de Resolve."
+      },
+      "edges": [
+        {
+          "region": "top",
+          "gestureID": "shuttle"
+        }
+      ],
+      "dialGestureID": "resolve.editing.dial"
+    }
+  ],
+  "icon": "play.rectangle"
+}

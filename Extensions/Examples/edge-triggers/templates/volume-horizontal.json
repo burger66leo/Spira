@@ -1,0 +1,36 @@
+{
+  "id": "volume-horizontal",
+  "title": {
+    "en": "Whole-edge volume",
+    "zh-Hans": "整边音量",
+    "zh-Hant": "整邊音量"
+  },
+  "summary": {
+    "en": "Start anywhere along the edge and slide from your contact point.",
+    "zh-Hans": "从边缘任意位置开始，以落点为起点滑动。",
+    "zh-Hant": "從邊緣任意位置開始，以落點為起點滑動。"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "volume",
+    "axis": "horizontal",
+    "interaction": {
+      "presentation": "rail",
+      "control": {
+        "actionID": "volume",
+        "fullRangeDistance": 0.55
+      },
+      "mode": "continuous"
+    },
+    "defaults": {
+      "armingSeconds": 0.15,
+      "regionDepth": 0.08
+    },
+    "trigger": {
+      "coverage": "wholeEdge",
+      "reference": "contact",
+      "activation": "motion",
+      "cornerInset": 0.12
+    }
+  }
+}

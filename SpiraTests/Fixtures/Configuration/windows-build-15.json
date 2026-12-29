@@ -1,0 +1,724 @@
+{
+  "gestures" : [
+    {
+      "definition" : {
+        "axis" : "horizontal",
+        "category" : "windows",
+        "interaction" : {
+          "mode" : "staged",
+          "presentation" : "regions",
+          "stages" : [
+            {
+              "negativeActionID" : "window.leftTwoThirds",
+              "positiveActionID" : "window.rightTwoThirds"
+            },
+            {
+              "negativeActionID" : "window.leftHalf",
+              "positiveActionID" : "window.rightHalf"
+            },
+            {
+              "negativeActionID" : "window.leftThird",
+              "positiveActionID" : "window.rightThird"
+            }
+          ]
+        }
+      },
+      "id" : "split",
+      "summary" : {
+        "de" : "Nach links oder rechts wischen: zwei Drittel, die Hälfte, dann ein Drittel. Zielvorschau; loslassen, um zu platzieren.",
+        "en" : "Slide left or right: two thirds, half, then one third. Preview the destination; release to place.",
+        "es" : "Deslice a la izquierda o derecha: dos tercios, la mitad, luego un tercio. Previsualice el destino; suelte para colocar.",
+        "fr" : "Glissez à gauche ou à droite : deux tiers, moitié, puis un tiers. Prévisualisez la destination ; relâchez pour placer.",
+        "it" : "Scorri a sinistra o a destra: due terzi, metà, quindi un terzo. Anteprima della destinazione; rilascia per posizionare.",
+        "ja" : "左または右にスライド：三分の二、半分、次に三分の一。目的地をプレビューし、離すと配置されます。",
+        "zh-Hans" : "向左或向右滑动：依次为三分之二、半屏、三分之一。预览落点，松开后放置。",
+        "zh-Hant" : "向左或向右滑動：依序為三分之二、半螢幕、三分之一。預覽落點，放開後放置。"
+      },
+      "title" : {
+        "de" : "Links/rechts Aufteilung",
+        "en" : "Left/right split",
+        "es" : "División izquierda/derecha",
+        "fr" : "Division gauche/droite",
+        "it" : "Divisione sinistra/destra",
+        "ja" : "左右分割",
+        "zh-Hans" : "左右分割",
+        "zh-Hant" : "左右分割"
+      },
+      "type" : "edge"
+    },
+    {
+      "definition" : {
+        "axis" : "vertical",
+        "category" : "windows",
+        "interaction" : {
+          "mode" : "staged",
+          "presentation" : "regions",
+          "stages" : [
+            {
+              "negativeActionID" : "window.bottomHalf",
+              "positiveActionID" : "window.topHalf"
+            }
+          ]
+        }
+      },
+      "id" : "verticalSplit",
+      "summary" : {
+        "de" : "Nach oben oder unten loslassen, um das Fenster in der oberen oder unteren Hälfte zu platzieren.",
+        "en" : "Release upward or downward to place the window in the top or bottom half.",
+        "es" : "Suelta hacia arriba o hacia abajo para colocar la ventana en la mitad superior o inferior.",
+        "fr" : "Relâchez vers le haut ou vers le bas pour placer la fenêtre dans la moitié supérieure ou inférieure.",
+        "it" : "Rilascia verso l’alto o verso il basso per posizionare la finestra nella metà superiore o inferiore.",
+        "ja" : "上下に離すとウィンドウを上半分または下半分に配置します。",
+        "zh-Hans" : "向上或向下滑动并松开，将窗口放到上半屏或下半屏。",
+        "zh-Hant" : "向上或向下滑動並放開，將視窗放到上半螢幕或下半螢幕。"
+      },
+      "title" : {
+        "de" : "Oben/unten geteilt",
+        "en" : "Top/bottom split",
+        "es" : "División superior/inferior",
+        "fr" : "Fraction supérieure/inférieure",
+        "it" : "Divisione superiore/inferiore",
+        "ja" : "上下分割",
+        "zh-Hans" : "上下分割",
+        "zh-Hant" : "上下分割"
+      },
+      "type" : "edge"
+    },
+    {
+      "definition" : {
+        "axis" : "vertical",
+        "category" : "windows",
+        "interaction" : {
+          "mode" : "staged",
+          "presentation" : "regions",
+          "stages" : [
+            {
+              "negativeActionID" : "window.restore",
+              "positiveActionID" : "window.fill"
+            }
+          ]
+        }
+      },
+      "id" : "size",
+      "summary" : {
+        "de" : "Nach oben loslassen, um den Arbeitsbereich auszufüllen; nach unten loslassen, um die Position und Größe wiederherzustellen, bevor Spira dieses Fenster erstmals angeordnet hat. Manuelle Änderungen beenden die Wiederherstellungshistorie.",
+        "en" : "Release upward to fill the work area; release downward to restore the position and size before Spira first arranged this window. Manual changes end restore history.",
+        "es" : "Soltar hacia arriba para llenar el área de trabajo; soltar hacia abajo para restaurar la posición y tamaño antes de que Spira organizara esta ventana por primera vez. Los cambios manuales terminan el historial de restauración.",
+        "fr" : "Relâchez vers le haut pour remplir la zone de travail ; relâchez vers le bas pour restaurer la position et la taille avant que Spira n'ait d'abord organisé cette fenêtre. Les modifications manuelles mettent fin à l'historique de restauration.",
+        "it" : "Rilascia verso l'alto per riempire l'area di lavoro; rilascia verso il basso per ripristinare la posizione e le dimensioni prima che Spira disponesse questa finestra. Le modifiche manuali terminano la cronologia del ripristino.",
+        "ja" : "上方向にリリースすると作業エリアを埋めます。下方向にリリースすると、Spira が最初にこのウィンドウを配置する前の位置とサイズに戻します。手動での変更は履歴を終了します。",
+        "zh-Hans" : "向上滑动并松开可填满工作区；向下可还原 Spira 首次排列此窗口前的位置与大小。手动移动或缩放后，还原记录失效。",
+        "zh-Hant" : "向上滑動並放開可填滿工作區；向下可還原 Spira 首次排列此視窗前的位置與大小。手動移動或縮放後，還原紀錄失效。"
+      },
+      "title" : {
+        "de" : "Füllen und wiederherstellen",
+        "en" : "Fill and restore",
+        "es" : "Rellenar y restaurar",
+        "fr" : "Remplir et restaurer",
+        "it" : "Riempi e ripristina",
+        "ja" : "埋めて復元",
+        "zh-Hans" : "填满与还原",
+        "zh-Hant" : "填滿與還原"
+      },
+      "type" : "edge"
+    },
+    {
+      "definition" : {
+        "axis" : "vertical",
+        "category" : "windows",
+        "interaction" : {
+          "mode" : "staged",
+          "presentation" : "regions",
+          "stages" : [
+            {
+              "negativeActionID" : "window.restore",
+              "positiveActionID" : "window.centerWindow"
+            }
+          ]
+        }
+      },
+      "id" : "centerPosition",
+      "summary" : {
+        "de" : "Nach oben loslassen, um zu zentrieren, ohne die Größe zu ändern; nach unten, um die ursprüngliche Position und Größe wiederherzustellen.",
+        "en" : "Release upward to center without resizing; downward to restore the original position and size.",
+        "es" : "Suelta hacia arriba para centrar sin cambiar el tamaño; hacia abajo para restaurar la posición y el tamaño originales.",
+        "fr" : "Relâchez vers le haut pour centrer sans redimensionner ; vers le bas pour restaurer la position et la taille d'origine.",
+        "it" : "Rilascia verso l’alto per centrare senza ridimensionare; verso il basso per ripristinare posizione e dimensione originali.",
+        "ja" : "上に離すとサイズを変更せずに中央に配置、下に離すと元の位置とサイズに戻します。",
+        "zh-Hans" : "向上滑动并松开可置中而不改变大小；向下可还原原始位置与大小。",
+        "zh-Hant" : "向上滑動並放開可置中而不改變大小；向下可還原原始位置與大小。"
+      },
+      "title" : {
+        "de" : "Zentrum und wiederherstellen",
+        "en" : "Center and restore",
+        "es" : "Centrar y restaurar",
+        "fr" : "Centre et restaurer",
+        "it" : "Centro e ripristina",
+        "ja" : "センターと復元",
+        "zh-Hans" : "置中与还原",
+        "zh-Hant" : "置中與還原"
+      },
+      "type" : "edge"
+    },
+    {
+      "definition" : {
+        "axis" : "horizontal",
+        "category" : "windows",
+        "interaction" : {
+          "mode" : "staged",
+          "presentation" : "regions",
+          "stages" : [
+            {
+              "negativeActionID" : "window.topLeftQuarter",
+              "positiveActionID" : "window.topRightQuarter"
+            },
+            {
+              "negativeActionID" : "window.bottomLeftQuarter",
+              "positiveActionID" : "window.bottomRightQuarter"
+            }
+          ]
+        }
+      },
+      "id" : "quarters",
+      "summary" : {
+        "de" : "Nach links oder rechts wischen: die nahe Stufe wählt das obere Viertel, die ferne Stufe wählt das untere Viertel. Loslassen, um zu platzieren.",
+        "en" : "Slide left or right: the near stage selects the upper quarter, the far stage selects the lower quarter. Release to place.",
+        "es" : "Deslice a la izquierda o derecha: el escenario cercano selecciona el cuarto superior, el escenario lejano selecciona el cuarto inferior. Suelte para colocar.",
+        "fr" : "Glissez à gauche ou à droite : le palier proche sélectionne le quart supérieur, le palier éloigné sélectionne le quart inférieur. Relâchez pour placer.",
+        "it" : "Scorri a sinistra o a destra: il palco vicino seleziona il quarto superiore, il palco lontano seleziona il quarto inferiore. Rilascia per posizionare.",
+        "ja" : "左または右にスライド：近いステージは上の四分の一を選択、遠いステージは下の四分の一を選択。離すと配置されます。",
+        "zh-Hans" : "向左或向右滑动：近端选择上方四分之一，远端选择下方四分之一。松开后放置。",
+        "zh-Hant" : "向左或向右滑動：近端選擇上方四分之一，遠端選擇下方四分之一。放開後放置。"
+      },
+      "title" : {
+        "de" : "Vier Ecken",
+        "en" : "Four corners",
+        "es" : "Cuatro esquinas",
+        "fr" : "Quatre coins",
+        "it" : "Quattro angoli",
+        "ja" : "四隅",
+        "zh-Hans" : "四角分割",
+        "zh-Hant" : "四角分割"
+      },
+      "type" : "edge"
+    },
+    {
+      "definition" : {
+        "axis" : "horizontal",
+        "category" : "windows",
+        "interaction" : {
+          "mode" : "staged",
+          "presentation" : "regions",
+          "stages" : [
+            {
+              "negativeActionID" : "window.centerHalf",
+              "positiveActionID" : "window.centerHalf"
+            },
+            {
+              "negativeActionID" : "window.centerThird",
+              "positiveActionID" : "window.centerThird"
+            }
+          ]
+        }
+      },
+      "id" : "centerSizes",
+      "summary" : {
+        "de" : "In beide Richtungen gleiten: zuerst die Hälfte des Zentrums, dann ein Drittel des Zentrums. Beide füllen die Höhe des Arbeitsbereichs. Loslassen, um zu platzieren.",
+        "en" : "Slide either way: center half, then center third. Both fill the work area height. Release to place.",
+        "es" : "Deslizar en cualquier dirección: primero a la mitad del centro, luego a un tercio del centro. Ambos llenan la altura del área de trabajo. Soltar para colocar.",
+        "fr" : "Glisser dans les deux sens : moitié du centre, puis tiers du centre. Les deux remplissent la hauteur de la zone de travail. Relâchez pour placer.",
+        "it" : "Scorri in entrambe le direzioni: centro metà, poi centro terzo. Entrambi riempiono l'altezza dell'area di lavoro. Rilascia per posizionare.",
+        "ja" : "いずれかの方向にスライド: まず中央の半分、次に中央の3分の1。両方とも作業エリアの高さを満たします。置くには手を離します。",
+        "zh-Hans" : "向任一侧滑动：依次为中央半屏、中央三分之一，均填满工作区高度。松开后放置。",
+        "zh-Hant" : "向任一側滑動：依序為中央半螢幕、中央三分之一，皆填滿工作區高度。放開後放置。"
+      },
+      "title" : {
+        "de" : "Zentriertes schmales Fenster",
+        "en" : "Centered narrow window",
+        "es" : "Ventana estrecha centrada",
+        "fr" : "Fenêtre étroite centrée",
+        "it" : "Finestra stretta centrata",
+        "ja" : "中央に配置された狭いウィンドウ",
+        "zh-Hans" : "中央窄窗",
+        "zh-Hant" : "中央窄窗"
+      },
+      "type" : "edge"
+    },
+    {
+      "definition" : {
+        "axis" : "vertical",
+        "category" : "windows",
+        "interaction" : {
+          "mode" : "staged",
+          "presentation" : "regions",
+          "stages" : [
+            {
+              "negativeActionID" : "window.exitFullScreen",
+              "positiveActionID" : "window.fill"
+            },
+            {
+              "negativeActionID" : "window.restore",
+              "positiveActionID" : "window.enterFullScreen"
+            }
+          ]
+        }
+      },
+      "id" : "focus",
+      "summary" : {
+        "de" : "Nach oben loslassen, um den Arbeitsbereich auszufüllen, weiter nach oben, um in den Vollbildmodus zu wechseln. Nach unten verlassen den Vollbildmodus; weiter nach unten stellt die ursprüngliche Position und Größe wieder her.",
+        "en" : "Release upward to fill the work area, farther to enter full screen. Downward exits full screen; farther restores the original position and size.",
+        "es" : "Soltar hacia arriba para llenar el área de trabajo, más lejos para entrar en pantalla completa. Hacia abajo sale de pantalla completa; más lejos restaura la posición y tamaño originales.",
+        "fr" : "Relâchez vers le haut pour remplir la zone de travail, plus loin pour passer en plein écran. Vers le bas sort du plein écran ; plus loin restaure la position et la taille originales.",
+        "it" : "Rilascia verso l'alto per riempire l'area di lavoro, oltre per entrare a schermo intero. Verso il basso esce dalla modalità a schermo intero; oltre ripristina la posizione e le dimensioni originali.",
+        "ja" : "上方向へ動かして指を離すと作業領域全体に配置し、さらに遠くで離すとフルスクリーンにします。下方向はフルスクリーンの解除、さらに遠くは元の位置とサイズへの復元です。",
+        "zh-Hans" : "向上滑动并松开可填满工作区，再往外可进入全屏。向下可退出全屏，再往外可还原原始位置与大小。",
+        "zh-Hant" : "向上滑動並放開可填滿工作區，再往外可進入全螢幕。向下可退出全螢幕，再往外可還原原始位置與大小。"
+      },
+      "title" : {
+        "de" : "Füllen und Vollbild",
+        "en" : "Fill and full screen",
+        "es" : "Rellenar y pantalla completa",
+        "fr" : "Remplir et plein écran",
+        "it" : "Riempi e schermo intero",
+        "ja" : "埋めて全画面表示",
+        "zh-Hans" : "填满与全屏",
+        "zh-Hant" : "填滿與全螢幕"
+      },
+      "type" : "edge"
+    }
+  ],
+  "manifest" : {
+    "apiVersion" : 17,
+    "author" : "Spira",
+    "formatVersion" : 17,
+    "gestures" : [
+      "templates/split.json",
+      "templates/verticalSplit.json",
+      "templates/size.json",
+      "templates/centerPosition.json",
+      "templates/quarters.json",
+      "templates/centerSizes.json",
+      "templates/focus.json"
+    ],
+    "guide" : {
+      "de" : "## Funktionen\n\nPlatziere das aktuelle Fenster auf einer Bildschirmhälfte oder in einer Ecke, zentriere es oder fülle den Arbeitsbereich. Wähle die Vorlagen für deine bevorzugten Anordnungen.\n\n## Erste Schritte\n\n1. Wende **Links/rechts Aufteilung** auf den oberen Rand an und bringe ein Fenster mit veränderbarer Größe in den Vordergrund.\n2. Wische am Rand nach links oder rechts. Achte auf die Vorschau und lasse an der gewünschten Position los.",
+      "en" : "## What you can do\n\nArrange the current window in halves or quarters, center it, or fill the work area. Separate templates let you choose the layouts you use most.\n\n## Quick start\n\n1. Apply **Left/right split** to the top edge and bring a resizable window to the foreground.\n2. Slide left or right along that edge. Watch the placement preview and release when the window is where you want it.",
+      "es" : "## Qué puedes hacer\n\nColoca la ventana actual en una mitad de la pantalla, en una esquina o en el centro, o llena el área de trabajo. Elige las plantillas de las disposiciones que más uses.\n\n## Primeros pasos\n\n1. Aplica **División izquierda/derecha** al borde superior y pon en primer plano una ventana cuyo tamaño pueda cambiarse.\n2. Desliza hacia la izquierda o la derecha por ese borde. Mira la vista previa y suelta al llegar a la posición deseada.",
+      "fr" : "## Fonctionnalités\n\nPlacez la fenêtre active sur une moitié ou dans un coin, centrez-la ou remplissez la zone de travail. Choisissez les modèles correspondant à vos dispositions habituelles.\n\n## Premiers pas\n\n1. Appliquez **Division gauche/droite** au bord supérieur, puis placez une fenêtre redimensionnable au premier plan.\n2. Glissez à gauche ou à droite le long du bord. Relâchez quand l’aperçu indique la position voulue.",
+      "it" : "## Cosa puoi fare\n\nDisponi la finestra attuale in metà schermo o in un angolo, centrala oppure riempi l’area di lavoro. Scegli i modelli per le disposizioni che usi più spesso.\n\n## Per iniziare\n\n1. Applica **Divisione sinistra/destra** al bordo superiore e porta in primo piano una finestra ridimensionabile.\n2. Scorri a sinistra o a destra lungo il bordo, controlla l’anteprima della posizione e rilascia quando ti va bene.",
+      "ja" : "## できること\n\n現在のウインドウを画面の半分や四隅に配置したり、中央に置いたり、作業領域いっぱいに広げたりできます。よく使うレイアウトのテンプレートを選べます。\n\n## クイックスタート\n\n1. **左右分割** を上辺に適用し、サイズ変更できるウインドウを手前に表示します。\n2. 上辺に沿って左右どちらかにスライドします。配置のプレビューを見て、目的の位置で指を離します。",
+      "zh-Hans" : "## 可以做什么\n\n将当前窗口排到屏幕的一半或角落、居中，或填满工作区。可以按习惯选用不同模板。\n\n## 快速开始\n\n1. 将 **左右分割** 应用到上边缘，再切换到一个可调整大小的窗口。\n2. 沿上边缘向左或向右滑动，查看位置预览，在想要的位置松开。",
+      "zh-Hant" : "## 可以做什麼\n\n把目前視窗排成半屏或四角、置中，或填滿工作區。可以按自己的習慣選用不同範本。\n\n## 快速開始\n\n1. 把 **左右分割** 套用到上方邊緣，再切到一個可調整大小的視窗。\n2. 沿上方邊緣向左或向右滑，看著位置預覽，在想要的位置放開。"
+    },
+    "icon" : "macwindow",
+    "id" : "app.spira.windows",
+    "license" : "UNLICENSED",
+    "minimumHostVersion" : "27.4.0",
+    "operations" : [
+      {
+        "configuration" : {
+          "command" : "left-third",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.leftThird",
+        "isEnabled" : true,
+        "name" : "Left Third",
+        "title" : {
+          "de" : "Linkes Drittel",
+          "en" : "Left Third",
+          "es" : "Un tercio izquierdo",
+          "fr" : "Tiers gauche",
+          "it" : "Terzo sinistro",
+          "ja" : "左三分の一",
+          "zh-Hans" : "左侧三分之一",
+          "zh-Hant" : "左側三分之一"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "left-half",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.leftHalf",
+        "isEnabled" : true,
+        "name" : "Left Half",
+        "title" : {
+          "de" : "Linke Hälfte",
+          "en" : "Left Half",
+          "es" : "Mitad izquierda",
+          "fr" : "Moitié gauche",
+          "it" : "Metà sinistra",
+          "ja" : "左半分",
+          "zh-Hans" : "左半屏",
+          "zh-Hant" : "左半部"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "left-two-thirds",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.leftTwoThirds",
+        "isEnabled" : true,
+        "name" : "Left Two Thirds",
+        "title" : {
+          "de" : "Linke zwei Drittel",
+          "en" : "Left Two Thirds",
+          "es" : "Dos tercios izquierdos",
+          "fr" : "Deux tiers gauche",
+          "it" : "Due terzi a sinistra",
+          "ja" : "左三分の二",
+          "zh-Hans" : "左侧三分之二",
+          "zh-Hant" : "左側三分之二"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "right-third",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.rightThird",
+        "isEnabled" : true,
+        "name" : "Right Third",
+        "title" : {
+          "de" : "Rechtes Drittel",
+          "en" : "Right Third",
+          "es" : "Tercio derecho",
+          "fr" : "Tiers droit",
+          "it" : "Terzo destro",
+          "ja" : "右三分の一",
+          "zh-Hans" : "右侧三分之一",
+          "zh-Hant" : "右側三分之一"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "right-half",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.rightHalf",
+        "isEnabled" : true,
+        "name" : "Right Half",
+        "title" : {
+          "de" : "Rechte Hälfte",
+          "en" : "Right Half",
+          "es" : "Mitad derecha",
+          "fr" : "Moitié droite",
+          "it" : "Metà destra",
+          "ja" : "右半分",
+          "zh-Hans" : "右半屏",
+          "zh-Hant" : "右半部"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "right-two-thirds",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.rightTwoThirds",
+        "isEnabled" : true,
+        "name" : "Right Two Thirds",
+        "title" : {
+          "de" : "Rechte zwei Drittel",
+          "en" : "Right Two Thirds",
+          "es" : "Dos tercios derecho",
+          "fr" : "Deux tiers droit",
+          "it" : "Due terzi destri",
+          "ja" : "右三分の二",
+          "zh-Hans" : "右侧三分之二",
+          "zh-Hant" : "右側三分之二"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "restore",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.restore",
+        "isEnabled" : true,
+        "name" : "Restore",
+        "title" : {
+          "de" : "Wiederherstellen",
+          "en" : "Restore",
+          "es" : "Restaurar",
+          "fr" : "Restaurer",
+          "it" : "Ripristina",
+          "ja" : "復元",
+          "zh-Hans" : "恢复",
+          "zh-Hant" : "還原"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "maximize",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.fill",
+        "isEnabled" : true,
+        "name" : "Fill Screen",
+        "title" : {
+          "de" : "Arbeitsbereich füllen",
+          "en" : "Fill Work Area",
+          "es" : "Rellenar área de trabajo",
+          "fr" : "Remplir la zone de travail",
+          "it" : "Riempi area di lavoro",
+          "ja" : "作業エリアを埋める",
+          "zh-Hans" : "填满工作区",
+          "zh-Hant" : "填滿工作區"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "bottom-half",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.bottomHalf",
+        "isEnabled" : true,
+        "name" : "Bottom Half",
+        "title" : {
+          "de" : "Untere Hälfte",
+          "en" : "Bottom Half",
+          "es" : "Mitad inferior",
+          "fr" : "Moitié inférieure",
+          "it" : "Metà inferiore",
+          "ja" : "下半分",
+          "zh-Hans" : "下半屏",
+          "zh-Hant" : "下半螢幕"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "top-half",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.topHalf",
+        "isEnabled" : true,
+        "name" : "Top Half",
+        "title" : {
+          "de" : "Obere Hälfte",
+          "en" : "Top Half",
+          "es" : "Mitad superior",
+          "fr" : "Moitié supérieure",
+          "it" : "Metà superiore",
+          "ja" : "上半分",
+          "zh-Hans" : "上半屏",
+          "zh-Hant" : "上半螢幕"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "top-left-quarter",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.topLeftQuarter",
+        "isEnabled" : true,
+        "name" : "Top Left Quarter",
+        "title" : {
+          "de" : "Oben links ¼",
+          "en" : "Top Left ¼",
+          "es" : "Cuarto superior izquierdo",
+          "fr" : "Quart supérieur gauche",
+          "it" : "Angolo in alto a sinistra ¼",
+          "ja" : "左上 ¼",
+          "zh-Hans" : "左上 ¼",
+          "zh-Hant" : "左上 ¼"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "top-right-quarter",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.topRightQuarter",
+        "isEnabled" : true,
+        "name" : "Top Right Quarter",
+        "title" : {
+          "de" : "Oben rechts ¼",
+          "en" : "Top Right ¼",
+          "es" : "Cuarto superior derecho",
+          "fr" : "Quart supérieur droit",
+          "it" : "Angolo in alto a destra ¼",
+          "ja" : "右上 ¼",
+          "zh-Hans" : "右上 ¼",
+          "zh-Hant" : "右上 ¼"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "bottom-left-quarter",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.bottomLeftQuarter",
+        "isEnabled" : true,
+        "name" : "Bottom Left Quarter",
+        "title" : {
+          "de" : "Unten links ¼",
+          "en" : "Bottom Left ¼",
+          "es" : "Cuarto inferior izquierdo",
+          "fr" : "Quart inférieur gauche",
+          "it" : "Quarto inferiore sinistro",
+          "ja" : "左下 ¼",
+          "zh-Hans" : "左下 ¼",
+          "zh-Hant" : "左下 ¼"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "bottom-right-quarter",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.bottomRightQuarter",
+        "isEnabled" : true,
+        "name" : "Bottom Right Quarter",
+        "title" : {
+          "de" : "Unten rechts ¼",
+          "en" : "Bottom Right ¼",
+          "es" : "Cuarto inferior derecho",
+          "fr" : "Quart inférieur droit",
+          "it" : "Quarto inferiore destro",
+          "ja" : "右下 ¼",
+          "zh-Hans" : "右下 ¼",
+          "zh-Hant" : "右下 ¼"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "center-half",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.centerHalf",
+        "isEnabled" : true,
+        "name" : "Center Half",
+        "title" : {
+          "de" : "Mittlere Hälfte",
+          "en" : "Center Half",
+          "es" : "Mitad central",
+          "fr" : "Moitié centrale",
+          "it" : "Metà centrale",
+          "ja" : "中央の半分",
+          "zh-Hans" : "中央半屏",
+          "zh-Hant" : "中央半螢幕"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "center-third",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.centerThird",
+        "isEnabled" : true,
+        "name" : "Center Third",
+        "title" : {
+          "de" : "Mittleres Drittel",
+          "en" : "Center Third",
+          "es" : "Tercio central",
+          "fr" : "Tiers central",
+          "it" : "Terzo centrale",
+          "ja" : "中央の3分の1",
+          "zh-Hans" : "中央三分之一",
+          "zh-Hant" : "中央三分之一"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "center",
+          "type" : "windowCommand"
+        },
+        "icon" : "macwindow",
+        "id" : "window.centerWindow",
+        "isEnabled" : true,
+        "name" : "Center, Keep Size",
+        "title" : {
+          "de" : "Zentrieren, Größe beibehalten",
+          "en" : "Center, Keep Size",
+          "es" : "Centrar y conservar tamaño",
+          "fr" : "Centrer sans redimensionner",
+          "it" : "Centra mantenendo le dimensioni",
+          "ja" : "サイズを変えずに中央へ",
+          "zh-Hans" : "置中，保留大小",
+          "zh-Hant" : "置中，保留大小"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "enter-full-screen",
+          "type" : "windowCommand"
+        },
+        "icon" : "arrow.up.left.and.arrow.down.right",
+        "id" : "window.enterFullScreen",
+        "isEnabled" : true,
+        "name" : "Enter Full Screen",
+        "title" : {
+          "de" : "Vollbild aktivieren",
+          "en" : "Enter Full Screen",
+          "es" : "Entrar en pantalla completa",
+          "fr" : "Passer en plein écran",
+          "it" : "Passa a schermo intero",
+          "ja" : "フルスクリーンにする",
+          "zh-Hans" : "进入全屏",
+          "zh-Hant" : "進入全螢幕"
+        }
+      },
+      {
+        "configuration" : {
+          "command" : "exit-full-screen",
+          "type" : "windowCommand"
+        },
+        "icon" : "arrow.down.right.and.arrow.up.left",
+        "id" : "window.exitFullScreen",
+        "isEnabled" : true,
+        "name" : "Exit Full Screen",
+        "title" : {
+          "de" : "Vollbild verlassen",
+          "en" : "Exit Full Screen",
+          "es" : "Salir de pantalla completa",
+          "fr" : "Quitter le mode plein écran",
+          "it" : "Esci dalla modalità a schermo intero",
+          "ja" : "フルスクリーンを終了",
+          "zh-Hans" : "退出全屏",
+          "zh-Hant" : "退出全螢幕"
+        }
+      }
+    ],
+    "scope" : {
+      "kind" : "universal"
+    },
+    "summary" : {
+      "de" : "Ordne das aktuelle Fenster an, ändere seine Größe oder stelle es wieder her.",
+      "en" : "Arrange, resize and restore the current window.",
+      "es" : "Organiza, cambia el tamaño y restaura la ventana actual.",
+      "fr" : "Disposez, redimensionnez et restaurez la fenêtre actuelle.",
+      "it" : "Disponi, ridimensiona e ripristina la finestra attuale.",
+      "ja" : "現在のウインドウを配置、サイズ変更、復元します。",
+      "zh-Hans" : "排列、调整大小及还原当前窗口。",
+      "zh-Hant" : "排列、調整大小及還原目前視窗。"
+    },
+    "title" : {
+      "de" : "Fensterverwaltung",
+      "en" : "Window management",
+      "es" : "Gestión de ventanas",
+      "fr" : "Gestion des fenêtres",
+      "it" : "Gestione delle finestre",
+      "ja" : "ウインドウ管理",
+      "zh-Hans" : "窗口管理",
+      "zh-Hant" : "視窗管理"
+    },
+    "version" : "1.4.6"
+  }
+}

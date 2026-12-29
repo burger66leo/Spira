@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "apiVersion": 1,
+  "repository": "burger66leo/apple-devkit",
+  "commit": "610d538ddbc263c8c583956d86a8ea8a76d7e33b",
+  "bundleDigest": "2ea3605958be4c2bf2e2a54849aaed7a0fe44110a25b0d9fc9e82126a5dd8c84",
+  "files": {
+    "operation_lifecycle.py": "df55ab4c9ed98eefccbcde074c738cac87e15be89afb808a3aee22cfb50304da",
+    "operation-lifecycle-v1.schema.json": "9925913d4534d9d61f8bdf7c10e8e87bca60b88248015ae1cd6dea71acd530ae",
+    "operation-lifecycle-cases-v1.json": "0ced283af4dc9547fd415bb3660991d1c0c22e8d9323b56c0f00bb83af239401"
+  }
+}

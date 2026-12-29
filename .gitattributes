@@ -1,0 +1,5 @@
+# Only the clean archive is used to create public history.
+Assets/AppIcon/Source/Spira.afdesign export-ignore
+Assets/Trackpad/Source export-ignore
+Assets/Trackpad/Exports export-ignore
+Assets/Trackpad/*.json export-ignore

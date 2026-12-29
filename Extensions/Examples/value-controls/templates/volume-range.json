@@ -1,0 +1,65 @@
+{
+  "id": "volume-range",
+  "title": {
+    "en": "Volume range",
+    "zh-Hans": "音量连续调节",
+    "zh-Hant": "音量連續調節"
+  },
+  "summary": {
+    "en": "Smoothly adjust a selected output range.",
+    "zh-Hans": "在指定范围内平滑调节音量。",
+    "zh-Hant": "在指定範圍內平滑調節音量。"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "volume",
+    "axis": "horizontal",
+    "interaction": {
+      "presentation": "rail",
+      "control": {
+        "actionID": "volume",
+        "fullRangeDistance": 0.55,
+        "valueMapping": {
+          "minimum": 0.2,
+          "maximum": 0.6
+        },
+        "valueMappingPolicy": {
+          "editableFields": [
+            "range"
+          ],
+          "constraints": {
+            "minimum": 0.1,
+            "maximum": 0.6
+          }
+        },
+        "valueMappingPresets": [
+          {
+            "id": "smooth",
+            "title": {
+              "en": "Smooth range",
+              "zh-Hans": "连续范围",
+              "zh-Hant": "連續範圍"
+            },
+            "valueMapping": {
+              "minimum": 0.2,
+              "maximum": 0.6
+            }
+          },
+          {
+            "id": "quiet",
+            "title": {
+              "en": "Quiet range",
+              "zh-Hans": "较低范围",
+              "zh-Hant": "較低範圍"
+            },
+            "valueMapping": {
+              "minimum": 0.1,
+              "maximum": 0.4
+            }
+          }
+        ]
+      },
+      "mode": "continuous"
+    }
+  }
+}

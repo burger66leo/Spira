@@ -1,0 +1,57 @@
+{
+  "id": "tap-window-zones",
+  "title": {
+    "en": "Window edge zones",
+    "zh-Hans": "窗口边缘分区",
+    "zh-Hant": "視窗邊緣分區"
+  },
+  "summary": {
+    "en": "Tap and release in a zone to place the front window.",
+    "zh-Hans": "轻点分区并放开，调整前台窗口。",
+    "zh-Hant": "輕點分區並放開，調整前景視窗。"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "windows",
+    "axis": "horizontal",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "threshold": 0.15,
+          "negativeActionID": "left",
+          "positiveActionID": "right"
+        }
+      ],
+      "mode": "staged"
+    },
+    "trigger": {
+      "coverage": "wholeEdge",
+      "reference": "fixed",
+      "activation": "tap",
+      "cornerInset": 0.12,
+      "tapMaximumDuration": 0.35,
+      "tapMovementTolerance": 0.015,
+      "tapZones": [
+        {
+          "id": "left",
+          "lower": 0.12,
+          "upper": 0.37,
+          "actionID": "left"
+        },
+        {
+          "id": "fill",
+          "lower": 0.37,
+          "upper": 0.63,
+          "actionID": "fill"
+        },
+        {
+          "id": "right",
+          "lower": 0.63,
+          "upper": 0.88,
+          "actionID": "right"
+        }
+      ]
+    }
+  }
+}

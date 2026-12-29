@@ -1,0 +1,123 @@
+{
+  "guide": {
+    "en": "## Quick start\n\nRaycast Multitool"
+  },
+  "formatVersion": 17,
+  "id": "org.example.raycast-multitool",
+  "version": "1.0.3",
+  "apiVersion": 17,
+  "minimumHostVersion": "27.4.0",
+  "author": "Spira Examples",
+  "license": "MIT",
+  "title": {
+    "en": "Raycast Multitool"
+  },
+  "operations": [
+    {
+      "id": "search",
+      "name": "Search",
+      "isEnabled": false,
+      "configuration": {
+        "type": "raycastCommand",
+        "needsLocalSetup": true
+      },
+      "slot": {
+        "capability": "oneShot",
+        "provider": "raycast",
+        "required": true,
+        "title": {
+          "en": "Search",
+          "zh-Hans": "搜索",
+          "zh-Hant": "搜尋"
+        },
+        "summary": {
+          "en": "Search with your chosen command.",
+          "zh-Hans": "使用所选命令搜索。",
+          "zh-Hant": "使用所選指令搜尋。"
+        }
+      },
+      "icon": "bolt"
+    },
+    {
+      "id": "capture",
+      "name": "Capture",
+      "isEnabled": false,
+      "configuration": {
+        "type": "raycastCommand",
+        "needsLocalSetup": true
+      },
+      "slot": {
+        "capability": "oneShot",
+        "provider": "raycast",
+        "required": true,
+        "title": {
+          "en": "Capture",
+          "zh-Hans": "记录",
+          "zh-Hant": "記錄"
+        },
+        "summary": {
+          "en": "Capture information with your chosen command.",
+          "zh-Hans": "使用所选命令记录信息。",
+          "zh-Hant": "使用所選指令記錄資訊。"
+        }
+      },
+      "icon": "bolt"
+    },
+    {
+      "id": "navigate",
+      "name": "Navigate",
+      "isEnabled": false,
+      "configuration": {
+        "type": "raycastCommand",
+        "needsLocalSetup": true
+      },
+      "slot": {
+        "capability": "oneShot",
+        "provider": "raycast",
+        "required": true,
+        "title": {
+          "en": "Navigate",
+          "zh-Hans": "导航",
+          "zh-Hant": "導覽"
+        },
+        "summary": {
+          "en": "Open a destination with your chosen command.",
+          "zh-Hans": "使用所选命令打开目标。",
+          "zh-Hant": "使用所選指令開啟目標。"
+        }
+      },
+      "icon": "bolt"
+    },
+    {
+      "id": "create",
+      "name": "Create",
+      "isEnabled": false,
+      "configuration": {
+        "type": "raycastCommand",
+        "needsLocalSetup": true
+      },
+      "slot": {
+        "capability": "oneShot",
+        "provider": "raycast",
+        "required": true,
+        "title": {
+          "en": "Create",
+          "zh-Hans": "创建",
+          "zh-Hant": "建立"
+        },
+        "summary": {
+          "en": "Create an item with your chosen command.",
+          "zh-Hans": "使用所选命令创建项目。",
+          "zh-Hant": "使用所選指令建立項目。"
+        }
+      },
+      "icon": "bolt"
+    }
+  ],
+  "scope": {
+    "kind": "universal"
+  },
+  "gestures": [
+    "templates/multitool.json"
+  ]
+}

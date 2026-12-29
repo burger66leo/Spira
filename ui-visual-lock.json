@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "apiVersion": 2,
+  "repository": "burger66leo/apple-devkit",
+  "commit": "bb33983fb5614576f8384c19fc84c70c0e74ad6a",
+  "version": "0.11.1",
+  "bundleDigest": "ec813eeafe5e8f853915f9c9ab5a79a720c45b45314ebb954b01533fe290fb0b",
+  "files": {
+    "runtime_bundle.py": "e38a40bf93690f8384eb62cc339f9bebe9632fbd7c5106dd8c2f71c012446c35",
+    "cleanup_recovery.py": "9242a70167fac02f0502e9d44b9374d06fdf41c429e59d1a8333e28fd9e79794",
+    "execution_core.py": "a63291ad86dc8bdb47283987ba22d7e45939e7124465bce764809c5fa683b42a",
+    "resource_claims.py": "24b659c7624f84d4b6386f338b84e926db3ef17b8ff242bba66faacdcf4388cf",
+    "apple_products.py": "cc6a41b242e3c3098a74f26e675fa855d74477d6882b09588861d9bd706805d5",
+    "apple_runner.py": "88179b8e47e76460822e6270b46db5e5c01c1a4ea7dc997c26ab87c3d7c4fd5c",
+    "execution_session.py": "6f72ba47e510d8253fea71ef2a9a804693ea7eb6afb2521868fa5930e24f371c",
+    "apple_compile.py": "d4597200bc7b8011b1a786f7a0952180b5d1546a78f51e4e7aefc21002174557",
+    "apple_visual.py": "74d1f442d1268c1c27f0f5c57cb786370a0d771324fcb941b776d52af19c5f5a",
+    "visual_governance.py": "5395f14ebae72de39956f77dedda5f874999bd7843ea46386a564f182048a5a4",
+    "operation_lifecycle.py": "fda50ac927383f802a754e43ea805e369992784db919313f943b4f71621d6e0b",
+    "storescreens.py": "4d99edaf2a33fd5f0a845cd8800bf8564f71336cd8c4bba3017ed292c9a06ce9",
+    "storescreens-lock.json": "6bb1f0facb488583da56d961276af40e71cca09b53d60ddb37feff52bf2e622e",
+    "operation-lifecycle-v1.schema.json": "9925913d4534d9d61f8bdf7c10e8e87bca60b88248015ae1cd6dea71acd530ae",
+    "operation-lifecycle-cases-v1.json": "0ced283af4dc9547fd415bb3660991d1c0c22e8d9323b56c0f00bb83af239401"
+  }
+}

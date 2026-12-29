@@ -1,0 +1,29 @@
+{
+  "id": "horizontal-split",
+  "title": {
+    "en": "Split left and right",
+    "zh-Hans": "左右分屏",
+    "zh-Hant": "左右分割視窗"
+  },
+  "summary": {
+    "en": "Slide to preview a half-screen layout; release to apply.",
+    "zh-Hans": "滑动预览半屏布局，松手后应用。",
+    "zh-Hant": "滑動預覽半屏版面，放開後套用。"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "windows",
+    "axis": "horizontal",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "threshold": 0.15,
+          "negativeActionID": "left-half",
+          "positiveActionID": "right-half"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

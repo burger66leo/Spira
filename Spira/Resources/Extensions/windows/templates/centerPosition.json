@@ -1,0 +1,38 @@
+{
+  "id": "centerPosition",
+  "summary": {
+    "en": "Release upward to center without resizing; downward to restore the original position and size.",
+    "zh-Hans": "向上滑动并松开可置中而不改变大小；向下可还原原始位置与大小。",
+    "zh-Hant": "向上滑動並放開可置中而不改變大小；向下可還原原始位置與大小。",
+    "ja": "上に離すとサイズを変更せずに中央に配置、下に離すと元の位置とサイズに戻します。",
+    "fr": "Relâchez vers le haut pour centrer sans redimensionner ; vers le bas pour restaurer la position et la taille d'origine.",
+    "it": "Rilascia verso l’alto per centrare senza ridimensionare; verso il basso per ripristinare posizione e dimensione originali.",
+    "de": "Nach oben loslassen, um zu zentrieren, ohne die Größe zu ändern; nach unten, um die ursprüngliche Position und Größe wiederherzustellen.",
+    "es": "Suelta hacia arriba para centrar sin cambiar el tamaño; hacia abajo para restaurar la posición y el tamaño originales."
+  },
+  "title": {
+    "en": "Center and restore",
+    "zh-Hans": "置中与还原",
+    "zh-Hant": "置中與還原",
+    "ja": "センターと復元",
+    "fr": "Centre et restaurer",
+    "it": "Centro e ripristina",
+    "de": "Zentrum und wiederherstellen",
+    "es": "Centrar y restaurar"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "windows",
+    "axis": "vertical",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "window.restore",
+          "positiveActionID": "window.centerWindow"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

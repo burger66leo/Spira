@@ -1,0 +1,33 @@
+{
+  "definition": {
+    "operationIDs": [
+      "toggle-terminal",
+      "toggle-bottom-panel",
+      "search-project-files",
+      "toggle-file-tree",
+      "open-code-review"
+    ]
+  },
+  "id": "codex.shortcuts",
+  "summary": {
+    "en": "Open the terminal, bottom panel, project file search, file tree, or Code Review.",
+    "zh-Hant": "操作終端機、底部面板、專案檔案搜尋、檔案樹與 Code Review。",
+    "zh-Hans": "显示或隐藏终端、底部面板和文件树，搜索项目文件，或打开 Code Review。",
+    "ja": "ターミナル、下部パネル、ファイルツリーを切り替えたり、ファイル検索や Code Review を開いたりできます。",
+    "fr": "Accédez au terminal, au panneau inférieur, à la recherche de fichiers, à l’arborescence ou à la revue de code.",
+    "it": "Accedi al terminale, al pannello inferiore, alla ricerca dei file, all’albero dei file o alla revisione del codice.",
+    "de": "Öffne das Terminal, den unteren Bereich, die Dateisuche, den Dateibaum oder die Codeprüfung.",
+    "es": "Accede al terminal, al panel inferior, a la búsqueda de archivos, al árbol de archivos o a la revisión de código."
+  },
+  "title": {
+    "en": "Codex Dial",
+    "zh-Hant": "Codex 轉盤",
+    "zh-Hans": "Codex 转盘",
+    "ja": "Codex ダイヤル",
+    "fr": "Cadran Codex",
+    "it": "Ghiera Codex",
+    "de": "Codex-Dial",
+    "es": "Dial de Codex"
+  },
+  "type": "dial"
+}

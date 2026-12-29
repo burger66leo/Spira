@@ -1,0 +1,223 @@
+{
+  "features" : [
+    "refractivity"
+  ],
+  "fill" : {
+    "linear-gradient" : [
+      "display-p3:0.56836,0.64486,0.73137,1.00000",
+      "display-p3:0.34903,0.43158,0.52753,1.00000"
+    ]
+  },
+  "groups" : [
+    {
+      "blur-material" : 0.14,
+      "layers" : [
+        {
+          "fill" : {
+            "solid" : "display-p3:0.20810,0.28303,0.36655,0.85000"
+          },
+          "image-name" : "261018_1.svg",
+          "name" : "261018_1"
+        },
+        {
+          "fill" : {
+            "solid" : "display-p3:0.70412,0.76239,0.82899,0.85000"
+          },
+          "image-name" : "261018_2.svg",
+          "name" : "261018_2"
+        }
+      ],
+      "name" : "Group",
+      "refractivity" : {
+        "depth" : 0.2283984375,
+        "enabled" : true,
+        "strength" : -1
+      },
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.54
+      }
+    },
+    {
+      "blur-material" : 0.08,
+      "layers" : [
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "solid" : "display-p3:1.00000,1.00000,1.00000,0.90000"
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "solid" : "display-p3:1.00000,1.00000,1.00000,1.00000"
+              }
+            }
+          ],
+          "image-name" : "261018_3.svg",
+          "name" : "261018_3"
+        }
+      ],
+      "refractivity" : {
+        "depth" : 0.2766015625,
+        "enabled" : true,
+        "strength" : -0.7678515625
+      },
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    },
+    {
+      "layers" : [
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "display-p3:0.17586,0.23108,0.30294,1.00000",
+                  "display-p3:0.33601,0.39768,0.44385,1.00000"
+                ],
+                "orientation" : {
+                  "start" : {
+                    "x" : 0.5,
+                    "y" : 0.145277424890461
+                  },
+                  "stop" : {
+                    "x" : 0.3105596848019472,
+                    "y" : 0.8341489234913387
+                  }
+                }
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "display-p3:0.11401,0.14981,0.19640,1.00000",
+                  "display-p3:0.22973,0.27189,0.30346,1.00000"
+                ],
+                "orientation" : {
+                  "start" : {
+                    "x" : 0.5,
+                    "y" : 0.145277424890461
+                  },
+                  "stop" : {
+                    "x" : 0.8419262601929592,
+                    "y" : 0.9823646249851132
+                  }
+                }
+              }
+            },
+            {
+              "appearance" : "tinted",
+              "value" : {
+                "linear-gradient" : [
+                  "gray:0.00000,1.00000",
+                  "gray:0.29703,1.00000"
+                ],
+                "orientation" : {
+                  "start" : {
+                    "x" : 0.5,
+                    "y" : 0.145277424890461
+                  },
+                  "stop" : {
+                    "x" : 0.8419262601929592,
+                    "y" : 0.9823646249851132
+                  }
+                }
+              }
+            }
+          ],
+          "image-name" : "261018_4.svg",
+          "name" : "261018_4"
+        },
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "display-p3:0.15471,0.19793,0.24934,1.00000",
+                  "display-p3:0.33444,0.39939,0.44930,1.00000"
+                ],
+                "orientation" : {
+                  "start" : {
+                    "x" : 0.15930440758899944,
+                    "y" : 0
+                  },
+                  "stop" : {
+                    "x" : 1,
+                    "y" : 0.770802704830416
+                  }
+                }
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "display-p3:0.04265,0.05456,0.06874,1.00000",
+                  "display-p3:0.21079,0.25173,0.28319,1.00000"
+                ],
+                "orientation" : {
+                  "start" : {
+                    "x" : 0.15930440758899944,
+                    "y" : 0
+                  },
+                  "stop" : {
+                    "x" : 1,
+                    "y" : 0.770802704830416
+                  }
+                }
+              }
+            },
+            {
+              "appearance" : "tinted",
+              "value" : {
+                "linear-gradient" : [
+                  "gray:0.07927,1.00000",
+                  "gray:0.25124,1.00000"
+                ],
+                "orientation" : {
+                  "start" : {
+                    "x" : 0.15930440758899944,
+                    "y" : 0
+                  },
+                  "stop" : {
+                    "x" : 1,
+                    "y" : 0.770802704830416
+                  }
+                }
+              }
+            }
+          ],
+          "image-name" : "261018_5.svg",
+          "name" : "261018_5"
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}

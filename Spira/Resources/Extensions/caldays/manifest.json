@@ -1,0 +1,236 @@
+{
+  "apiVersion": 17,
+  "author": "Leo",
+  "guide": {
+    "en": "## What you can do\n\nChange how many days Apple Calendar shows in its week view. The edge gesture offers two to seven days, and the Dial offers a shorter set of choices.\n\n## Quick start\n\n1. Apply **Calendar Day Count** to the top edge to try the full range.\n2. Slide to the first stage on the left and release to set a two-day view. In Calendar, open the week view to check the result.",
+    "zh-Hant": "## 可以做什麼\n\n調整 Apple 行事曆週檢視顯示的天數。邊緣手勢提供 2 到 7 天，轉盤提供其中幾個選項。\n\n## 快速開始\n\n1. 先將 **日曆顯示天數** 套用到上方邊緣，就能試到所有天數。\n2. 向左滑到第一段再放開，設定為顯示 2 天。到行事曆的週檢視確認結果。",
+    "zh-Hans": "## 可以做什么\n\n调整 Apple 日历周视图显示的天数。边缘手势可选 2 到 7 天，转盘提供其中几个选项。\n\n## 快速开始\n\n1. 先将 **日历显示天数** 应用到上边缘，即可尝试所有天数。\n2. 向左滑到第一段后松开，将显示天数设为 2 天。打开日历的周视图查看结果。",
+    "ja": "## できること\n\nApple のカレンダーの週表示で、表示する日数を変更できます。エッジジェスチャーでは2〜7日、ダイヤルではその一部を選べます。\n\n## クイックスタート\n\n1. すべての日数を試すには、**カレンダーの表示日数** を上辺に適用します。\n2. 左の最初の段階までスライドし、指を離して2日表示に切り替えます。カレンダーの週表示で確認します。",
+    "fr": "## Fonctionnalités\n\nRéglez le nombre de jours affichés dans la vue Semaine de Calendrier d’Apple. Le geste de bord propose de deux à sept jours et le cadran offre une sélection plus courte.\n\n## Premiers pas\n\n1. Appliquez **Nombre de jours du calendrier** au bord supérieur pour accéder à tous les choix.\n2. Glissez vers le premier palier à gauche et relâchez pour choisir deux jours. Ouvrez la vue Semaine dans Calendrier pour vérifier le résultat.",
+    "it": "## Cosa puoi fare\n\nCambia il numero di giorni visibili nella vista Settimana di Calendario di Apple. Il gesto sul bordo offre da due a sette giorni, mentre il quadrante propone una selezione più breve.\n\n## Per iniziare\n\n1. Applica **Numero di giorni del calendario** al bordo superiore per provare tutti i valori.\n2. Scorri fino al primo livello a sinistra e rilascia per impostare due giorni. Controlla il risultato nella vista Settimana di Calendario.",
+    "de": "## Funktionen\n\nLege fest, wie viele Tage Apples Kalender in der Wochenansicht zeigt. Die Randgeste bietet zwei bis sieben Tage, das Drehrad eine kleinere Auswahl.\n\n## Erste Schritte\n\n1. Wende **Anzahl der Kalendertage** auf den oberen Rand an, um alle Werte auszuprobieren.\n2. Wische zur ersten Stufe links und lasse los, um zwei Tage einzustellen. Öffne zum Prüfen die Wochenansicht in Kalender.",
+    "es": "## Qué puedes hacer\n\nAjusta cuántos días muestra la vista semanal de Calendario de Apple. El gesto de borde ofrece de dos a siete días y el dial reúne una selección más corta.\n\n## Primeros pasos\n\n1. Aplica **Número de días del calendario** al borde superior para probar todos los valores.\n2. Desliza hasta el primer nivel a la izquierda y suelta para elegir dos días. Abre la vista semanal de Calendario para comprobar el resultado."
+  },
+  "formatVersion": 17,
+  "id": "com.prizm.caldays",
+  "license": "MIT",
+  "minimumHostVersion": "27.4.0",
+  "version": "1.2.6",
+  "operations": [
+    {
+      "configuration": {
+        "type": "localCommand",
+        "executable": "/usr/bin/defaults",
+        "arguments": [
+          "write",
+          "com.apple.iCal",
+          "n days of week",
+          "2"
+        ]
+      },
+      "id": "days-2",
+      "isEnabled": true,
+      "name": "2 Days",
+      "title": {
+        "en": "2 Days",
+        "zh-Hant": "2 天",
+        "zh-Hans": "2 天",
+        "ja": "2日",
+        "fr": "2 jours",
+        "it": "2 giorni",
+        "de": "2 Tage",
+        "es": "2 días"
+      },
+      "icon": "2.square"
+    },
+    {
+      "configuration": {
+        "type": "localCommand",
+        "executable": "/usr/bin/defaults",
+        "arguments": [
+          "write",
+          "com.apple.iCal",
+          "n days of week",
+          "3"
+        ]
+      },
+      "id": "days-3",
+      "isEnabled": true,
+      "name": "3 Days",
+      "title": {
+        "en": "3 Days",
+        "zh-Hant": "3 天",
+        "zh-Hans": "3 天",
+        "ja": "3日",
+        "fr": "3 jours",
+        "it": "3 giorni",
+        "de": "3 Tage",
+        "es": "3 días"
+      },
+      "icon": "3.square"
+    },
+    {
+      "configuration": {
+        "type": "localCommand",
+        "executable": "/usr/bin/defaults",
+        "arguments": [
+          "write",
+          "com.apple.iCal",
+          "n days of week",
+          "4"
+        ]
+      },
+      "id": "days-4",
+      "isEnabled": true,
+      "name": "4 Days",
+      "title": {
+        "en": "4 Days",
+        "zh-Hant": "4 天",
+        "zh-Hans": "4 天",
+        "ja": "4日",
+        "fr": "4 jours",
+        "it": "4 giorni",
+        "de": "4 Tage",
+        "es": "4 días"
+      },
+      "icon": "4.square"
+    },
+    {
+      "configuration": {
+        "type": "localCommand",
+        "executable": "/usr/bin/defaults",
+        "arguments": [
+          "write",
+          "com.apple.iCal",
+          "n days of week",
+          "5"
+        ]
+      },
+      "id": "days-5",
+      "isEnabled": true,
+      "name": "5 Days",
+      "title": {
+        "en": "5 Days",
+        "zh-Hant": "5 天",
+        "zh-Hans": "5 天",
+        "ja": "5日",
+        "fr": "5 jours",
+        "it": "5 giorni",
+        "de": "5 Tage",
+        "es": "5 días"
+      },
+      "icon": "5.square"
+    },
+    {
+      "configuration": {
+        "type": "localCommand",
+        "executable": "/usr/bin/defaults",
+        "arguments": [
+          "write",
+          "com.apple.iCal",
+          "n days of week",
+          "6"
+        ]
+      },
+      "id": "days-6",
+      "isEnabled": true,
+      "name": "6 Days",
+      "title": {
+        "en": "6 Days",
+        "zh-Hant": "6 天",
+        "zh-Hans": "6 天",
+        "ja": "6日",
+        "fr": "6 jours",
+        "it": "6 giorni",
+        "de": "6 Tage",
+        "es": "6 días"
+      },
+      "icon": "6.square"
+    },
+    {
+      "configuration": {
+        "type": "localCommand",
+        "executable": "/usr/bin/defaults",
+        "arguments": [
+          "write",
+          "com.apple.iCal",
+          "n days of week",
+          "7"
+        ]
+      },
+      "id": "days-7",
+      "isEnabled": true,
+      "name": "7 Days",
+      "title": {
+        "en": "7 Days",
+        "zh-Hant": "7 天",
+        "zh-Hans": "7 天",
+        "ja": "7日",
+        "fr": "7 jours",
+        "it": "7 giorni",
+        "de": "7 Tage",
+        "es": "7 días"
+      },
+      "icon": "7.square"
+    }
+  ],
+  "title": {
+    "en": "CalDays",
+    "zh-Hant": "CalDays",
+    "zh-Hans": "CalDays",
+    "ja": "CalDays",
+    "fr": "CalDays",
+    "it": "CalDays",
+    "de": "CalDays",
+    "es": "CalDays"
+  },
+  "summary": {
+    "en": "Switch the number of days displayed in Apple Calendar.",
+    "zh-Hant": "切換 Apple Calendar 顯示的天數。",
+    "zh-Hans": "切换 Apple Calendar 显示的天数。",
+    "ja": "Appleカレンダーに表示する日数を切り替えます。",
+    "fr": "Modifiez le nombre de jours affichés dans Calendrier Apple.",
+    "it": "Cambia il numero di giorni visualizzati in Calendario Apple.",
+    "de": "Ändere die Anzahl der in Apple Kalender angezeigten Tage.",
+    "es": "Cambia el número de días que muestra Calendario de Apple."
+  },
+  "scope": {
+    "kind": "universal"
+  },
+  "gestures": [
+    "calendar-days.json",
+    "gestures/calendar-days.dial.json"
+  ],
+  "configurations": [
+    {
+      "id": "calendar-days",
+      "title": {
+        "en": "Calendar Day Count",
+        "zh-Hant": "日曆顯示天數",
+        "zh-Hans": "日历显示天数",
+        "ja": "カレンダーの表示日数",
+        "fr": "Nombre de jours du calendrier",
+        "it": "Numero di giorni del calendario",
+        "de": "Anzahl der Kalendertage",
+        "es": "Número de días del calendario"
+      },
+      "summary": {
+        "en": "Dial: 2, 3, 4, 5 or 7 days. Top edge: all six choices, applied on release.",
+        "zh-Hant": "轉盤選擇 2／3／4／5／7 天；頂端邊緣選擇完整六種天數，放開套用。",
+        "zh-Hans": "转盘选择 2／3／4／5／7 天；顶部边缘选择完整六种天数，松手应用。",
+        "ja": "Dialで2／3／4／5／7日、上端ジェスチャーで全6種類の日数を選び、指を離すと適用します。",
+        "fr": "Dial : 2, 3, 4, 5 ou 7 jours. Bord supérieur : les six choix, appliqués au relâchement.",
+        "it": "Dial: 2, 3, 4, 5 o 7 giorni. Bordo superiore: tutte e sei le opzioni, applicate al rilascio.",
+        "de": "Dial: 2, 3, 4, 5 oder 7 Tage. Obere Kante: alle sechs Optionen, angewendet beim Loslassen.",
+        "es": "Dial: 2, 3, 4, 5 o 7 días. Borde superior: las seis opciones, aplicadas al soltar."
+      },
+      "edges": [
+        {
+          "region": "top",
+          "gestureID": "calendar-days"
+        }
+      ],
+      "dialGestureID": "calendar-days.dial"
+    }
+  ]
+}

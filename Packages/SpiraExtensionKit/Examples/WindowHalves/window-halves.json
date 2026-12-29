@@ -1,0 +1,28 @@
+{
+  "id": "window-halves",
+  "title": {
+    "en": "Window Halves",
+    "zh-Hans": "窗口分屏",
+    "zh-Hant": "視窗分割"
+  },
+  "summary": {
+    "en": "Swipe left or right and release to place the window in that half of the screen.",
+    "zh-Hans": "向左或向右滑动，松开后将窗口放到屏幕的对应半边。",
+    "zh-Hant": "向左或向右滑動，放開後將視窗移到螢幕的對應半邊。"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "windows",
+    "axis": "horizontal",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "left",
+          "positiveActionID": "right"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

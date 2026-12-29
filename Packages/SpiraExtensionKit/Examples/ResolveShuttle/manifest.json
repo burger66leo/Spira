@@ -1,0 +1,86 @@
+{
+  "guide": {
+    "en": "## Quick start\n\nControl shuttle playback and common editing operations with keyboard shortcuts."
+  },
+  "formatVersion": 17,
+  "apiVersion": 17,
+  "minimumHostVersion": "27.4.0",
+  "id": "com.example.resolve-shuttle",
+  "author": "Your Name",
+  "license": "MIT",
+  "version": "1.0.5",
+  "operations": [
+    {
+      "id": "resolve.reverse",
+      "name": "Shuttle reverse",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 38,
+          "modifiers": [],
+          "display": "J"
+        }
+      },
+      "icon": "backward.fill"
+    },
+    {
+      "id": "resolve.stop",
+      "name": "Shuttle stop",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 40,
+          "modifiers": [],
+          "display": "K"
+        }
+      },
+      "icon": "stop.fill"
+    },
+    {
+      "id": "resolve.forward",
+      "name": "Shuttle forward",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 37,
+          "modifiers": [],
+          "display": "L"
+        }
+      },
+      "icon": "forward.fill"
+    }
+  ],
+  "title": {
+    "en": "DaVinci Resolve",
+    "zh-Hant": "DaVinci Resolve",
+    "zh-Hans": "DaVinci Resolve",
+    "ja": "DaVinci Resolve",
+    "fr": "DaVinci Resolve",
+    "it": "DaVinci Resolve",
+    "de": "DaVinci Resolve",
+    "es": "DaVinci Resolve"
+  },
+  "summary": {
+    "en": "Control shuttle playback and common editing operations with keyboard shortcuts.",
+    "zh-Hant": "使用快捷鍵控制穿梭播放與常用剪輯操作。",
+    "zh-Hans": "使用快捷键控制穿梭播放与常用剪辑操作。",
+    "ja": "ショートカットでシャトル再生と基本的な編集操作を制御します。",
+    "fr": "Contrôlez la lecture shuttle et les opérations de montage courantes avec des raccourcis.",
+    "it": "Controlla la riproduzione shuttle e le operazioni di montaggio comuni con scorciatoie.",
+    "de": "Steuere Shuttle-Wiedergabe und häufige Schnittfunktionen mit Kurzbefehlen.",
+    "es": "Controla la reproducción shuttle y las operaciones de edición habituales con atajos."
+  },
+  "scope": {
+    "kind": "applications",
+    "bundleIdentifiers": [
+      "com.blackmagic-design.DaVinciResolve"
+    ]
+  },
+  "gestures": [
+    "shuttle.json"
+  ],
+  "icon": "play.rectangle"
+}

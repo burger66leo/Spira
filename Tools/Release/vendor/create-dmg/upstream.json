@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/create-dmg/create-dmg",
+  "version": "1.3.0",
+  "tag": "v1.3.0",
+  "tagObject": "a2b71d0fda6d0df2a86dc7f67082d4d73e84c59f",
+  "files": {
+    "create-dmg": "bb9ea3194e55f2f76a821e87541513748d0fedc69f45cf4f0951cad15ae0cae5",
+    "LICENSE": "4bdb61f5fac69fd5cc0308535fecbc4f22bb75a3e615adbd5d7392372f0a0cc3",
+    ".this-is-the-create-dmg-repo": "fb2494eb10146a84bbb20ebb198c2a09fb72aed119706dc55b6ec3644018383f",
+    "support/template.applescript": "b5dd7c55ddaa5db1884ac5cf523c4413d452a75df967daf55b8d45ba501fe457",
+    "support/eula-resources-template.xml": "a804e533e9c99491a74cb4502c435b00d902dc7a45d3693057a29674e584a70b"
+  }
+}

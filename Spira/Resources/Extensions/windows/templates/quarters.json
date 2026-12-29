@@ -1,0 +1,42 @@
+{
+  "id": "quarters",
+  "summary": {
+    "en": "Slide left or right: the near stage selects the upper quarter, the far stage selects the lower quarter. Release to place.",
+    "zh-Hans": "向左或向右滑动：近端选择上方四分之一，远端选择下方四分之一。松开后放置。",
+    "zh-Hant": "向左或向右滑動：近端選擇上方四分之一，遠端選擇下方四分之一。放開後放置。",
+    "ja": "左または右にスライド：近いステージは上の四分の一を選択、遠いステージは下の四分の一を選択。離すと配置されます。",
+    "fr": "Glissez à gauche ou à droite : le palier proche sélectionne le quart supérieur, le palier éloigné sélectionne le quart inférieur. Relâchez pour placer.",
+    "it": "Scorri a sinistra o a destra: il palco vicino seleziona il quarto superiore, il palco lontano seleziona il quarto inferiore. Rilascia per posizionare.",
+    "de": "Nach links oder rechts wischen: die nahe Stufe wählt das obere Viertel, die ferne Stufe wählt das untere Viertel. Loslassen, um zu platzieren.",
+    "es": "Deslice a la izquierda o derecha: el escenario cercano selecciona el cuarto superior, el escenario lejano selecciona el cuarto inferior. Suelte para colocar."
+  },
+  "title": {
+    "en": "Four corners",
+    "zh-Hans": "四角分割",
+    "zh-Hant": "四角分割",
+    "ja": "四隅",
+    "fr": "Quatre coins",
+    "it": "Quattro angoli",
+    "de": "Vier Ecken",
+    "es": "Cuatro esquinas"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "windows",
+    "axis": "horizontal",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "window.topLeftQuarter",
+          "positiveActionID": "window.topRightQuarter"
+        },
+        {
+          "negativeActionID": "window.bottomLeftQuarter",
+          "positiveActionID": "window.bottomRightQuarter"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

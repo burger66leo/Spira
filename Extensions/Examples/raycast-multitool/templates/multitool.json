@@ -1,0 +1,32 @@
+{
+  "id": "multitool",
+  "title": {
+    "en": "Raycast multitool",
+    "zh-Hans": "Raycast 多功能工具",
+    "zh-Hant": "Raycast 多功能工具"
+  },
+  "summary": {
+    "en": "Choose a command in either direction across two stages, then release to run it. Bind all four commands locally first.",
+    "zh-Hans": "向任一方向滑动，在两个阶段中选择命令，松开后运行。请先在本机绑定四个命令。",
+    "zh-Hant": "向任一方向滑動，在兩個階段中選擇指令，放開後執行。請先在本機綁定四個指令。"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "automation",
+    "axis": "horizontal",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "search",
+          "positiveActionID": "capture"
+        },
+        {
+          "negativeActionID": "navigate",
+          "positiveActionID": "create"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

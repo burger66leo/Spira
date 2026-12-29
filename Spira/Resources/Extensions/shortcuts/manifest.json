@@ -1,0 +1,208 @@
+{
+  "guide": {
+    "en": "## What you can do\n\nNavigate page history, switch tabs or zoom with editable keyboard shortcuts. The app in front decides what each shortcut does.\n\n## Quick start\n\n1. Start by applying **Back and forward** to the top edge for your browser. Visit two pages in the same tab.\n2. Slide left along that edge and release to go back. If the browser uses a different shortcut, edit it in gesture settings.",
+    "zh-Hant": "## 可以做什麼\n\n透過可編輯的快捷鍵，瀏覽上一頁或下一頁、切換分頁或調整縮放。實際效果取決於前景 App。\n\n## 快速開始\n\n1. 先把 **上一頁與下一頁** 套用到瀏覽器的上方邊緣，並在同一個分頁先後開啟兩個網頁。\n2. 沿上方邊緣向左滑再放開，就能回到上一頁。如果瀏覽器用的是不同快捷鍵，可以到手勢設定調整。",
+    "zh-Hans": "## 可以做什么\n\n通过可编辑的快捷键访问上一页或下一页、切换标签页或调整缩放。实际效果取决于前台应用。\n\n## 快速开始\n\n1. 先将 **上一页与下一页** 应用到浏览器的上边缘，并在同一个标签页先后打开两个网页。\n2. 沿上边缘向左滑动后松开，即可返回上一页。如果浏览器使用不同的快捷键，可在手势设置中调整。",
+    "ja": "## できること\n\n編集できるキーボードショートカットで、履歴の移動、タブの切り替え、ズームができます。動作は手前にあるアプリによって異なります。\n\n## クイックスタート\n\n1. まずブラウザ用に **戻る・進む** を上辺に適用し、同じタブで2つのページを順に開きます。\n2. 上辺に沿って左へスライドし、指を離すと前のページに戻ります。ブラウザのショートカットが違う場合は、ジェスチャー設定で変更します。",
+    "fr": "## Fonctionnalités\n\nParcourez l’historique, changez d’onglet ou zoomez à l’aide de raccourcis clavier modifiables. Le résultat dépend de l’app au premier plan.\n\n## Premiers pas\n\n1. Pour essayer, appliquez **Précédent et suivant** au bord supérieur pour votre navigateur. Visitez deux pages dans le même onglet.\n2. Glissez vers la gauche le long du bord, puis relâchez pour revenir à la page précédente. Vous pouvez adapter le raccourci dans les réglages des gestes.",
+    "it": "## Cosa puoi fare\n\nNaviga nella cronologia, cambia scheda o regola lo zoom con scorciatoie modificabili. L’effetto dipende dall’app in primo piano.\n\n## Per iniziare\n\n1. Per iniziare, applica **Indietro e avanti** al bordo superiore del browser. Visita due pagine nella stessa scheda.\n2. Scorri verso sinistra lungo il bordo e rilascia per tornare indietro. Se il browser usa un’altra scorciatoia, modificala nelle impostazioni dei gesti.",
+    "de": "## Funktionen\n\nMit anpassbaren Tastenkürzeln wechselst du zwischen besuchten Seiten und Tabs oder änderst die Zoomstufe. Die App im Vordergrund bestimmt die Wirkung.\n\n## Erste Schritte\n\n1. Wende **Zurück und vorwärts** für deinen Browser auf den oberen Rand an. Rufe im selben Tab nacheinander zwei Seiten auf.\n2. Wische am oberen Rand nach links und lasse los, um zurückzugehen. Wenn dein Browser ein anderes Kürzel nutzt, kannst du es in den Gesteneinstellungen ändern.",
+    "es": "## Qué puedes hacer\n\nRecorre el historial, cambia de pestaña o ajusta el zoom mediante atajos editables. El resultado depende de la app en primer plano.\n\n## Primeros pasos\n\n1. Para empezar, aplica **Atrás y adelante** al borde superior para el navegador. Visita dos páginas en la misma pestaña.\n2. Desliza hacia la izquierda por ese borde y suelta para volver atrás. Si el navegador usa otro atajo, cámbialo en los ajustes de gestos."
+  },
+  "formatVersion": 17,
+  "apiVersion": 17,
+  "minimumHostVersion": "27.4.0",
+  "id": "app.spira.shortcuts",
+  "author": "Spira",
+  "license": "MIT",
+  "version": "1.0.7",
+  "operations": [
+    {
+      "id": "shortcut.previousPage",
+      "name": "Back",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 123,
+          "modifiers": [
+            "command"
+          ],
+          "display": "⌘←"
+        }
+      },
+      "title": {
+        "en": "Back",
+        "zh-Hans": "上一页",
+        "zh-Hant": "上一頁",
+        "ja": "戻る",
+        "fr": "Précédent",
+        "it": "Indietro",
+        "de": "Zurück",
+        "es": "Atrás"
+      },
+      "icon": "arrow.left"
+    },
+    {
+      "id": "shortcut.nextPage",
+      "name": "Forward",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 124,
+          "modifiers": [
+            "command"
+          ],
+          "display": "⌘→"
+        }
+      },
+      "title": {
+        "en": "Forward",
+        "zh-Hans": "下一页",
+        "zh-Hant": "下一頁",
+        "ja": "進む",
+        "fr": "Suivant",
+        "it": "Avanti",
+        "de": "Vorwärts",
+        "es": "Adelante"
+      },
+      "icon": "arrow.right"
+    },
+    {
+      "id": "shortcut.previousTab",
+      "name": "Previous tab",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 48,
+          "modifiers": [
+            "control",
+            "shift"
+          ],
+          "display": "⌃⇧⇥"
+        }
+      },
+      "title": {
+        "en": "Previous tab",
+        "zh-Hans": "上一个标签页",
+        "zh-Hant": "上一個分頁",
+        "ja": "前のタブ",
+        "fr": "Onglet précédent",
+        "it": "Scheda precedente",
+        "de": "Vorheriger Tab",
+        "es": "Pestaña anterior"
+      },
+      "icon": "arrow.left.square"
+    },
+    {
+      "id": "shortcut.nextTab",
+      "name": "Next tab",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 48,
+          "modifiers": [
+            "control"
+          ],
+          "display": "⌃⇥"
+        }
+      },
+      "title": {
+        "en": "Next tab",
+        "zh-Hans": "下一个标签页",
+        "zh-Hant": "下一個分頁",
+        "ja": "次のタブ",
+        "fr": "Onglet suivant",
+        "it": "Scheda successiva",
+        "de": "Nächster Tab",
+        "es": "Pestaña siguiente"
+      },
+      "icon": "arrow.right.square"
+    },
+    {
+      "id": "shortcut.zoomOut",
+      "name": "Zoom out",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 27,
+          "modifiers": [
+            "command"
+          ],
+          "display": "⌘−"
+        }
+      },
+      "title": {
+        "en": "Zoom out",
+        "zh-Hans": "缩小",
+        "zh-Hant": "縮小",
+        "ja": "縮小",
+        "fr": "Zoom arrière",
+        "it": "Riduci",
+        "de": "Verkleinern",
+        "es": "Alejar"
+      },
+      "icon": "minus.magnifyingglass"
+    },
+    {
+      "id": "shortcut.zoomIn",
+      "name": "Zoom in",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 24,
+          "modifiers": [
+            "command",
+            "shift"
+          ],
+          "display": "⌘⇧="
+        }
+      },
+      "title": {
+        "en": "Zoom in",
+        "zh-Hans": "放大",
+        "zh-Hant": "放大",
+        "ja": "拡大",
+        "fr": "Zoom avant",
+        "it": "Ingrandisci",
+        "de": "Vergrößern",
+        "es": "Acercar"
+      },
+      "icon": "plus.magnifyingglass"
+    }
+  ],
+  "title": {
+    "en": "Browsing and navigation",
+    "zh-Hant": "瀏覽與導覽",
+    "zh-Hans": "浏览与导航",
+    "ja": "ブラウズとナビゲーション",
+    "fr": "Navigation et consultation",
+    "it": "Navigazione e consultazione",
+    "de": "Surfen und Navigation",
+    "es": "Navegación y exploración"
+  },
+  "summary": {
+    "en": "Navigate pages, switch tabs and zoom using editable keyboard shortcuts.",
+    "zh-Hant": "以可調整的快捷鍵操作頁面、分頁與縮放。",
+    "zh-Hans": "通过可调整的快捷键操作页面、标签页与缩放。",
+    "ja": "編集可能なショートカットでページ移動、タブ切り替え、ズームを操作します。",
+    "fr": "Naviguez entre les pages, changez d’onglet et zoomez avec des raccourcis modifiables.",
+    "it": "Naviga tra le pagine, cambia scheda e regola lo zoom con scorciatoie modificabili.",
+    "de": "Navigiere zwischen Seiten, wechsle Tabs und zoome mit anpassbaren Kurzbefehlen.",
+    "es": "Navega por páginas, cambia de pestaña y ajusta el zoom con atajos editables."
+  },
+  "scope": {
+    "kind": "universal"
+  },
+  "gestures": [
+    "templates/pageNavigation.json",
+    "templates/tabNavigation.json",
+    "templates/zoomNavigation.json"
+  ],
+  "icon": "keyboard"
+}

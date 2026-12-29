@@ -1,0 +1,89 @@
+{
+  "guide": {
+    "en": "## Quick start\n\nSymbols and outlined SVG resources with one shared package palette."
+  },
+  "formatVersion": 17,
+  "id": "com.example.custom-icons",
+  "version": "1.1.4",
+  "apiVersion": 17,
+  "minimumHostVersion": "27.4.0",
+  "author": "Example",
+  "license": "MIT",
+  "title": {
+    "en": "Authored operation icons",
+    "zh-Hant": "作者定義的操作圖示",
+    "zh-Hans": "作者定义的操作图标"
+  },
+  "operations": [
+    {
+      "id": "left",
+      "name": "Left",
+      "isEnabled": true,
+      "configuration": {
+        "type": "windowCommand",
+        "command": "left-half"
+      },
+      "icon": {
+        "type": "svg",
+        "source": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill-rule=\"evenodd\"><path d=\"M2 4H22V20H2Z M4 6V18H20V6Z M4 6H11V18H4Z\"/></svg>"
+      }
+    },
+    {
+      "id": "right",
+      "name": "Right",
+      "isEnabled": true,
+      "configuration": {
+        "type": "windowCommand",
+        "command": "right-half"
+      },
+      "icon": {
+        "type": "svg",
+        "source": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill-rule=\"evenodd\"><path d=\"M2 4H22V20H2Z M4 6V18H20V6Z M13 6H20V18H13Z\"/></svg>"
+      }
+    },
+    {
+      "id": "documentation",
+      "name": "Documentation",
+      "isEnabled": true,
+      "configuration": {
+        "type": "openURL",
+        "url": "https://example.com"
+      },
+      "icon": {
+        "type": "svg",
+        "source": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill-rule=\"evenodd\"><path d=\"M5 2H15L20 7V22H5Z M15 2V7H20 M8 11H17V13H8Z M8 16H17V18H8Z\"/></svg>"
+      }
+    },
+    {
+      "id": "copy",
+      "name": "Copy",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 8,
+          "modifiers": [
+            "command"
+          ],
+          "display": "⌘C"
+        }
+      },
+      "icon": "doc.on.doc"
+    }
+  ],
+  "summary": {
+    "en": "Symbols and outlined SVG resources with one shared package palette.",
+    "zh-Hant": "系統符號與輪廓 SVG 資源，共用一組套件配色。",
+    "zh-Hans": "系统符号与轮廓 SVG 资源，共用一组套件配色。"
+  },
+  "scope": {
+    "kind": "universal"
+  },
+  "gestures": [
+    "templates/windows.json"
+  ],
+  "palette": {
+    "foreground": "#FFFFFF",
+    "background": "#503080"
+  }
+}

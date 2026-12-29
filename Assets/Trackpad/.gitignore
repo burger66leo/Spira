@@ -1,0 +1,3 @@
+Source/*.blend[0-9]*
+Source/*.blend@
+Staging/

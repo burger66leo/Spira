@@ -1,0 +1,9 @@
+{
+  "version": "2.10.0",
+  "archiveSHA256": "c2bf58aa8387266ac179357b1415d6f2635f044da8be41042af32425dae6da0c",
+  "tools": {
+    "generate_appcast": "59e48e8432433cf4358519027e67e2c66a7348e0fe415f75f67b3b2372c13844",
+    "sign_update": "43c249771bafc3aa581228abae00731a012d324691b8292860896635050be76b",
+    "generate_keys": "c37679f98d9121981cf7b2d18592fdc8b44931bffa604acf10c9e11791b6222e"
+  }
+}

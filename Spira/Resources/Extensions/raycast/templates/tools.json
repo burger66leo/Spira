@@ -1,0 +1,37 @@
+{
+  "id": "tools",
+  "summary": {
+    "en": "In Gesture Settings, first connect a Raycast command for each direction. Release to run the selected command.",
+    "zh-Hant": "請先在手勢設定為兩個方向各連接一個 Raycast 指令，再滑動並放開以執行所選指令。",
+    "zh-Hans": "请先在手势设置中为两个方向各连接一个 Raycast 命令，再滑动并松开以执行所选命令。",
+    "ja": "ジェスチャ設定で各方向に Raycast コマンドを接続してください。スワイプして離すと選択したコマンドを実行します。",
+    "fr": "Dans les réglages des gestes, associez d’abord une commande Raycast à chaque direction. Relâchez pour exécuter la commande sélectionnée.",
+    "it": "Nelle impostazioni dei gesti, collega prima un comando Raycast a ogni direzione. Rilascia per eseguire il comando selezionato.",
+    "de": "Verknüpfe in den Gesteneinstellungen zuerst für jede Richtung einen Raycast-Befehl. Beim Loslassen wird der gewählte Befehl ausgeführt.",
+    "es": "En los ajustes de gestos, conecta primero un comando de Raycast para cada dirección. Suelta para ejecutar el comando seleccionado."
+  },
+  "title": {
+    "en": "Two-way commands",
+    "zh-Hant": "雙向指令",
+    "zh-Hans": "双向命令",
+    "ja": "双方向コマンド",
+    "fr": "Commandes bidirectionnelles",
+    "it": "Comandi bidirezionali",
+    "de": "Befehle für zwei Richtungen",
+    "es": "Comandos bidireccionales"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "automation",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "raycast.negative",
+          "positiveActionID": "raycast.positive"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "version": "27.5.0",
+  "build": 17,
+  "notes": {
+    "en": "notes.en.html",
+    "zh-Hans": "notes.zh-Hans.html",
+    "zh-Hant": "notes.zh-Hant.html"
+  },
+  "freeUpgradeFrom": {
+    "version": "27.4.1",
+    "build": 15,
+    "sha256": "dc33cdbe7c84aaa59df2437a9af228bc47504b3b1c1f9b25f95b21574cd7a6f9"
+  }
+}

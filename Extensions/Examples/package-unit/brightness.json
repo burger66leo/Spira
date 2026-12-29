@@ -1,0 +1,21 @@
+{
+  "id": "brightness",
+  "title": {
+    "en": "Brightness"
+  },
+  "summary": {
+    "en": "Adjust brightness with a native scalar gesture."
+  },
+  "type": "edge",
+  "definition": {
+    "category": "brightness",
+    "interaction": {
+      "presentation": "rail",
+      "control": {
+        "actionID": "brightness",
+        "fullRangeDistance": 0.55
+      },
+      "mode": "continuous"
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "guide": {
+    "en": "## What you can do\n\nSwitch among three studios or call up the Move Tool and the tool assigned to U from the Dial. The template sends F1–F3, V and U.\n\n## Quick start\n\n1. Apply **Affinity Dial** to Affinity and bring Affinity to the foreground.\n2. Rotate two fingers on the trackpad, highlight **Move Tool · V**, then lift to select it.",
+    "zh-Hant": "## 可以做什麼\n\n用轉盤切換三個工作室，或選取移動工具及 U 鍵目前對應的工具。範本會送出 F1–F3、V 和 U。\n\n## 快速開始\n\n1. 把 **Affinity 轉盤** 套用到 Affinity，再切到 Affinity。\n2. 在觸控板上用雙指旋轉，選到 **移動工具 · V**，再放開手指。",
+    "zh-Hans": "## 可以做什么\n\n用转盘切换三个工作室，也可以选取移动工具和 U 键对应的工具。模板会发送 F1–F3、V 和 U。\n\n## 快速开始\n\n1. 将 **Affinity 转盘** 应用到 Affinity，再切换到 Affinity。\n2. 在触控板上用双指旋转，选中 **移动工具 · V** 后松开手指。",
+    "ja": "## できること\n\nダイヤルで3つのスタジオを切り替えたり、移動ツールや U キーに割り当てたツールを選んだりできます。F1〜F3、V、U のショートカットを使います。\n\n## クイックスタート\n\n1. **Affinity ダイヤル** を Affinity に適用し、Affinity を手前に表示します。\n2. トラックパッド上で2本指を回し、**移動ツール · V** に合わせて指を離します。",
+    "fr": "## Fonctionnalités\n\nLe cadran permet de passer d’un studio à l’autre ou de sélectionner l’outil Déplacer et l’outil associé à U. Il utilise les raccourcis F1 à F3, V et U.\n\n## Premiers pas\n\n1. Appliquez **Cadran Affinity** à Affinity, puis placez l’app au premier plan.\n2. Faites pivoter deux doigts sur le trackpad, sélectionnez **Outil Déplacement · V**, puis relevez les doigts.",
+    "it": "## Cosa puoi fare\n\nDal quadrante puoi passare tra tre studi e scegliere lo strumento Sposta o quello associato a U. Il modello usa i tasti F1–F3, V e U.\n\n## Per iniziare\n\n1. Applica **Quadrante Affinity** ad Affinity e porta l’app in primo piano.\n2. Ruota due dita sul trackpad, evidenzia **Strumento Sposta · V** e solleva le dita.",
+    "de": "## Funktionen\n\nMit dem Drehrad wechselst du zwischen drei Studios oder wählst das Verschieben-Werkzeug und das mit U belegte Werkzeug. Die Vorlage sendet F1–F3, V und U.\n\n## Erste Schritte\n\n1. Wende **Affinity-Drehrad** auf Affinity an und bringe die App in den Vordergrund.\n2. Drehe zwei Finger auf dem Trackpad, markiere **Verschieben · V** und hebe die Finger an.",
+    "es": "## Qué puedes hacer\n\nEl dial permite cambiar entre tres estudios y elegir la herramienta Mover o la asignada a U. La plantilla envía F1–F3, V y U.\n\n## Primeros pasos\n\n1. Aplica **Dial de Affinity** a Affinity y pon la app en primer plano.\n2. Gira dos dedos en el trackpad, resalta **Herramienta Mover · V** y levanta los dedos."
+  },
+  "formatVersion": 17,
+  "apiVersion": 17,
+  "minimumHostVersion": "27.4.0",
+  "id": "app.spira.affinity",
+  "version": "1.0.6",
+  "author": "Spira",
+  "license": "MIT",
+  "title": {
+    "en": "Affinity Dial",
+    "zh-Hant": "Affinity 轉盤",
+    "zh-Hans": "Affinity 转盘",
+    "ja": "Affinity ダイヤル",
+    "fr": "Cadran Affinity",
+    "it": "Quadrante Affinity",
+    "de": "Affinity-Drehrad",
+    "es": "Dial de Affinity"
+  },
+  "summary": {
+    "en": "Switch studios with F1–F3 and tools with V/U.",
+    "zh-Hant": "以 F1–F3 切換工作室，V／U 切換工具。",
+    "zh-Hans": "用 F1–F3 切换工作室，V／U 切换工具。",
+    "ja": "F1–F3 でスタジオ、V／U でツールを切り替えます。",
+    "fr": "Changez de studio avec F1–F3 et d’outil avec V/U.",
+    "it": "Cambia studio con F1–F3 e strumento con V/U.",
+    "de": "Studios mit F1–F3 und Werkzeuge mit V/U wechseln.",
+    "es": "Cambia de estudio con F1–F3 y de herramienta con V/U."
+  },
+  "operations": [
+    {
+      "id": "studio-1",
+      "name": "Studio 1 · F1",
+      "title": {
+        "en": "Studio 1 · F1",
+        "zh-Hant": "工作室 1 · F1",
+        "zh-Hans": "工作室 1 · F1",
+        "ja": "スタジオ 1 · F1",
+        "fr": "Studio 1 · F1",
+        "it": "Studio 1 · F1",
+        "de": "Studio 1 · F1",
+        "es": "Estudio 1 · F1"
+      },
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 122,
+          "modifiers": [],
+          "display": "F1"
+        }
+      },
+      "icon": "1.square"
+    },
+    {
+      "id": "studio-2",
+      "name": "Studio 2 · F2",
+      "title": {
+        "en": "Studio 2 · F2",
+        "zh-Hant": "工作室 2 · F2",
+        "zh-Hans": "工作室 2 · F2",
+        "ja": "スタジオ 2 · F2",
+        "fr": "Studio 2 · F2",
+        "it": "Studio 2 · F2",
+        "de": "Studio 2 · F2",
+        "es": "Estudio 2 · F2"
+      },
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 120,
+          "modifiers": [],
+          "display": "F2"
+        }
+      },
+      "icon": "2.square"
+    },
+    {
+      "id": "studio-3",
+      "name": "Studio 3 · F3",
+      "title": {
+        "en": "Studio 3 · F3",
+        "zh-Hant": "工作室 3 · F3",
+        "zh-Hans": "工作室 3 · F3",
+        "ja": "スタジオ 3 · F3",
+        "fr": "Studio 3 · F3",
+        "it": "Studio 3 · F3",
+        "de": "Studio 3 · F3",
+        "es": "Estudio 3 · F3"
+      },
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 99,
+          "modifiers": [],
+          "display": "F3"
+        }
+      },
+      "icon": "3.square"
+    },
+    {
+      "id": "move",
+      "name": "Move Tool · V",
+      "title": {
+        "en": "Move Tool · V",
+        "zh-Hant": "移動工具 · V",
+        "zh-Hans": "移动工具 · V",
+        "ja": "移動ツール · V",
+        "fr": "Outil Déplacement · V",
+        "it": "Strumento Sposta · V",
+        "de": "Verschieben · V",
+        "es": "Herramienta Mover · V"
+      },
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 9,
+          "modifiers": [],
+          "display": "V"
+        }
+      },
+      "icon": "cursorarrow"
+    },
+    {
+      "id": "tool-u",
+      "name": "Tool U",
+      "title": {
+        "en": "Tool U",
+        "zh-Hant": "工具 U",
+        "zh-Hans": "工具 U",
+        "ja": "ツール U",
+        "fr": "Outil U",
+        "it": "Strumento U",
+        "de": "Werkzeug U",
+        "es": "Herramienta U"
+      },
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 32,
+          "modifiers": [],
+          "display": "U"
+        }
+      },
+      "icon": "selection.pin.in.out"
+    }
+  ],
+  "scope": {
+    "kind": "applications",
+    "bundleIdentifiers": [
+      "com.canva.affinity"
+    ]
+  },
+  "gestures": [
+    "gestures/affinity.dial.json"
+  ],
+  "icon": "square.stack.3d.up"
+}

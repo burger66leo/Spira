@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Validates resolved configuration: config.json plus public update values from the XcodeGen update-settings.json fragment.",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "enum": [
+        1
+      ]
+    },
+    "bundleID": {
+      "type": "string",
+      "enum": [
+        "tw.com.prizm.spira"
+      ]
+    },
+    "teamID": {
+      "type": "string",
+      "pattern": "[A-Z0-9]{10}"
+    },
+    "architectures": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "arm64",
+          "x86_64"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "minimumSystemVersion": {
+      "type": "string",
+      "pattern": "[0-9]+\\.[0-9]+(?:\\.[0-9]+)?"
+    },
+    "developerID": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "notaryProfile": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "sparkleVersion": {
+      "type": "string",
+      "enum": [
+        "2.10.0"
+      ]
+    },
+    "sparklePublicKey": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publicBaseURL": {
+      "type": "string",
+      "minLength": 1
+    },
+    "feedKey": {
+      "type": "string",
+      "minLength": 1
+    },
+    "targets": {
+      "type": "object",
+      "properties": {
+        "private": {
+          "type": "object",
+          "properties": {
+            "accountID": {
+              "type": "string",
+              "pattern": "[a-f0-9]{32}"
+            },
+            "bucket": {
+              "type": "string",
+              "minLength": 1
+            },
+            "profile": {
+              "type": "string",
+              "minLength": 1
+            },
+            "access": {
+              "type": "string",
+              "enum": [
+                "private",
+                "public"
+              ]
+            }
+          },
+          "required": [
+            "accountID",
+            "bucket",
+            "profile",
+            "access"
+          ],
+          "additionalProperties": false
+        },
+        "public": {
+          "type": "object",
+          "properties": {
+            "accountID": {
+              "type": "string",
+              "pattern": "[a-f0-9]{32}"
+            },
+            "bucket": {
+              "type": "string",
+              "minLength": 1
+            },
+            "profile": {
+              "type": "string",
+              "minLength": 1
+            },
+            "access": {
+              "type": "string",
+              "enum": [
+                "private",
+                "public"
+              ]
+            }
+          },
+          "required": [
+            "accountID",
+            "bucket",
+            "profile",
+            "access"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "sparkleKeyAccount": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "bundleID",
+    "teamID",
+    "architectures",
+    "minimumSystemVersion",
+    "developerID",
+    "notaryProfile",
+    "sparkleVersion",
+    "sparklePublicKey",
+    "publicBaseURL",
+    "feedKey",
+    "targets",
+    "sparkleKeyAccount"
+  ],
+  "additionalProperties": false
+}

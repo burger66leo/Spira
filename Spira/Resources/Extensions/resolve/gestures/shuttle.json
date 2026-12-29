@@ -1,0 +1,37 @@
+{
+  "id": "shuttle",
+  "title": {
+    "en": "Resolve Playback Shuttle",
+    "zh-Hans": "达芬奇播放穿梭",
+    "zh-Hant": "達芬奇播放穿梭",
+    "ja": "Resolve 再生シャトル",
+    "fr": "Navette de lecture Resolve",
+    "it": "Shuttle di riproduzione Resolve",
+    "de": "Resolve-Wiedergabe-Shuttle",
+    "es": "Shuttle de reproducción de Resolve"
+  },
+  "summary": {
+    "en": "Slide from the edge center to request reverse or forward playback at 1×, 2× or 4×. Return to neutral or lift to stop while Resolve remains in front. Uses the default J/K/L shortcuts.",
+    "zh-Hant": "從邊緣中央左右滑動，要求以 1×、2× 或 4× 倒放或正放。回到中立區或放手時，若 Resolve 仍在前景則停止。使用預設 J/K/L 快捷鍵。",
+    "zh-Hans": "从边缘中央左右滑动，请求以 1×、2× 或 4× 倒放或正放。回到中立区或抬手时，若 Resolve 仍在前台则停止。使用默认 J/K/L 快捷键。",
+    "ja": "端の中央から左右にスライドして、1×、2×、4×の逆再生または再生を要求します。Resolveが前面にある間は、中央に戻すか指を離すと停止します。標準のJ/K/Lを使用します。",
+    "fr": "Depuis le centre du bord, glissez pour demander une lecture arrière ou avant à 1×, 2× ou 4×. Revenez au centre ou relâchez pour arrêter si Resolve reste au premier plan. Utilise J/K/L par défaut.",
+    "it": "Scorri dal centro del bordo per richiedere la riproduzione indietro o avanti a 1×, 2× o 4×. Torna al centro o rilascia per fermare se Resolve resta in primo piano. Usa J/K/L predefiniti.",
+    "de": "Von der Randmitte nach links oder rechts für Rückwärts- oder Vorwärtswiedergabe mit 1×, 2× oder 4× wischen. Zur Mitte zurückkehren oder loslassen stoppt, solange Resolve im Vordergrund ist. Verwendet J/K/L.",
+    "es": "Desliza desde el centro del borde para solicitar reproducción inversa o directa a 1×, 2× o 4×. Vuelve al centro o suelta para detener si Resolve sigue en primer plano. Usa J/K/L predeterminados."
+  },
+  "type": "edge",
+  "definition": {
+    "category": "automation",
+    "axis": "horizontal",
+    "interaction": {
+      "presentation": "rail",
+      "control": {
+        "reverseActionID": "resolve.reverse",
+        "stopActionID": "resolve.stop",
+        "forwardActionID": "resolve.forward"
+      },
+      "mode": "shuttle"
+    }
+  }
+}

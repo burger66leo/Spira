@@ -1,0 +1,59 @@
+{
+  "guide": {
+    "en": "## Quick start\n\nAction toolkit"
+  },
+  "formatVersion": 17,
+  "apiVersion": 17,
+  "minimumHostVersion": "27.4.0",
+  "id": "com.example.action-toolkit",
+  "version": "1.0.3",
+  "author": "Example",
+  "license": "MIT",
+  "title": {
+    "en": "Action toolkit"
+  },
+  "operations": [
+    {
+      "id": "search",
+      "name": "Search in current app",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 40,
+          "modifiers": [
+            "command"
+          ],
+          "display": "⌘K"
+        }
+      },
+      "icon": "magnifyingglass"
+    },
+    {
+      "id": "finder",
+      "name": "Finder",
+      "isEnabled": true,
+      "configuration": {
+        "type": "launchApplication",
+        "bundleIdentifier": "com.apple.finder"
+      },
+      "icon": "folder"
+    },
+    {
+      "id": "website",
+      "name": "Website",
+      "isEnabled": true,
+      "configuration": {
+        "type": "openURL",
+        "url": "https://example.com"
+      },
+      "icon": "globe"
+    }
+  ],
+  "scope": {
+    "kind": "universal"
+  },
+  "gestures": [
+    "templates/tools.json"
+  ]
+}

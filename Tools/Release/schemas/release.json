@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "enum": [
+        1
+      ]
+    },
+    "version": {
+      "type": "string",
+      "pattern": "[0-9]+\\.[0-9]+\\.[0-9]+"
+    },
+    "build": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "notes": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "zh-Hans": {
+          "type": "string",
+          "minLength": 1
+        },
+        "zh-Hant": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "en",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "additionalProperties": false
+    },
+    "freeUpgradeFrom": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string",
+          "pattern": "[0-9]+\\.[0-9]+\\.[0-9]+"
+        },
+        "build": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "[a-f0-9]{64}"
+        }
+      },
+      "required": [
+        "version",
+        "build",
+        "sha256"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "version",
+    "build",
+    "notes"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,42 @@
+{
+  "id": "centerSizes",
+  "summary": {
+    "en": "Slide either way: center half, then center third. Both fill the work area height. Release to place.",
+    "zh-Hans": "向任一侧滑动：依次为中央半屏、中央三分之一，均填满工作区高度。松开后放置。",
+    "zh-Hant": "向任一側滑動：依序為中央半螢幕、中央三分之一，皆填滿工作區高度。放開後放置。",
+    "ja": "いずれかの方向にスライド: まず中央の半分、次に中央の3分の1。両方とも作業エリアの高さを満たします。置くには手を離します。",
+    "fr": "Glisser dans les deux sens : moitié du centre, puis tiers du centre. Les deux remplissent la hauteur de la zone de travail. Relâchez pour placer.",
+    "it": "Scorri in entrambe le direzioni: centro metà, poi centro terzo. Entrambi riempiono l'altezza dell'area di lavoro. Rilascia per posizionare.",
+    "de": "In beide Richtungen gleiten: zuerst die Hälfte des Zentrums, dann ein Drittel des Zentrums. Beide füllen die Höhe des Arbeitsbereichs. Loslassen, um zu platzieren.",
+    "es": "Deslizar en cualquier dirección: primero a la mitad del centro, luego a un tercio del centro. Ambos llenan la altura del área de trabajo. Soltar para colocar."
+  },
+  "title": {
+    "en": "Centered narrow window",
+    "zh-Hans": "中央窄窗",
+    "zh-Hant": "中央窄窗",
+    "ja": "中央に配置された狭いウィンドウ",
+    "fr": "Fenêtre étroite centrée",
+    "it": "Finestra stretta centrata",
+    "de": "Zentriertes schmales Fenster",
+    "es": "Ventana estrecha centrada"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "windows",
+    "axis": "horizontal",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "window.centerHalf",
+          "positiveActionID": "window.centerHalf"
+        },
+        {
+          "negativeActionID": "window.centerThird",
+          "positiveActionID": "window.centerThird"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

@@ -1,0 +1,620 @@
+{
+  "profiles": [
+    {
+      "dial": {
+        "mode": "custom",
+        "settings": {
+          "definition": {
+            "actionIDs": [
+              "default.finder",
+              "default.terminal",
+              "default.screenshot"
+            ],
+            "presentation": "ring",
+            "mode": "rotary"
+          },
+          "hapticEnabled": true,
+          "localActions": [
+            {
+              "builtInName": "openFinder",
+              "configuration": {
+                "bundleIdentifier": "com.apple.finder",
+                "type": "launchApplication"
+              },
+              "icon": "folder.fill",
+              "id": "default.finder",
+              "isEnabled": true,
+              "name": "Open Finder"
+            },
+            {
+              "builtInName": "openTerminal",
+              "configuration": {
+                "bundleIdentifier": "com.apple.Terminal",
+                "type": "launchApplication"
+              },
+              "icon": "terminal.fill",
+              "id": "default.terminal",
+              "isEnabled": true,
+              "name": "Open Terminal"
+            },
+            {
+              "builtInName": "screenshot",
+              "configuration": {
+                "shortcut": {
+                  "display": "⌘⇧5",
+                  "keyCode": 23,
+                  "modifiers": [
+                    "command",
+                    "shift"
+                  ]
+                },
+                "type": "keyboardShortcut"
+              },
+              "icon": "camera.viewfinder",
+              "id": "default.screenshot",
+              "isEnabled": true,
+              "name": "Screenshot"
+            }
+          ]
+        }
+      },
+      "edges": {
+        "bottom": {
+          "mode": "custom",
+          "settings": {
+            "armingSeconds": 0,
+            "axis": "horizontal",
+            "behavior": {
+              "type": "template",
+              "use": {
+                "parameters": {
+                  "actionMapping": {
+                    "control.volume": "control.volume"
+                  }
+                },
+                "reference": {
+                  "providerID": "spira.values",
+                  "templateID": "volume",
+                  "version": 3
+                }
+              }
+            },
+            "fingerCount": 1,
+            "freezePointer": true,
+            "hapticEnabled": true,
+            "id": "bottom",
+            "localActions": [
+              {
+                "builtInName": "volume",
+                "configuration": {
+                  "type": "volume"
+                },
+                "icon": "speaker.wave.2.fill",
+                "id": "control.volume",
+                "isEnabled": true,
+                "name": "Volume"
+              }
+            ],
+            "neutralDistance": 0.1,
+            "startRect": {
+              "height": 0.08,
+              "width": 0.2,
+              "x": 0.4,
+              "y": 0
+            },
+            "startRegion": "bottom"
+          }
+        },
+        "left": {
+          "mode": "custom",
+          "settings": {
+            "armingSeconds": 0,
+            "axis": "vertical",
+            "behavior": {
+              "type": "template",
+              "use": {
+                "parameters": {
+                  "actionMapping": {
+                    "window.fill": "window.fill",
+                    "window.restore": "window.restore"
+                  }
+                },
+                "reference": {
+                  "providerID": "spira.windows",
+                  "templateID": "size",
+                  "version": 1
+                }
+              }
+            },
+            "fingerCount": 1,
+            "freezePointer": true,
+            "hapticEnabled": true,
+            "id": "left",
+            "localActions": [
+              {
+                "builtInName": "restore",
+                "configuration": {
+                  "command": "restore",
+                  "type": "windowCommand"
+                },
+                "icon": "macwindow",
+                "id": "window.restore",
+                "isEnabled": true,
+                "name": "Restore"
+              },
+              {
+                "builtInName": "fillScreen",
+                "configuration": {
+                  "command": "maximize",
+                  "type": "windowCommand"
+                },
+                "icon": "macwindow",
+                "id": "window.fill",
+                "isEnabled": true,
+                "name": "Fill Screen"
+              }
+            ],
+            "neutralDistance": 0.03,
+            "startRect": {
+              "height": 0.2,
+              "width": 0.08,
+              "x": 0,
+              "y": 0.4
+            },
+            "startRegion": "left"
+          }
+        },
+        "right": {
+          "mode": "custom",
+          "settings": {
+            "armingSeconds": 0,
+            "axis": "vertical",
+            "behavior": {
+              "type": "template",
+              "use": {
+                "parameters": {
+                  "actionMapping": {
+                    "window.fill": "default.right.window.fill",
+                    "window.restore": "default.right.window.restore"
+                  }
+                },
+                "reference": {
+                  "providerID": "spira.windows",
+                  "templateID": "size",
+                  "version": 1
+                }
+              }
+            },
+            "fingerCount": 1,
+            "freezePointer": true,
+            "hapticEnabled": true,
+            "id": "right",
+            "localActions": [
+              {
+                "builtInName": "restore",
+                "configuration": {
+                  "command": "restore",
+                  "type": "windowCommand"
+                },
+                "icon": "macwindow",
+                "id": "default.right.window.restore",
+                "isEnabled": true,
+                "name": "Restore"
+              },
+              {
+                "builtInName": "fillScreen",
+                "configuration": {
+                  "command": "maximize",
+                  "type": "windowCommand"
+                },
+                "icon": "macwindow",
+                "id": "default.right.window.fill",
+                "isEnabled": true,
+                "name": "Fill Screen"
+              }
+            ],
+            "neutralDistance": 0.03,
+            "startRect": {
+              "height": 0.2,
+              "width": 0.08,
+              "x": 0.92,
+              "y": 0.4
+            },
+            "startRegion": "right"
+          }
+        },
+        "top": {
+          "mode": "custom",
+          "settings": {
+            "armingSeconds": 0,
+            "axis": "horizontal",
+            "behavior": {
+              "type": "template",
+              "use": {
+                "parameters": {
+                  "actionMapping": {
+                    "window.leftHalf": "window.leftHalf",
+                    "window.leftThird": "window.leftThird",
+                    "window.leftTwoThirds": "window.leftTwoThirds",
+                    "window.rightHalf": "window.rightHalf",
+                    "window.rightThird": "window.rightThird",
+                    "window.rightTwoThirds": "window.rightTwoThirds"
+                  }
+                },
+                "reference": {
+                  "providerID": "spira.windows",
+                  "templateID": "split",
+                  "version": 1
+                }
+              }
+            },
+            "fingerCount": 1,
+            "freezePointer": true,
+            "hapticEnabled": true,
+            "id": "top",
+            "localActions": [
+              {
+                "builtInName": "leftTwoThirds",
+                "configuration": {
+                  "command": "left-two-thirds",
+                  "type": "windowCommand"
+                },
+                "icon": "macwindow",
+                "id": "window.leftTwoThirds",
+                "isEnabled": true,
+                "name": "Left Two Thirds"
+              },
+              {
+                "builtInName": "leftHalf",
+                "configuration": {
+                  "command": "left-half",
+                  "type": "windowCommand"
+                },
+                "icon": "macwindow",
+                "id": "window.leftHalf",
+                "isEnabled": true,
+                "name": "Left Half"
+              },
+              {
+                "builtInName": "leftThird",
+                "configuration": {
+                  "command": "left-third",
+                  "type": "windowCommand"
+                },
+                "icon": "macwindow",
+                "id": "window.leftThird",
+                "isEnabled": true,
+                "name": "Left Third"
+              },
+              {
+                "builtInName": "rightTwoThirds",
+                "configuration": {
+                  "command": "right-two-thirds",
+                  "type": "windowCommand"
+                },
+                "icon": "macwindow",
+                "id": "window.rightTwoThirds",
+                "isEnabled": true,
+                "name": "Right Two Thirds"
+              },
+              {
+                "builtInName": "rightHalf",
+                "configuration": {
+                  "command": "right-half",
+                  "type": "windowCommand"
+                },
+                "icon": "macwindow",
+                "id": "window.rightHalf",
+                "isEnabled": true,
+                "name": "Right Half"
+              },
+              {
+                "builtInName": "rightThird",
+                "configuration": {
+                  "command": "right-third",
+                  "type": "windowCommand"
+                },
+                "icon": "macwindow",
+                "id": "window.rightThird",
+                "isEnabled": true,
+                "name": "Right Third"
+              }
+            ],
+            "neutralDistance": 0.03,
+            "startRect": {
+              "height": 0.08,
+              "width": 0.2,
+              "x": 0.4,
+              "y": 0.92
+            },
+            "startRegion": "top"
+          }
+        }
+      },
+      "id": "default",
+      "isEnabled": true
+    },
+    {
+      "bundleIdentifier": "com.apple.Safari",
+      "dial": {
+        "mode": "custom",
+        "settings": {
+          "definition": {
+            "actionIDs": [
+              "safari.newTab",
+              "safari.closeTab"
+            ],
+            "presentation": "ring",
+            "mode": "rotary"
+          },
+          "hapticEnabled": true,
+          "localActions": [
+            {
+              "builtInName": "newTab",
+              "configuration": {
+                "shortcut": {
+                  "display": "⌘T",
+                  "keyCode": 17,
+                  "modifiers": [
+                    "command"
+                  ]
+                },
+                "type": "keyboardShortcut"
+              },
+              "icon": "plus.square.on.square",
+              "id": "safari.newTab",
+              "isEnabled": true,
+              "name": "New Tab"
+            },
+            {
+              "builtInName": "closeTab",
+              "configuration": {
+                "shortcut": {
+                  "display": "⌘W",
+                  "keyCode": 13,
+                  "modifiers": [
+                    "command"
+                  ]
+                },
+                "type": "keyboardShortcut"
+              },
+              "icon": "xmark.square",
+              "id": "safari.closeTab",
+              "isEnabled": true,
+              "name": "Close Tab"
+            }
+          ]
+        }
+      },
+      "edges": {
+        "bottom": {
+          "mode": "inherit"
+        },
+        "left": {
+          "mode": "inherit"
+        },
+        "right": {
+          "mode": "inherit"
+        },
+        "top": {
+          "mode": "inherit"
+        }
+      },
+      "id": "safari",
+      "isEnabled": true
+    },
+    {
+      "bundleIdentifier": "com.apple.finder",
+      "dial": {
+        "mode": "custom",
+        "settings": {
+          "definition": {
+            "actionIDs": [
+              "9BAEC485-A1C1-4210-8E41-91F325992E15",
+              "89BF53D0-35A5-4434-AFCB-0CC8BEBB254D"
+            ],
+            "presentation": "ring",
+            "mode": "rotary"
+          },
+          "hapticEnabled": true,
+          "localActions": [
+            {
+              "configuration": {
+                "command": "left-half",
+                "type": "windowCommand"
+              },
+              "icon": "rectangle.lefthalf.filled",
+              "id": "9BAEC485-A1C1-4210-8E41-91F325992E15",
+              "isEnabled": true,
+              "name": "Left Half"
+            },
+            {
+              "configuration": {
+                "command": "right-half",
+                "type": "windowCommand"
+              },
+              "icon": "rectangle.righthalf.filled",
+              "id": "89BF53D0-35A5-4434-AFCB-0CC8BEBB254D",
+              "isEnabled": true,
+              "name": "Right Half"
+            }
+          ]
+        }
+      },
+      "edges": {
+        "bottom": {
+          "mode": "inherit"
+        },
+        "left": {
+          "mode": "inherit"
+        },
+        "right": {
+          "mode": "inherit"
+        },
+        "top": {
+          "mode": "custom",
+          "settings": {
+            "armingSeconds": 0,
+            "axis": "horizontal",
+            "behavior": {
+              "interaction": {
+                "presentation": "regions",
+                "stages": [
+                  {
+                    "negativeActionID": "extension/com.example.window-halves/window-halves/left",
+                    "positiveActionID": "extension/com.example.window-halves/window-halves/right",
+                    "threshold": 0.1
+                  }
+                ],
+                "mode": "staged"
+              },
+              "type": "custom"
+            },
+            "fingerCount": 1,
+            "freezePointer": true,
+            "hapticEnabled": true,
+            "id": "top",
+            "localActions": [
+              {
+                "configuration": {
+                  "command": "left-half",
+                  "type": "windowCommand"
+                },
+                "icon": "rectangle.lefthalf.filled",
+                "id": "extension/com.example.window-halves/window-halves/left",
+                "isEnabled": true,
+                "name": "Left Half"
+              },
+              {
+                "configuration": {
+                  "command": "right-half",
+                  "type": "windowCommand"
+                },
+                "icon": "rectangle.righthalf.filled",
+                "id": "extension/com.example.window-halves/window-halves/right",
+                "isEnabled": true,
+                "name": "Right Half"
+              }
+            ],
+            "neutralDistance": 0.03,
+            "startRect": {
+              "height": 0.08,
+              "width": 0.2,
+              "x": 0.4,
+              "y": 0.92
+            },
+            "startRegion": "top"
+          }
+        }
+      },
+      "id": "finder",
+      "isEnabled": true
+    }
+  ],
+  "savedActionPresets": [],
+  "schemaVersion": 3,
+  "packageSources": [
+    {
+      "manifest": {
+        "formatVersion": 12,
+        "id": "com.example.window-halves",
+        "version": "1.0.0",
+        "apiVersion": 12,
+        "minimumHostVersion": "27.1.0",
+        "author": "Your Name",
+        "license": "MIT",
+        "templates": [
+          "window-halves.json"
+        ],
+        "title": {
+          "en": "Window Halves"
+        },
+        "operations": [
+          {
+            "id": "left",
+            "name": "Left Half",
+            "icon": "rectangle.lefthalf.filled",
+            "isEnabled": true,
+            "configuration": {
+              "type": "windowCommand",
+              "command": "left-half"
+            }
+          },
+          {
+            "id": "right",
+            "name": "Right Half",
+            "icon": "rectangle.righthalf.filled",
+            "isEnabled": true,
+            "configuration": {
+              "type": "windowCommand",
+              "command": "right-half"
+            }
+          }
+        ],
+        "gestureKits": [
+          {
+            "id": "finder-workspace",
+            "version": 1,
+            "title": {
+              "en": "Finder Workspace",
+              "zh-Hant": "Finder 工作配置",
+              "zh-Hans": "Finder 工作配置"
+            },
+            "summary": {
+              "en": "Window placement on the top edge and Command Dial.",
+              "zh-Hant": "使用頂端邊緣與指令轉盤排列視窗。",
+              "zh-Hans": "使用顶部边缘与指令转盘排列窗口。"
+            },
+            "edges": [
+              {
+                "region": "top",
+                "templateID": "window-halves"
+              }
+            ],
+            "target": {
+              "bundleIdentifier": "com.apple.finder",
+              "applicationName": "Finder"
+            },
+            "dialOperationIDs": [
+              "left",
+              "right"
+            ]
+          }
+        ]
+      },
+      "templates": [
+        {
+          "id": "window-halves",
+          "version": 1,
+          "category": "windows",
+          "axis": "horizontal",
+          "title": {
+            "en": "Window Halves",
+            "zh-Hans": "窗口分屏",
+            "zh-Hant": "視窗分割"
+          },
+          "summary": {
+            "en": "Swipe left or right and release to place the window in that half of the screen.",
+            "zh-Hans": "向左或向右滑动，松开后将窗口放到屏幕的对应半边。",
+            "zh-Hant": "向左或向右滑動，放開後將視窗移到螢幕的對應半邊。"
+          },
+          "interaction": {
+            "presentation": "regions",
+            "stages": [
+              {
+                "threshold": 0.1,
+                "negativeActionID": "left",
+                "positiveActionID": "right"
+              }
+            ],
+            "mode": "staged"
+          }
+        }
+      ]
+    }
+  ],
+  "edgeTriggerSize": {
+    "depth": 0.12,
+    "length": 0.4
+  }
+}

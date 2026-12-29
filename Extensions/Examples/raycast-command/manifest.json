@@ -1,0 +1,48 @@
+{
+  "guide": {
+    "en": "## Quick start\n\nRaycast Command"
+  },
+  "formatVersion": 17,
+  "id": "org.example.raycast-command",
+  "version": "1.0.3",
+  "apiVersion": 17,
+  "minimumHostVersion": "27.4.0",
+  "author": "Spira Examples",
+  "license": "MIT",
+  "title": {
+    "en": "Raycast Command"
+  },
+  "operations": [
+    {
+      "id": "raycast-command",
+      "name": "Raycast Command",
+      "isEnabled": false,
+      "configuration": {
+        "type": "raycastCommand",
+        "needsLocalSetup": true
+      },
+      "slot": {
+        "capability": "oneShot",
+        "provider": "raycast",
+        "required": true,
+        "title": {
+          "en": "Raycast command",
+          "zh-Hans": "Raycast 命令",
+          "zh-Hant": "Raycast 指令"
+        },
+        "summary": {
+          "en": "Choose the Raycast command to run when you release.",
+          "zh-Hans": "选择松开时要运行的 Raycast 命令。",
+          "zh-Hant": "選擇放開時要執行的 Raycast 指令。"
+        }
+      },
+      "icon": "bolt"
+    }
+  ],
+  "scope": {
+    "kind": "universal"
+  },
+  "gestures": [
+    "templates/command.json"
+  ]
+}

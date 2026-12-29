@@ -1,0 +1,50 @@
+{
+  "guide": {
+    "en": "## Quick start\n\nPlace windows on the left or right half of the screen."
+  },
+  "formatVersion": 17,
+  "id": "com.example.window-halves",
+  "version": "1.0.5",
+  "apiVersion": 17,
+  "minimumHostVersion": "27.4.0",
+  "author": "Spira contributors",
+  "license": "MIT",
+  "operations": [
+    {
+      "id": "left",
+      "name": "Left Half",
+      "isEnabled": true,
+      "configuration": {
+        "type": "windowCommand",
+        "command": "left-half"
+      },
+      "icon": "rectangle.lefthalf.filled"
+    },
+    {
+      "id": "right",
+      "name": "Right Half",
+      "isEnabled": true,
+      "configuration": {
+        "type": "windowCommand",
+        "command": "right-half"
+      },
+      "icon": "rectangle.righthalf.filled"
+    }
+  ],
+  "title": {
+    "en": "Window Halves",
+    "zh-Hant": "視窗分割",
+    "zh-Hans": "窗口分屏"
+  },
+  "summary": {
+    "en": "Place windows on the left or right half of the screen.",
+    "zh-Hant": "將視窗排列到螢幕左半部或右半部。",
+    "zh-Hans": "将窗口排列到屏幕左半部或右半部。"
+  },
+  "scope": {
+    "kind": "universal"
+  },
+  "gestures": [
+    "window-halves.json"
+  ]
+}

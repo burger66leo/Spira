@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "enum": [
+        1
+      ]
+    },
+    "candidate": {
+      "type": "string",
+      "minLength": 1
+    },
+    "channel": {
+      "type": "string",
+      "enum": [
+        "beta",
+        "stable"
+      ]
+    },
+    "operation": {
+      "type": "string",
+      "enum": [
+        "promote",
+        "withdraw"
+      ]
+    },
+    "configDigest": {
+      "type": "string",
+      "pattern": "[a-f0-9]{64}"
+    },
+    "candidateDigest": {
+      "type": "string",
+      "pattern": "[a-f0-9]{64}"
+    },
+    "priorFeed": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "[a-f0-9]{64}"
+    },
+    "priorETag": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "desiredFeed": {
+      "type": "string",
+      "pattern": "[a-f0-9]{64}"
+    },
+    "feedFile": {
+      "type": "string",
+      "minLength": 1
+    },
+    "planDigest": {
+      "type": "string",
+      "pattern": "[a-f0-9]{64}"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "candidate",
+    "channel",
+    "operation",
+    "configDigest",
+    "candidateDigest",
+    "priorFeed",
+    "priorETag",
+    "desiredFeed",
+    "feedFile",
+    "planDigest"
+  ],
+  "additionalProperties": false
+}

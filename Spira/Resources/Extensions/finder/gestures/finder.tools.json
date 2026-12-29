@@ -1,0 +1,33 @@
+{
+  "id": "finder.tools",
+  "type": "dial",
+  "title": {
+    "en": "Finder Tools",
+    "zh-Hant": "Finder 工具",
+    "zh-Hans": "Finder 工具",
+    "ja": "Finder ツール",
+    "fr": "Outils Finder",
+    "it": "Strumenti Finder",
+    "de": "Finder-Werkzeuge",
+    "es": "Herramientas de Finder"
+  },
+  "summary": {
+    "en": "Navigate folders, open Terminal and copy paths from the Finder Dial.",
+    "zh-Hant": "使用 Finder 轉盤瀏覽資料夾、開啟終端機及複製路徑。",
+    "zh-Hans": "使用 Finder 转盘浏览文件夹、打开终端及复制路径。",
+    "ja": "Finder のダイヤルでフォルダ移動、ターミナル起動、パスのコピー。",
+    "fr": "Naviguez, ouvrez Terminal et copiez les chemins depuis le cadran Finder.",
+    "it": "Naviga, apri Terminale e copia i percorsi dal quadrante Finder.",
+    "de": "Ordner öffnen, Terminal starten und Pfade über das Finder-Dial kopieren.",
+    "es": "Navega, abre Terminal y copia rutas desde el dial de Finder."
+  },
+  "definition": {
+    "operationIDs": [
+      "back",
+      "forward",
+      "open-terminal",
+      "copy-path",
+      "parent"
+    ]
+  }
+}

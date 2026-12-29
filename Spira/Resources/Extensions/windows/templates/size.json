@@ -1,0 +1,38 @@
+{
+  "id": "size",
+  "summary": {
+    "en": "Release upward to fill the work area; release downward to restore the position and size before Spira first arranged this window. Manual changes end restore history.",
+    "zh-Hans": "向上滑动并松开可填满工作区；向下可还原 Spira 首次排列此窗口前的位置与大小。手动移动或缩放后，还原记录失效。",
+    "zh-Hant": "向上滑動並放開可填滿工作區；向下可還原 Spira 首次排列此視窗前的位置與大小。手動移動或縮放後，還原紀錄失效。",
+    "ja": "上方向にリリースすると作業エリアを埋めます。下方向にリリースすると、Spira が最初にこのウィンドウを配置する前の位置とサイズに戻します。手動での変更は履歴を終了します。",
+    "fr": "Relâchez vers le haut pour remplir la zone de travail ; relâchez vers le bas pour restaurer la position et la taille avant que Spira n'ait d'abord organisé cette fenêtre. Les modifications manuelles mettent fin à l'historique de restauration.",
+    "it": "Rilascia verso l'alto per riempire l'area di lavoro; rilascia verso il basso per ripristinare la posizione e le dimensioni prima che Spira disponesse questa finestra. Le modifiche manuali terminano la cronologia del ripristino.",
+    "de": "Nach oben loslassen, um den Arbeitsbereich auszufüllen; nach unten loslassen, um die Position und Größe wiederherzustellen, bevor Spira dieses Fenster erstmals angeordnet hat. Manuelle Änderungen beenden die Wiederherstellungshistorie.",
+    "es": "Soltar hacia arriba para llenar el área de trabajo; soltar hacia abajo para restaurar la posición y tamaño antes de que Spira organizara esta ventana por primera vez. Los cambios manuales terminan el historial de restauración."
+  },
+  "title": {
+    "en": "Fill and restore",
+    "zh-Hans": "填满与还原",
+    "zh-Hant": "填滿與還原",
+    "ja": "埋めて復元",
+    "fr": "Remplir et restaurer",
+    "it": "Riempi e ripristina",
+    "de": "Füllen und wiederherstellen",
+    "es": "Rellenar y restaurar"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "windows",
+    "axis": "vertical",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "window.restore",
+          "positiveActionID": "window.fill"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

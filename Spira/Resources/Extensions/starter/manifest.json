@@ -1,0 +1,115 @@
+{
+  "guide": {
+    "en": "## What you can do\n\nGet familiar with the Dial using three macOS actions: open Finder, open Terminal or bring up the screenshot controls.\n\n## Quick start\n\n1. Apply **Starter** to Global to make these actions available across apps.\n2. Rotate two fingers on the trackpad, highlight **Open Finder** and lift to open Finder.",
+    "zh-Hant": "## 可以做什麼\n\n用三個 macOS 動作熟悉轉盤：開啟 Finder、開啟終端機，或叫出截圖工具列。\n\n## 快速開始\n\n1. 把 **入門操作** 套用到全局，就能在各個 App 使用這些動作。\n2. 在觸控板上用雙指旋轉，選到 **開啟 Finder** 再放開。",
+    "zh-Hans": "## 可以做什么\n\n用三个 macOS 操作熟悉转盘：打开 Finder、打开终端，或调出截屏工具栏。\n\n## 快速开始\n\n1. 将 **入门操作** 应用到全局，即可在各个应用中使用这些操作。\n2. 在触控板上用双指旋转，选中 **打开 Finder** 后松开。",
+    "ja": "## できること\n\nFinder を開く、ターミナルを開く、スクリーンショットのツールバーを表示するという3つの macOS 操作で、ダイヤルに慣れるためのセットです。\n\n## クイックスタート\n\n1. **スターター** をグローバルに適用すると、さまざまなアプリで使えます。\n2. トラックパッド上で2本指を回し、**Finder を開く** に合わせて指を離します。",
+    "fr": "## Fonctionnalités\n\nDécouvrez le cadran avec trois actions macOS : ouvrir le Finder, ouvrir Terminal ou afficher les commandes de capture d’écran.\n\n## Premiers pas\n\n1. Appliquez **Premiers pas** au profil global pour retrouver ces actions dans toutes les apps.\n2. Faites pivoter deux doigts sur le trackpad, sélectionnez **Ouvrir Finder**, puis relevez les doigts.",
+    "it": "## Cosa puoi fare\n\nPrendi confidenza con il quadrante usando tre azioni di macOS: aprire il Finder, aprire Terminale e mostrare i controlli per le istantanee.\n\n## Per iniziare\n\n1. Applica **Per iniziare** al profilo globale per usare queste azioni nelle varie app.\n2. Ruota due dita sul trackpad, evidenzia **Apri Finder** e solleva le dita.",
+    "de": "## Funktionen\n\nLerne das Drehrad mit drei macOS-Aktionen kennen: Finder öffnen, Terminal öffnen oder die Bildschirmfoto-Werkzeugleiste einblenden.\n\n## Erste Schritte\n\n1. Wende **Erste Schritte** auf das globale Profil an, damit die Aktionen App-übergreifend verfügbar sind.\n2. Drehe zwei Finger auf dem Trackpad, markiere **Finder öffnen** und hebe die Finger an.",
+    "es": "## Qué puedes hacer\n\nFamiliarízate con el dial mediante tres acciones de macOS: abrir Finder, abrir Terminal o mostrar los controles de captura de pantalla.\n\n## Primeros pasos\n\n1. Aplica **Primeros pasos** al perfil global para tener estas acciones disponibles en distintas apps.\n2. Gira dos dedos en el trackpad, resalta **Abrir Finder** y levanta los dedos."
+  },
+  "formatVersion": 17,
+  "apiVersion": 17,
+  "minimumHostVersion": "27.4.0",
+  "id": "app.spira.starter",
+  "version": "1.0.6",
+  "author": "Spira",
+  "license": "MIT",
+  "title": {
+    "en": "Starter",
+    "zh-Hant": "入門操作",
+    "zh-Hans": "入门操作",
+    "ja": "スターター",
+    "fr": "Premiers pas",
+    "it": "Per iniziare",
+    "de": "Erste Schritte",
+    "es": "Primeros pasos"
+  },
+  "summary": {
+    "en": "Open Finder, open Terminal or take a screenshot.",
+    "zh-Hant": "開啟 Finder、終端機或擷取螢幕畫面。",
+    "zh-Hans": "打开 Finder、终端或截取屏幕。",
+    "ja": "Finder、ターミナル、スクリーンショットを開きます。",
+    "fr": "Ouvrez Finder, Terminal ou une capture d’écran.",
+    "it": "Apri Finder, Terminale o acquisisci uno screenshot.",
+    "de": "Finder oder Terminal öffnen oder ein Bildschirmfoto aufnehmen.",
+    "es": "Abre Finder, Terminal o haz una captura de pantalla."
+  },
+  "scope": {
+    "kind": "universal"
+  },
+  "operations": [
+    {
+      "id": "default.finder",
+      "name": "Open Finder",
+      "title": {
+        "en": "Open Finder",
+        "zh-Hant": "開啟 Finder",
+        "zh-Hans": "打开 Finder",
+        "ja": "Finder を開く",
+        "fr": "Ouvrir Finder",
+        "it": "Apri Finder",
+        "de": "Finder öffnen",
+        "es": "Abrir Finder"
+      },
+      "configuration": {
+        "type": "launchApplication",
+        "bundleIdentifier": "com.apple.finder"
+      },
+      "isEnabled": true,
+      "icon": "folder.fill"
+    },
+    {
+      "id": "default.terminal",
+      "name": "Open Terminal",
+      "title": {
+        "en": "Open Terminal",
+        "zh-Hant": "開啟終端機",
+        "zh-Hans": "打开终端",
+        "ja": "Terminal を開く",
+        "fr": "Ouvrir Terminal",
+        "it": "Apri Terminal",
+        "de": "Terminal öffnen",
+        "es": "Abrir Terminal"
+      },
+      "configuration": {
+        "type": "launchApplication",
+        "bundleIdentifier": "com.apple.Terminal"
+      },
+      "isEnabled": true,
+      "icon": "terminal.fill"
+    },
+    {
+      "id": "default.screenshot",
+      "name": "Screenshot",
+      "title": {
+        "en": "Screenshot",
+        "zh-Hant": "截圖",
+        "zh-Hans": "截屏",
+        "ja": "スクリーンショット",
+        "fr": "Capture d'écran",
+        "it": "Screenshot",
+        "de": "Bildschirmfoto",
+        "es": "Captura de pantalla"
+      },
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 23,
+          "modifiers": [
+            "command",
+            "shift"
+          ],
+          "display": "⌘⇧5"
+        }
+      },
+      "isEnabled": true,
+      "icon": "camera.viewfinder"
+    }
+  ],
+  "gestures": [
+    "gestures/starter.basic.json"
+  ],
+  "icon": "sparkles"
+}

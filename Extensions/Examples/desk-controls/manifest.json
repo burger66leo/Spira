@@ -1,0 +1,78 @@
+{
+  "formatVersion": 16,
+  "id": "app.spira.examples.desk",
+  "version": "1.1.2",
+  "apiVersion": 16,
+  "minimumHostVersion": "27.3.0",
+  "author": "Spira examples",
+  "license": "MIT",
+  "title": {
+    "en": "Desk Controls"
+  },
+  "operations": [
+    {
+      "id": "left-half",
+      "name": "Left Half",
+      "isEnabled": true,
+      "configuration": {
+        "type": "windowCommand",
+        "command": "left-half"
+      },
+      "icon": "rectangle.lefthalf.filled"
+    },
+    {
+      "id": "right-half",
+      "name": "Right Half",
+      "isEnabled": true,
+      "configuration": {
+        "type": "windowCommand",
+        "command": "right-half"
+      },
+      "icon": "rectangle.righthalf.filled"
+    },
+    {
+      "id": "bottom-half",
+      "name": "Bottom Half",
+      "isEnabled": true,
+      "configuration": {
+        "type": "windowCommand",
+        "command": "bottom-half"
+      },
+      "icon": "rectangle.bottomhalf.filled"
+    },
+    {
+      "id": "top-half",
+      "name": "Top Half",
+      "isEnabled": true,
+      "configuration": {
+        "type": "windowCommand",
+        "command": "top-half"
+      },
+      "icon": "rectangle.tophalf.filled"
+    },
+    {
+      "id": "volume",
+      "name": "Volume",
+      "isEnabled": true,
+      "configuration": {
+        "type": "volume"
+      },
+      "icon": "speaker.wave.2"
+    },
+    {
+      "id": "brightness",
+      "name": "Brightness",
+      "isEnabled": true,
+      "configuration": {
+        "type": "brightness"
+      },
+      "icon": "sun.max"
+    }
+  ],
+  "gestures": [
+    "templates/horizontal-split.json",
+    "templates/vertical-split.json",
+    "templates/volume.json",
+    "templates/brightness.json"
+  ]
+}

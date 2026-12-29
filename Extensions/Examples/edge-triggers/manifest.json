@@ -1,0 +1,58 @@
+{
+  "formatVersion": 16,
+  "apiVersion": 16,
+  "minimumHostVersion": "27.3.0",
+  "id": "com.example.edge-triggers",
+  "version": "1.1.2",
+  "author": "Spira examples",
+  "license": "MIT",
+  "title": {
+    "en": "Edge triggers"
+  },
+  "operations": [
+    {
+      "id": "volume",
+      "name": "Volume",
+      "isEnabled": true,
+      "configuration": {
+        "type": "volume"
+      },
+      "icon": "speaker.wave.2"
+    },
+    {
+      "id": "left",
+      "name": "Left half",
+      "isEnabled": true,
+      "configuration": {
+        "type": "windowCommand",
+        "command": "left-half"
+      },
+      "icon": "rectangle"
+    },
+    {
+      "id": "fill",
+      "name": "Fill screen",
+      "isEnabled": true,
+      "configuration": {
+        "type": "windowCommand",
+        "command": "maximize"
+      },
+      "icon": "rectangle"
+    },
+    {
+      "id": "right",
+      "name": "Right half",
+      "isEnabled": true,
+      "configuration": {
+        "type": "windowCommand",
+        "command": "right-half"
+      },
+      "icon": "rectangle"
+    }
+  ],
+  "gestures": [
+    "templates/volume-horizontal.json",
+    "templates/volume-vertical.json",
+    "templates/tap-window-zones.json"
+  ]
+}

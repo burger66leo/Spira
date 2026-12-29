@@ -1,0 +1,210 @@
+{
+  "apiVersion": 17,
+  "author": "Spira",
+  "guide": {
+    "en": "## What you can do\n\nOpen the terminal, bottom panel, project file search, file tree or Code Review from the Dial. A separate edge template opens the Codex command menu.\n\n## Quick start\n\n1. Apply **Codex Dial** to Codex, then bring Codex to the foreground.\n2. Rotate two fingers on the trackpad, highlight **Toggle Terminal** and lift to run it.\n\n## Command menu\n\nApply **Open Codex Command Menu** to an edge, then swipe and release to open the command menu.",
+    "zh-Hant": "## 可以做什麼\n\n用轉盤切換終端機、底部面板和檔案樹，也能搜尋專案檔案或開啟 Code Review。套件另有一個開啟命令選單的邊緣範本。\n\n## 快速開始\n\n1. 把 **Codex 轉盤** 套用到 Codex，再切到 Codex。\n2. 在觸控板上用雙指旋轉，轉到 **開啟／隱藏終端機** 再放開。\n\n## 命令選單\n\n把 **開啟 Codex 命令選單** 套用至邊緣。沿該邊緣滑動後放開，就會開啟命令選單。",
+    "zh-Hans": "## 可以做什么\n\n用转盘切换终端、底部面板和文件树，也能搜索项目文件或打开 Code Review。套件还提供用于打开命令菜单的边缘模板。\n\n## 快速开始\n\n1. 将 **Codex 转盘** 应用到 Codex，再切换到 Codex。\n2. 在触控板上用双指旋转，选中 **显示／隐藏终端** 后松开。\n\n## 命令菜单\n\n将 **打开 Codex 命令菜单** 应用到边缘。沿该边缘滑动后松开，即可打开命令菜单。",
+    "ja": "## できること\n\nダイヤルからターミナル、下部パネル、ファイルツリーの切り替えや、プロジェクト内のファイル検索、Code Review の表示ができます。エッジにはコマンドメニュー用のテンプレートもあります。\n\n## クイックスタート\n\n1. **Codex ダイヤル** を Codex に適用し、Codex を手前に表示します。\n2. トラックパッド上で2本指を回し、**ターミナルの表示を切り替え** に合わせて指を離します。\n\n## コマンドメニュー\n\n**Codex のコマンドメニューを開く** をエッジに適用します。そのエッジに沿ってスライドし、指を離すとメニューが開きます。",
+    "fr": "## Fonctionnalités\n\nLe cadran donne accès au terminal, au panneau inférieur, à la recherche de fichiers, à l’arborescence et à Code Review. Un geste de bord ouvre le menu de commandes de Codex.\n\n## Premiers pas\n\n1. Appliquez **Cadran Codex** à Codex, puis placez l’app au premier plan.\n2. Faites pivoter deux doigts sur le trackpad, sélectionnez **Afficher ou masquer le terminal**, puis relevez les doigts.\n\n## Menu de commandes\n\nAppliquez **Ouvrir le menu de commandes de Codex** à un bord. Glissez le long de ce bord et relâchez pour ouvrir le menu.",
+    "it": "## Cosa puoi fare\n\nIl quadrante dà accesso al terminale, al pannello inferiore, alla ricerca nei file, all’albero dei file e a Code Review. Un gesto sul bordo apre il menu dei comandi di Codex.\n\n## Per iniziare\n\n1. Applica **Ghiera Codex** a Codex e porta l’app in primo piano.\n2. Ruota due dita sul trackpad, evidenzia **Mostra o nascondi il terminale** e solleva le dita.\n\n## Menu dei comandi\n\nApplica **Apri il menu dei comandi di Codex** a un bordo. Scorri lungo il bordo e rilascia per aprire il menu.",
+    "de": "## Funktionen\n\nDas Drehrad bietet Zugriff auf Terminal, unteren Bereich, Dateisuche, Dateibaum und Code Review. Eine eigene Randgeste öffnet das Codex-Befehlsmenü.\n\n## Erste Schritte\n\n1. Wende **Codex-Dial** auf Codex an und bringe die App in den Vordergrund.\n2. Drehe zwei Finger auf dem Trackpad, markiere **Terminal ein- oder ausblenden** und hebe die Finger an.\n\n## Befehlsmenü\n\nWende **Codex-Befehlsmenü öffnen** auf einen Rand an. Wische am Rand entlang und lasse los, um das Menü zu öffnen.",
+    "es": "## Qué puedes hacer\n\nEl dial da acceso al terminal, el panel inferior, la búsqueda de archivos, el árbol de archivos y Code Review. Un gesto de borde abre el menú de comandos de Codex.\n\n## Primeros pasos\n\n1. Aplica **Dial de Codex** a Codex y pon la app en primer plano.\n2. Gira dos dedos en el trackpad, resalta **Mostrar u ocultar el terminal** y levanta los dedos.\n\n## Menú de comandos\n\nAplica **Abrir el menú de comandos de Codex** a un borde. Desliza por ese borde y suelta para abrir el menú."
+  },
+  "formatVersion": 17,
+  "gestures": [
+    "gestures/codex-dial.json",
+    "gestures/codex-command-menu.json"
+  ],
+  "id": "app.spira.codex",
+  "license": "MIT",
+  "minimumHostVersion": "27.4.0",
+  "operations": [
+    {
+      "id": "toggle-terminal",
+      "name": "Toggle Terminal",
+      "title": {
+        "en": "Toggle Terminal",
+        "zh-Hant": "開啟／隱藏終端機",
+        "zh-Hans": "显示／隐藏终端",
+        "ja": "ターミナルの表示を切り替え",
+        "fr": "Afficher ou masquer le terminal",
+        "it": "Mostra o nascondi il terminale",
+        "de": "Terminal ein- oder ausblenden",
+        "es": "Mostrar u ocultar el terminal"
+      },
+      "icon": "terminal",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 50,
+          "modifiers": [
+            "control"
+          ],
+          "display": "⌃`"
+        }
+      }
+    },
+    {
+      "id": "toggle-bottom-panel",
+      "name": "Toggle Bottom Panel",
+      "title": {
+        "en": "Toggle Bottom Panel",
+        "zh-Hant": "開啟／隱藏底部面板",
+        "zh-Hans": "显示／隐藏底部面板",
+        "ja": "下部パネルの表示を切り替え",
+        "fr": "Afficher ou masquer le panneau inférieur",
+        "it": "Mostra o nascondi il pannello inferiore",
+        "de": "Unteren Bereich ein- oder ausblenden",
+        "es": "Mostrar u ocultar el panel inferior"
+      },
+      "icon": "rectangle.bottomthird.inset.filled",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 38,
+          "modifiers": [
+            "command"
+          ],
+          "display": "⌘J"
+        }
+      }
+    },
+    {
+      "id": "search-project-files",
+      "name": "Search Project Files",
+      "title": {
+        "en": "Search Project Files",
+        "zh-Hant": "搜尋專案檔案",
+        "zh-Hans": "搜索项目文件",
+        "ja": "プロジェクトファイルを検索",
+        "fr": "Rechercher dans les fichiers du projet",
+        "it": "Cerca i file del progetto",
+        "de": "Projektdateien suchen",
+        "es": "Buscar archivos del proyecto"
+      },
+      "icon": "doc.text.magnifyingglass",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 35,
+          "modifiers": [
+            "command"
+          ],
+          "display": "⌘P"
+        }
+      }
+    },
+    {
+      "id": "toggle-file-tree",
+      "name": "Toggle File Tree",
+      "title": {
+        "en": "Toggle File Tree",
+        "zh-Hant": "開啟／隱藏檔案樹",
+        "zh-Hans": "显示／隐藏文件树",
+        "ja": "ファイルツリーの表示を切り替え",
+        "fr": "Afficher ou masquer l’arborescence des fichiers",
+        "it": "Mostra o nascondi l’albero dei file",
+        "de": "Dateibaum ein- oder ausblenden",
+        "es": "Mostrar u ocultar el árbol de archivos"
+      },
+      "icon": "sidebar.left",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 14,
+          "modifiers": [
+            "command",
+            "shift"
+          ],
+          "display": "⇧⌘E"
+        }
+      }
+    },
+    {
+      "id": "open-code-review",
+      "name": "Open Code Review",
+      "title": {
+        "en": "Open Code Review",
+        "zh-Hant": "開啟 Code Review 分頁",
+        "zh-Hans": "打开 Code Review 标签页",
+        "ja": "Code Review タブを開く",
+        "fr": "Ouvrir l’onglet de revue de code",
+        "it": "Apri la scheda di revisione del codice",
+        "de": "Tab zur Codeprüfung öffnen",
+        "es": "Abrir la pestaña de revisión de código"
+      },
+      "icon": "arrow.triangle.branch",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 5,
+          "modifiers": [
+            "control",
+            "shift"
+          ],
+          "display": "⌃⇧G"
+        }
+      }
+    },
+    {
+      "id": "open-command-menu",
+      "name": "Open Command Menu",
+      "title": {
+        "en": "Open Command Menu",
+        "zh-Hant": "開啟命令選單",
+        "zh-Hans": "打开命令菜单",
+        "ja": "コマンドメニューを開く",
+        "fr": "Ouvrir le menu de commandes",
+        "it": "Apri il menu dei comandi",
+        "de": "Befehlsmenü öffnen",
+        "es": "Abrir el menú de comandos"
+      },
+      "icon": "command",
+      "isEnabled": true,
+      "configuration": {
+        "type": "keyboardShortcut",
+        "shortcut": {
+          "keyCode": 40,
+          "modifiers": [
+            "command"
+          ],
+          "display": "⌘K"
+        }
+      }
+    }
+  ],
+  "scope": {
+    "bundleIdentifiers": [
+      "com.openai.codex"
+    ],
+    "kind": "applications"
+  },
+  "summary": {
+    "en": "Use five Codex shortcuts from the Dial and open the command menu with an edge gesture.",
+    "zh-Hant": "用轉盤操作五個 Codex 快捷鍵，並用邊緣手勢開啟命令選單。",
+    "zh-Hans": "使用转盘触发五个 Codex 快捷键，并通过边缘手势打开命令菜单。",
+    "ja": "ダイヤルで Codex のショートカットを5つ使い、エッジジェスチャでコマンドメニューを開きます。",
+    "fr": "Utilisez cinq raccourcis Codex avec le cadran et ouvrez le menu de commandes d’un geste de bord.",
+    "it": "Usa cinque scorciatoie di Codex con la ghiera e apri il menu dei comandi con un gesto sul bordo.",
+    "de": "Nutze fünf Codex-Kurzbefehle über das Dial und öffne das Befehlsmenü mit einer Randgeste.",
+    "es": "Usa cinco atajos de Codex con el dial y abre el menú de comandos con un gesto en el borde."
+  },
+  "title": {
+    "en": "Codex Dial",
+    "zh-Hant": "Codex 轉盤",
+    "zh-Hans": "Codex 转盘",
+    "ja": "Codex ダイヤル",
+    "fr": "Cadran Codex",
+    "it": "Ghiera Codex",
+    "de": "Codex-Dial",
+    "es": "Dial de Codex"
+  },
+  "version": "1.0.4",
+  "icon": "chevron.left.forwardslash.chevron.right"
+}

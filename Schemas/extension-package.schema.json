@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://spira.app/schemas/extension-package.schema.json",
+  "title": "Spira extension package",
+  "type": "object",
+  "properties": {
+    "manifest": {
+      "$ref": "extension-manifest.schema.json"
+    },
+    "gestures": {
+      "type": "array",
+      "items": {
+        "$ref": "extension-gesture.schema.json"
+      },
+      "minItems": 0,
+      "maxItems": 256
+    }
+  },
+  "required": [
+    "manifest",
+    "gestures"
+  ],
+  "additionalProperties": false
+}

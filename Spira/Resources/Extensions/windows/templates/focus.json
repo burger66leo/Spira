@@ -1,0 +1,42 @@
+{
+  "id": "focus",
+  "title": {
+    "en": "Fill and full screen",
+    "zh-Hans": "填满与全屏",
+    "zh-Hant": "填滿與全螢幕",
+    "ja": "埋めて全画面表示",
+    "fr": "Remplir et plein écran",
+    "it": "Riempi e schermo intero",
+    "de": "Füllen und Vollbild",
+    "es": "Rellenar y pantalla completa"
+  },
+  "summary": {
+    "en": "Release upward to fill the work area, farther to enter full screen. Downward exits full screen; farther restores the original position and size.",
+    "zh-Hans": "向上滑动并松开可填满工作区，再往外可进入全屏。向下可退出全屏，再往外可还原原始位置与大小。",
+    "zh-Hant": "向上滑動並放開可填滿工作區，再往外可進入全螢幕。向下可退出全螢幕，再往外可還原原始位置與大小。",
+    "ja": "上方向へ動かして指を離すと作業領域全体に配置し、さらに遠くで離すとフルスクリーンにします。下方向はフルスクリーンの解除、さらに遠くは元の位置とサイズへの復元です。",
+    "fr": "Relâchez vers le haut pour remplir la zone de travail, plus loin pour passer en plein écran. Vers le bas sort du plein écran ; plus loin restaure la position et la taille originales.",
+    "it": "Rilascia verso l'alto per riempire l'area di lavoro, oltre per entrare a schermo intero. Verso il basso esce dalla modalità a schermo intero; oltre ripristina la posizione e le dimensioni originali.",
+    "de": "Nach oben loslassen, um den Arbeitsbereich auszufüllen, weiter nach oben, um in den Vollbildmodus zu wechseln. Nach unten verlassen den Vollbildmodus; weiter nach unten stellt die ursprüngliche Position und Größe wieder her.",
+    "es": "Soltar hacia arriba para llenar el área de trabajo, más lejos para entrar en pantalla completa. Hacia abajo sale de pantalla completa; más lejos restaura la posición y tamaño originales."
+  },
+  "type": "edge",
+  "definition": {
+    "category": "windows",
+    "axis": "vertical",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "window.exitFullScreen",
+          "positiveActionID": "window.fill"
+        },
+        {
+          "negativeActionID": "window.restore",
+          "positiveActionID": "window.enterFullScreen"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

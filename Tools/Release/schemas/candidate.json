@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "enum": [
+        1
+      ]
+    },
+    "candidate": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "build": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "commit": {
+          "type": "string",
+          "pattern": "[a-f0-9]{40}"
+        },
+        "inputs": {
+          "type": "string",
+          "pattern": "[a-f0-9]{64}"
+        },
+        "toolchain": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dirty": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "commit",
+        "inputs",
+        "toolchain",
+        "dirty"
+      ],
+      "additionalProperties": false
+    },
+    "configDigest": {
+      "type": "string",
+      "pattern": "[a-f0-9]{64}"
+    },
+    "promotable": {
+      "type": "boolean"
+    },
+    "artifact": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "[a-f0-9]{64}"
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "file",
+        "sha256",
+        "size"
+      ],
+      "additionalProperties": false
+    },
+    "steps": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "pending",
+              "succeeded",
+              "failed"
+            ]
+          },
+          "time": {
+            "type": "string",
+            "minLength": 1
+          },
+          "details": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "status",
+          "time",
+          "details"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "integrity": {
+      "type": "string",
+      "pattern": "[a-f0-9]{64}"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "candidate",
+    "version",
+    "build",
+    "source",
+    "configDigest",
+    "promotable",
+    "artifact",
+    "steps",
+    "integrity"
+  ],
+  "additionalProperties": false
+}

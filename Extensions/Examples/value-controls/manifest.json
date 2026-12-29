@@ -1,0 +1,36 @@
+{
+  "formatVersion": 16,
+  "apiVersion": 16,
+  "minimumHostVersion": "27.3.0",
+  "id": "com.example.value-controls",
+  "version": "4.0.2",
+  "author": "Spira examples",
+  "license": "MIT",
+  "title": {
+    "en": "Value controls"
+  },
+  "operations": [
+    {
+      "id": "volume",
+      "name": "Volume",
+      "isEnabled": true,
+      "configuration": {
+        "type": "volume"
+      },
+      "icon": "speaker.wave.2"
+    },
+    {
+      "id": "brightness",
+      "name": "Brightness",
+      "isEnabled": true,
+      "configuration": {
+        "type": "brightness"
+      },
+      "icon": "sun.max"
+    }
+  ],
+  "gestures": [
+    "templates/volume-range.json",
+    "templates/brightness-range.json"
+  ]
+}

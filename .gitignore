@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdata/
+xcuserdata/
+.swiftpm/
+__pycache__/
+*.pyc
+
+# Local signing and hosting configuration. Only examples are public.
+/release/distribution/config.json
+/release/distribution/rehearsal.json

@@ -1,0 +1,27 @@
+{
+  "id": "raycast-command",
+  "title": {
+    "en": "Run a Raycast command",
+    "zh-Hans": "运行 Raycast 命令",
+    "zh-Hant": "執行 Raycast 指令"
+  },
+  "summary": {
+    "en": "Bind a command link copied from Raycast before using this template.",
+    "zh-Hans": "使用此模板前，请绑定从 Raycast 复制的命令链接。",
+    "zh-Hant": "使用此範本前，請綁定從 Raycast 複製的指令連結。"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "automation",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "raycast-command",
+          "positiveActionID": "raycast-command"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

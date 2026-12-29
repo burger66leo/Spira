@@ -1,0 +1,38 @@
+{
+  "id": "pageNavigation",
+  "title": {
+    "en": "Back and forward",
+    "zh-Hant": "上一頁與下一頁",
+    "zh-Hans": "上一页与下一页",
+    "ja": "戻る・進む",
+    "fr": "Précédent et suivant",
+    "it": "Indietro e avanti",
+    "de": "Zurück und vorwärts",
+    "es": "Atrás y adelante"
+  },
+  "summary": {
+    "en": "Release left to send ⌘← for back, right to send ⌘→ for forward. The foreground app determines the effect; adjust shortcuts for your app.",
+    "zh-Hant": "向左滑動並放開送出 ⌘←（上一頁），向右送出 ⌘→（下一頁）。效果取決於前景 App，請依 App 調整快捷鍵。",
+    "zh-Hans": "向左滑动并松开发送 ⌘←（上一页），向右发送 ⌘→（下一页）。效果取决于前台 App，请按 App 调整快捷键。",
+    "ja": "左にスワイプして離すと「戻る」の ⌘←、右なら「進む」の ⌘→ を送信します。動作は最前面のアプリによって異なります。アプリに合わせてショートカットを変更してください。",
+    "fr": "Relâchez à gauche pour envoyer ⌘← (précédent), à droite pour ⌘→ (suivant). L’effet dépend de l’app au premier plan ; adaptez les raccourcis à votre app.",
+    "it": "Rilascia a sinistra per inviare ⌘← (indietro), a destra per ⌘→ (avanti). L’effetto dipende dall’app in primo piano; adatta le scorciatoie alla tua app.",
+    "de": "Links loslassen sendet ⌘← (zurück), rechts loslassen ⌘→ (vorwärts). Die Wirkung hängt von der App im Vordergrund ab; passe die Kurzbefehle an deine App an.",
+    "es": "Suelta a la izquierda para enviar ⌘← (atrás), a la derecha para ⌘→ (adelante). El efecto depende de la app en primer plano; adapta los atajos a tu app."
+  },
+  "type": "edge",
+  "definition": {
+    "category": "automation",
+    "axis": "horizontal",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "shortcut.previousPage",
+          "positiveActionID": "shortcut.nextPage"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "vertical-split",
+  "title": {
+    "en": "Split top and bottom",
+    "zh-Hans": "上下分屏",
+    "zh-Hant": "上下分割視窗"
+  },
+  "summary": {
+    "en": "Slide up or down to select a half-screen layout.",
+    "zh-Hans": "上下滑动选择半屏布局。",
+    "zh-Hant": "上下滑動選擇半屏版面。"
+  },
+  "type": "edge",
+  "definition": {
+    "category": "windows",
+    "axis": "vertical",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "threshold": 0.15,
+          "negativeActionID": "bottom-half",
+          "positiveActionID": "top-half"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

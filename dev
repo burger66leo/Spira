@@ -1,0 +1,17 @@
+#!/bin/sh
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ "$#" -eq 1 ] && [ "$1" = check ]; then
+  set -- check edit
+fi
+# Project-owned intent options; leaf operations still use the pinned runtime.
+if [ "$#" -gt 2 ] && [ "$1" = check ]; then
+  case "$2" in
+    edit|handoff|qualify|release)
+      INTENT=$2
+      shift 2
+      exec python3 "$ROOT/Tools/Development/validation.py" check "$INTENT" "$@"
+      ;;
+  esac
+fi
+exec python3 "$ROOT/Tools/Development/runtime.py" "$@"

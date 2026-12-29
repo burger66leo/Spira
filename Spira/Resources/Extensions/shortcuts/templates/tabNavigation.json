@@ -1,0 +1,38 @@
+{
+  "id": "tabNavigation",
+  "title": {
+    "en": "Switch tabs",
+    "zh-Hans": "切换标签页",
+    "zh-Hant": "切換分頁",
+    "ja": "タブを切り替え",
+    "fr": "Changer d'onglet",
+    "it": "Cambia schede",
+    "de": "Tabs wechseln",
+    "es": "Cambiar pestañas"
+  },
+  "summary": {
+    "en": "Release left to send ⌃⇧⇥ for the previous tab, right to send ⌃⇥ for the next tab. The foreground app determines the effect; adjust shortcuts for your app.",
+    "zh-Hant": "向左滑動並放開送出 ⌃⇧⇥（上一個分頁），向右送出 ⌃⇥（下一個分頁）。效果取決於前景 App，請依 App 調整快捷鍵。",
+    "zh-Hans": "向左滑动并松开发送 ⌃⇧⇥（上一个标签页），向右发送 ⌃⇥（下一个标签页）。效果取决于前台 App，请按 App 调整快捷键。",
+    "ja": "左にスワイプして離すと前のタブ用の ⌃⇧⇥、右なら次のタブ用の ⌃⇥ を送信します。動作は最前面のアプリによって異なります。アプリに合わせてショートカットを変更してください。",
+    "fr": "Relâchez à gauche pour envoyer ⌃⇧⇥ (onglet précédent), à droite pour ⌃⇥ (onglet suivant). L’effet dépend de l’app au premier plan ; adaptez les raccourcis à votre app.",
+    "it": "Rilascia a sinistra per inviare ⌃⇧⇥ (scheda precedente), a destra per ⌃⇥ (scheda successiva). L’effetto dipende dall’app in primo piano; adatta le scorciatoie alla tua app.",
+    "de": "Links loslassen sendet ⌃⇧⇥ (vorheriger Tab), rechts loslassen ⌃⇥ (nächster Tab). Die Wirkung hängt von der App im Vordergrund ab; passe die Kurzbefehle an deine App an.",
+    "es": "Suelta a la izquierda para enviar ⌃⇧⇥ (pestaña anterior), a la derecha para ⌃⇥ (pestaña siguiente). El efecto depende de la app en primer plano; adapta los atajos a tu app."
+  },
+  "type": "edge",
+  "definition": {
+    "category": "automation",
+    "axis": "horizontal",
+    "interaction": {
+      "presentation": "regions",
+      "stages": [
+        {
+          "negativeActionID": "shortcut.previousTab",
+          "positiveActionID": "shortcut.nextTab"
+        }
+      ],
+      "mode": "staged"
+    }
+  }
+}

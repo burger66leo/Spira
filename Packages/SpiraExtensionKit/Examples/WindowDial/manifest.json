@@ -1,0 +1,46 @@
+{
+  "apiVersion": 17,
+  "author": "Example",
+  "guide": {
+    "en": "## Quick start\n\nDial · rotate to choose a window position, release to apply"
+  },
+  "formatVersion": 17,
+  "gestures": [
+    "window-dial.json"
+  ],
+  "id": "com.example.window-dial",
+  "license": "MIT",
+  "minimumHostVersion": "27.4.0",
+  "operations": [
+    {
+      "configuration": {
+        "command": "left-half",
+        "type": "windowCommand"
+      },
+      "id": "left",
+      "isEnabled": true,
+      "name": "Left Half",
+      "icon": "rectangle.lefthalf.filled"
+    },
+    {
+      "configuration": {
+        "command": "right-half",
+        "type": "windowCommand"
+      },
+      "id": "right",
+      "isEnabled": true,
+      "name": "Right Half",
+      "icon": "rectangle.righthalf.filled"
+    }
+  ],
+  "scope": {
+    "kind": "universal"
+  },
+  "summary": {
+    "en": "Dial · rotate to choose a window position, release to apply"
+  },
+  "title": {
+    "en": "Window Dial"
+  },
+  "version": "1.0.2"
+}

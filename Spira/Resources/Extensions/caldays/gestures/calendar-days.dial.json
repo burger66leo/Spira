@@ -1,0 +1,33 @@
+{
+  "id": "calendar-days.dial",
+  "type": "dial",
+  "title": {
+    "en": "Calendar Day Count",
+    "zh-Hant": "日曆顯示天數",
+    "zh-Hans": "日历显示天数",
+    "ja": "カレンダーの表示日数",
+    "fr": "Nombre de jours du calendrier",
+    "it": "Numero di giorni del calendario",
+    "de": "Anzahl der Kalendertage",
+    "es": "Número de días del calendario"
+  },
+  "summary": {
+    "en": "Dial: 2, 3, 4, 5 or 7 days. Top edge: all six choices, applied on release.",
+    "zh-Hant": "轉盤選擇 2／3／4／5／7 天；頂端邊緣選擇完整六種天數，放開套用。",
+    "zh-Hans": "转盘选择 2／3／4／5／7 天；顶部边缘选择完整六种天数，松手应用。",
+    "ja": "Dialで2／3／4／5／7日、上端ジェスチャーで全6種類の日数を選び、指を離すと適用します。",
+    "fr": "Dial : 2, 3, 4, 5 ou 7 jours. Bord supérieur : les six choix, appliqués au relâchement.",
+    "it": "Dial: 2, 3, 4, 5 o 7 giorni. Bordo superiore: tutte e sei le opzioni, applicate al rilascio.",
+    "de": "Dial: 2, 3, 4, 5 oder 7 Tage. Obere Kante: alle sechs Optionen, angewendet beim Loslassen.",
+    "es": "Dial: 2, 3, 4, 5 o 7 días. Borde superior: las seis opciones, aplicadas al soltar."
+  },
+  "definition": {
+    "operationIDs": [
+      "days-2",
+      "days-3",
+      "days-4",
+      "days-5",
+      "days-7"
+    ]
+  }
+}

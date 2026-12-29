@@ -1,0 +1,9 @@
+#!/bin/bash
+# Build only the Foundation SPM executable. SwiftPM reuses unchanged artifacts.
+set -euo pipefail
+tool_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+package_dir="$tool_dir/../../Packages/SpiraExtensionKit"
+root="$(cd "$tool_dir/../.." && pwd)"
+scratch="$("$root/dev" storage path sdk)"
+binary="$("$root/dev" storage exec sdk -- python3 "$root/Tools/Development/compiler_runtime.py" package-product --package "$package_dir" --scratch "$scratch" --product spira)"
+exec "$binary" "$@"

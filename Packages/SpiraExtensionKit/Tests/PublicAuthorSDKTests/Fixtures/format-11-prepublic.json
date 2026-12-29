@@ -1,0 +1,117 @@
+{
+  "manifest": {
+    "formatVersion": 11,
+    "apiVersion": 11,
+    "minimumHostVersion": "27.0.0",
+    "id": "com.example.system-controls",
+    "version": "1.0.0",
+    "author": "Example",
+    "license": "MIT",
+    "templates": [
+      "volume.json",
+      "brightness.json"
+    ],
+    "operations": [
+      {
+        "id": "volume",
+        "name": "Volume",
+        "icon": "speaker.wave.2",
+        "isEnabled": true,
+        "configuration": {
+          "type": "volume"
+        }
+      },
+      {
+        "id": "brightness",
+        "name": "Brightness",
+        "icon": "sun.max",
+        "isEnabled": true,
+        "configuration": {
+          "type": "brightness"
+        }
+      }
+    ],
+    "gestureKits": [
+      {
+        "id": "system-controls",
+        "version": 1,
+        "title": {
+          "en": "System controls"
+        },
+        "summary": {
+          "en": "Volume and brightness on separate edges."
+        },
+        "edges": [
+          {
+            "region": "bottom",
+            "templateID": "volume"
+          },
+          {
+            "region": "top",
+            "templateID": "brightness"
+          }
+        ],
+        "dialOperationIDs": []
+      }
+    ],
+    "title": {
+      "en": "System Controls"
+    }
+  },
+  "templates": [
+    {
+      "id": "volume",
+      "version": 1,
+      "category": "volume",
+      "title": {
+        "en": "Volume"
+      },
+      "summary": {
+        "en": "Adjust volume with a native scalar gesture."
+      },
+      "interaction": {
+        "mapping": "continuous",
+        "behavior": {
+          "update": "continuous",
+          "release": "retainValue"
+        },
+        "execution": "scalar",
+        "presentation": "rail",
+        "control": {
+          "actionID": "volume",
+          "fullRangeDistance": 0.55
+        }
+      },
+      "operationIDs": [
+        "volume"
+      ]
+    },
+    {
+      "id": "brightness",
+      "version": 1,
+      "category": "brightness",
+      "title": {
+        "en": "Brightness"
+      },
+      "summary": {
+        "en": "Adjust brightness with a native scalar gesture."
+      },
+      "interaction": {
+        "mapping": "continuous",
+        "behavior": {
+          "update": "continuous",
+          "release": "retainValue"
+        },
+        "execution": "scalar",
+        "presentation": "rail",
+        "control": {
+          "actionID": "brightness",
+          "fullRangeDistance": 0.55
+        }
+      },
+      "operationIDs": [
+        "brightness"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "formatVersion": 16,
+  "apiVersion": 16,
+  "minimumHostVersion": "27.3.0",
+  "id": "com.example.system-controls",
+  "version": "1.0.2",
+  "author": "Example",
+  "license": "MIT",
+  "operations": [
+    {
+      "id": "volume",
+      "name": "Volume",
+      "isEnabled": true,
+      "configuration": {
+        "type": "volume"
+      },
+      "icon": "speaker.wave.2"
+    },
+    {
+      "id": "brightness",
+      "name": "Brightness",
+      "isEnabled": true,
+      "configuration": {
+        "type": "brightness"
+      },
+      "icon": "sun.max"
+    }
+  ],
+  "title": {
+    "en": "System Controls"
+  },
+  "gestures": [
+    "volume.json",
+    "brightness.json"
+  ],
+  "configurations": [
+    {
+      "id": "system-controls",
+      "title": {
+        "en": "System controls"
+      },
+      "summary": {
+        "en": "Volume and brightness on separate edges."
+      },
+      "edges": [
+        {
+          "region": "bottom",
+          "gestureID": "volume"
+        },
+        {
+          "region": "top",
+          "gestureID": "brightness"
+        }
+      ]
+    }
+  ]
+}
