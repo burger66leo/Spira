@@ -13,9 +13,10 @@ Watch the full demos (MP4)
 
 ## Get Spira
 
-The free version is in preparation. An official signed download and corresponding
-source revision will be linked here after [release verification](docs/ROADMAP.md#4-release-through-the-website).
-For now, [build from source](#build-from-source).
+[Download Spira 27.5.0 for Mac](https://downloads.prizm.com.tw/spira/releases/27.5.0-17/Spira-27.5.0-17.dmg) · [Website](https://prizm.com.tw/spira) · [Build 17 source](https://github.com/burger66leo/Spira/tree/c03aa08be1c3efb8ff6a1e4aaa5e0acdb58d294d)
+
+Spira is free. Open the signed and notarized disk image, drag Spira to Applications
+and launch it. Existing users can check for updates in Spira.
 
 Spira’s Mac app and gesture engine use [GPL-3.0-only](LICENSE). The
 [SDK and author CLI](Packages/SpiraExtensionKit/LICENSE) and all eleven bundled

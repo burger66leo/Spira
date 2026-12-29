@@ -580,9 +580,9 @@ remain unselected; this cleanup does not expand CLI support.
 
 ## 3. Free App and public source
 
-**Public release pending.** The native client runs without activation or a trial.
-[Contributor builds](../README.md#build-from-source) and the website's free-access
-pages are available for review. Remaining release evidence follows below.
+The free Mac app and [contributor builds](../README.md#build-from-source)
+share the same gesture engine. Use the [release pipeline](reference/RELEASE_PIPELINE.md)
+for required evidence and candidate-specific exceptions.
 Keep the App, helper, gesture engine, UI, SDK, CLI, examples, tests, build tools and
 developer documentation together in a public project. Preserve the stable SDK boundary
 and optional standalone export. Public source does not make internal APIs supported.
@@ -593,12 +593,11 @@ private operations remain outside public source.
 
 1. **Capture upgrade evidence.** Freeze sanitized
    build 15 settings, preferences, imported sources and backup fixtures. Use the
-   [frozen Windows package](GESTURE_CONTRACT.md#compatibility-baselines) for bundled content. Record expected behavior for new,
-   free, trial, expired, activated, revoked and unavailable Keychain states. Inventory
+   [frozen Windows package](GESTURE_CONTRACT.md#compatibility-baselines) for bundled content. Inventory
    distributed builds, reviewer links, actual orders and active service dependencies
    before scheduling retirement. Public sales are disabled in the current plan.
 2. **Verify offline gestures.** Exercise first eligible Edge and Dial actions in
-   every prior state, offline and after restart. Preserve deliberate dwell,
+   clean and upgraded installations, offline and after restart. Preserve deliberate dwell,
    recognition thresholds, cancellation, target checks and user-configured timing.
    Verify continuous controls, release without a late action, sleep/wake and reconnect.
 3. **Observe the downloaded client.** Verify fresh and upgrade fixtures without
@@ -721,7 +720,7 @@ Selected compatibility work for the next candidate:
    [upgrade compatibility review](reference/RELEASE_PIPELINE.md#upgrade-compatibility-review)
    and add their load, edit and reopen assertions to the owning tests.
 2. Qualify the signed build 15-to-candidate update with those settings, installed
-   package sources, free access across legacy states and permission continuity. Exercise backup recovery
+   package sources, gesture availability and permission continuity. Exercise backup recovery
    if the candidate changes the written format.
 3. At the first stable SDK publication, freeze its public API and author fixtures
    under its own release identity.

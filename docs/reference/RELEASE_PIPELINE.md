@@ -594,18 +594,15 @@ candidate. Historical qualification records retain their original shape.
 Use isolated test accounts and synthetic data. For every entry in
 `FREE_UPGRADE_SCENARIOS` record the observation and its evidence file.
 
-- Start from build 15 with no grant, an active trial, an expired trial, a valid
-  activation, a revoked grant and an unavailable Keychain in separate runs.
-  Try Edge and Dial offline on the first eligible gesture and after restart.
-  Compare behavior with a clean install. Explicit dwell and cancellation still apply.
-- Observe launch, wake, gestures and restart for activation or trial traffic,
-  credential access and prompts. Distinguish update requests and user actions.
-  Preserve unrelated credentials. Record sanitized observations only.
+- Compare clean and upgraded installations. Try Edge and Dial offline on the
+  first eligible gesture and after restart. Preserve unrelated credentials.
 - Restore the build 15 backup. Check package identity, inherited and disabled
   bindings, configured timings, permission continuity, sleep/wake and reconnect.
 
-For this transition the additional scenarios, clean install, offline restart
-and settings preservation require passing evidence even with an exception flag.
+Settings preservation and the signed upgrade must pass. Clean install, offline
+restart, backup restore and reconnect also require passing evidence except for
+the approved 27.5.0 build 17 digest. That exception requires passing interrupted
+update, invalid signature, unavailable feed and restart recovery checks.
 When the release owner approves an exception for an explicit candidate, record the
 unobserved scenario as `not-tested` and reference the approval and rationale in its
 evidence file. Supply `--accept-untested` with `qualify` and the explicit `--candidate`.

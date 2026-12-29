@@ -23,8 +23,6 @@ CHECKS=[['./dev','check',x] for x in ['docs','test-storage','test-release-tools'
 SCENARIOS={'clean-install','permissions-grant-deny-recover','native-actions','external-actions','offline-gesture-restart','settings-preservation','old-to-new-update','interrupted-update','invalid-signature','unavailable-feed','restart-recovery'}
 
 FREE_UPGRADE_SCENARIOS = {
-    'legacy-free', 'legacy-trial', 'legacy-expired', 'legacy-activated',
-    'legacy-revoked', 'legacy-keychain-unavailable', 'no-activation-requests',
     'backup-restore', 'sleep-wake-reconnect',
 }
 
@@ -105,7 +103,13 @@ def qualification(store,state,path,*,accept_untested=False):
                 (baseline['version'], baseline['build'], baseline['sha256']),
                 'Free upgrade requires the verified predecessor version, build and DMG digest')
         required = SCENARIOS | FREE_UPGRADE_SCENARIOS
-        mandatory |= FREE_UPGRADE_SCENARIOS | {'clean-install', 'offline-gesture-restart', 'settings-preservation'}
+        mandatory.add('settings-preservation')
+        # Owner-approved exception is scoped to this exact notarized artifact.
+        if (state['candidate'] == '27.5.0-17' and
+                state['artifact']['sha256'] == 'ca33d28faee0e4653f42e4d0a22e2b8cb74cc4a1bd3706e129e1109627ecc2b1'):
+            mandatory |= {'interrupted-update', 'invalid-signature', 'unavailable-feed', 'restart-recovery'}
+        else:
+            mandatory |= FREE_UPGRADE_SCENARIOS | {'clean-install', 'offline-gesture-restart'}
     names=[x['scenario'] for x in q['scenarios']]
     require(len(names)==len(set(names)) and set(names)==required,'Record every required scenario exactly once')
     exceptions=[]

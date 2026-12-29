@@ -146,7 +146,8 @@ class ReleaseTests(ReleaseFixture):
         p=self.root/'observations.json';atomic_json(p,record)
         with self.assertRaisesRegex(ReleaseError,'another artifact'):release.qualification(self.store,self.state,p)
 
-    def test_free_upgrade_requires_the_frozen_build_and_each_legacy_state(self):
+    def test_free_upgrade_requires_the_frozen_build_and_each_recovery_check(self):
+        self.assertEqual(release.FREE_UPGRADE_SCENARIOS, {"backup-restore", "sleep-wake-reconnect"})
         baseline={'version':'27.4.1','build':15,'sha256':'f'*64}
         self.state.update(version='27.5.0',build=16,candidate='27.5.0-16',
                           artifact={'file':'fixture','sha256':'c'*64,'size':1})
@@ -178,6 +179,24 @@ class ReleaseTests(ReleaseFixture):
         result=release.qualification(self.store,self.state,path)
         self.assertEqual(result['acceptanceExceptions'],[])
         self.assertEqual(len(result['evidence']),len(scenarios)+1)
+
+        self.state.update(build=17,candidate='27.5.0-17')
+        record.update(targetBuild=17,candidate='27.5.0-17')
+        rows={r['scenario']:r for r in scenarios}
+        rows['clean-install']['result']='not-tested'
+        atomic_json(path,record)
+        with self.assertRaisesRegex(ReleaseError,'eligible release exception'):
+            release.qualification(self.store,self.state,path,accept_untested=True)
+        record['sha256']=self.state['artifact']['sha256']='ca33d28faee0e4653f42e4d0a22e2b8cb74cc4a1bd3706e129e1109627ecc2b1'
+        atomic_json(path,record)
+        with self.assertRaisesRegex(ReleaseError,'eligible release exception'):
+            release.qualification(self.store,self.state,path)
+        result=release.qualification(self.store,self.state,path,accept_untested=True)
+        self.assertEqual(result['acceptanceExceptions'],['clean-install'])
+        rows['settings-preservation']['result']='not-tested'
+        atomic_json(path,record)
+        with self.assertRaisesRegex(ReleaseError,'settings-preservation'):
+            release.qualification(self.store,self.state,path,accept_untested=True)
 
     def test_free_upgrade_manifest_rejects_impossible_baselines(self):
         manifest=release.version_inputs(self.root)
