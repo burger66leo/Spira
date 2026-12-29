@@ -1,19 +1,29 @@
 # Spira
 
+**English** · [繁體中文](docs/readme/zh-Hant.md) · [简体中文](docs/readme/zh-Hans.md) · [日本語](docs/readme/ja.md) · [Français](docs/readme/fr.md) · [Italiano](docs/readme/it.md) · [Deutsch](docs/readme/de.md) · [Español](docs/readme/es.md)
+
 Rotate two fingers to pick a command. Slide one finger along the edge of your
 trackpad to change the volume or move a window. Spira runs in the macOS menu bar.
 
+[Download Spira 27.5.0 for Mac](https://downloads.prizm.com.tw/spira/releases/27.5.0-17/Spira-27.5.0-17.dmg) · [Website](https://prizm.com.tw/spira) · [Build 17 source](https://github.com/burger66leo/Spira/tree/c03aa08be1c3efb8ff6a1e4aaa5e0acdb58d294d)
+
 ![Select a command, adjust the volume and snap a Blender window to the left half of the screen.](docs/media/spira.gif)
 
-Watch the full demos (MP4)
+**Watch the gestures** · MP4
 
 [Command Dial · 9s](docs/media/commands.mp4) · [Volume · 12s](docs/media/volume.mp4) · [Window Placement · 9s](docs/media/windows.mp4)
 
 [Still image](docs/media/commands-poster.jpg) · [Try Window Halves](Packages/SpiraExtensionKit/README.md#try-window-halves)
 
-## Get Spira
+## Set up gestures for one app
 
-[Download Spira 27.5.0 for Mac](https://downloads.prizm.com.tw/spira/releases/27.5.0-17/Spira-27.5.0-17.dmg) · [Website](https://prizm.com.tw/spira) · [Build 17 source](https://github.com/burger66leo/Spira/tree/c03aa08be1c3efb8ff6a1e4aaa5e0acdb58d294d)
+In Safari, you can assign the top edge of the trackpad to window placement.
+Slide left to fill the left half of the screen or right to fill the right half.
+Your gestures in other apps stay the same.
+
+![Safari gesture settings with six window layouts along the top edge of the trackpad.](docs/media/window-layout-en.png)
+
+## Get Spira
 
 Spira is free. Open the signed and notarized disk image, drag Spira to Applications
 and launch it. Existing users can check for updates in Spira.

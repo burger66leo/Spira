@@ -7,6 +7,7 @@ implemented authoring from remaining physical and publication acceptance.
 
 | Task | Start here |
 | --- | --- |
+| Install and try Spira | [English](../README.md) · [繁體中文](readme/zh-Hant.md) · [简体中文](readme/zh-Hans.md) · [日本語](readme/ja.md) · [Français](readme/fr.md) · [Italiano](readme/it.md) · [Deutsch](readme/de.md) · [Español](readme/es.md) |
 | Build and contribute | [Contributor build](../README.md#build-from-source), [contributing](../CONTRIBUTING.md), [security](../SECURITY.md), [notices](../NOTICES.md) |
 | 釐清範本、SDK、CLI、App 與網站的分工／待決策 | [作者入口與交付總覽](ARCHITECTURE.md#authoring-entrypoints-and-delivery) |
 | Decide product priorities and release acceptance | [Roadmap](ROADMAP.md) |
