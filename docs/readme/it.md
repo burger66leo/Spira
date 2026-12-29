@@ -25,3 +25,5 @@ Servono un Mac con chip Apple, macOS 26 o successivo e il trackpad integrato di 
 Apri il DMG, trascina Spira in Applicazioni e avvia l’app. Consenti il monitoraggio dell’input per rilevare i gesti e l’accesso ad Accessibilità per gestire le finestre e inviare sequenze di tasti.
 
 [Compilazione e sviluppo (EN)](../../README.md#build-from-source) · [GPL-3.0-only](../../LICENSE) · [SDK · MIT](../../Packages/SpiraExtensionKit/LICENSE) · [NOTICES](../../NOTICES.md)
+
+☕ [Sostieni Spira su Ko-fi](https://ko-fi.com/prizmtw)

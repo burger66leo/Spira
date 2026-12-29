@@ -25,3 +25,5 @@
 打开 DMG，将 Spira 拖到“应用程序”并启动。按提示允许“输入监控”以识别手势，允许“辅助功能”以控制窗口和发送按键。
 
 [从源码构建与开发 (EN)](../../README.md#build-from-source) · [GPL-3.0-only](../../LICENSE) · [SDK · MIT](../../Packages/SpiraExtensionKit/LICENSE) · [NOTICES](../../NOTICES.md)
+
+☕ [通过 Ko-fi 支持 Spira](https://ko-fi.com/prizmtw)

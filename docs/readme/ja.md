@@ -25,3 +25,5 @@ Apple シリコン搭載の Mac、macOS 26 以降、MacBook の内蔵トラッ�
 DMG を開き、Spira を「アプリケーション」にドラッグして起動します。ジェスチャの検出には「入力監視」、ウインドウ操作とキー入力には「アクセシビリティ」を許可してください。
 
 [ソースからのビルドと開発 (EN)](../../README.md#build-from-source) · [GPL-3.0-only](../../LICENSE) · [SDK · MIT](../../Packages/SpiraExtensionKit/LICENSE) · [NOTICES](../../NOTICES.md)
+
+☕ [Ko-fi で Spira を応援する](https://ko-fi.com/prizmtw)

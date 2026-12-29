@@ -25,3 +25,5 @@ Du brauchst einen Mac mit Apple Chip, macOS 26 oder neuer und ein integriertes M
 Öffne die DMG-Datei, ziehe Spira in den Ordner „Programme“ und starte die App. Erlaube die Eingabeüberwachung zur Gestenerkennung und die Bedienungshilfen zur Fenstersteuerung und für Tastatureingaben.
 
 [Build und Entwicklung (EN)](../../README.md#build-from-source) · [GPL-3.0-only](../../LICENSE) · [SDK · MIT](../../Packages/SpiraExtensionKit/LICENSE) · [NOTICES](../../NOTICES.md)
+
+☕ [Spira auf Ko-fi unterstützen](https://ko-fi.com/prizmtw)

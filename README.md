@@ -44,6 +44,8 @@ the model, icon, demo recordings and third-party notices.
   run commands or communicate with other apps. Review packages before applying them.
   Keep personal configuration and backups private.
 
+☕ [Support Spira on Ko-fi](https://ko-fi.com/prizmtw)
+
 ## Build from source
 
 Use a Git clone on an Apple silicon Mac with full Xcode, its Metal toolchain,

@@ -25,3 +25,5 @@ Il vous faut un Mac avec puce Apple, macOS 26 ou ultérieur et le trackpad inté
 Ouvrez le DMG, faites glisser Spira dans Applications et lancez l’app. Autorisez la surveillance de l’entrée pour détecter les gestes et l’accessibilité pour gérer les fenêtres et simuler des frappes.
 
 [Compilation et développement (EN)](../../README.md#build-from-source) · [GPL-3.0-only](../../LICENSE) · [SDK · MIT](../../Packages/SpiraExtensionKit/LICENSE) · [NOTICES](../../NOTICES.md)
+
+☕ [Soutenir Spira sur Ko-fi](https://ko-fi.com/prizmtw)
